@@ -382,9 +382,7 @@ async function revisar(){if(chk||document.hidden||!/^https?:/.test(location.prot
     const sk=h.slice(0,i)+h.slice(h.indexOf('\n',j));
     if(baseSk===null)baseSk=sk;
     let cambios=0,nuevos=0;
-    for(const [id,n,pr,sc,ic,o] of rows){const p=P.find(x=>x.id===id);if(!p){nuevos++;continue}
-      if(p.p!==pr||!!p.o!==!!o){p.p=pr;p.o=o;aplicaOf(p);cambios++}}
-    if(cambios){cRefresh();chips();list();slip();toast('🔄 Precios y disponibilidad actualizados')}
+    for(const [id] of rows){if(!P.some(x=>x.id===id))nuevos++}
     if(sk!==baseSk||nuevos){const libre=!items().length&&!$('#slip').classList.contains('open')&&document.activeElement?.tagName!=='INPUT';
       if(libre)location.reload();else toast('✨ Hay una versión nueva de la tienda',true)}
   }catch(e){}finally{chk=false}}
