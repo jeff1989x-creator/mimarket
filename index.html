@@ -388,6 +388,19 @@ async function revisar(){if(chk||document.hidden||!/^https?:/.test(location.prot
     if(sk!==baseSk||nuevos){const libre=!items().length&&!$('#slip').classList.contains('open')&&document.activeElement?.tagName!=='INPUT';
       if(libre)location.reload();else toast('✨ Hay una versión nueva de la tienda',true)}
   }catch(e){}finally{chk=false}}
+/* Precios y disponibilidad desde la hoja de Google (la actualiza la revisión de cada hora contra Facil POS) */
+const HOJA='https://docs.google.com/spreadsheets/d/1BusGyzklO50FDFPaIYkF_3sDJnDK3XE_qgJVGC8zFS8/gviz/tq?tqx=out:csv&sheet=precios';
+let hojaBusy=false;
+async function revisarHoja(){if(hojaBusy||document.hidden)return;hojaBusy=true;
+  try{const r=await fetch(HOJA+'&_='+Date.now(),{cache:'no-store'});if(!r.ok)return;const t=await r.text();
+    const filas=t.trim().split('\n').slice(1).map(l=>l.replace(/"/g,'').split(','));if(filas.length<100)return;
+    let cambios=0;
+    for(const [id,pr,d] of filas){const p=P.find(x=>x.id===Number(id));const precio=Number(pr);if(!p||!(precio>0))continue;
+      const o=d.trim()==='0';if(p.p!==precio||!!p.o!==o){p.p=precio;p.o=o;aplicaOf(p);cambios++}}
+    if(cambios){cRefresh();chips();list();slip();toast('🔄 Precios y disponibilidad actualizados')}
+  }catch(e){}finally{hojaBusy=false}}
+setInterval(revisarHoja,180000);setTimeout(revisarHoja,1500);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)revisarHoja()});addEventListener('online',revisarHoja);
 setInterval(revisar,180000);setTimeout(revisar,4000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)revisar()});addEventListener('online',revisar);
 document.addEventListener('click',e=>{if(e.target.id==='toastBtn')location.reload()});
