@@ -71,6 +71,9 @@ mark{background:light-dark(#ffe0a3,#6b4a00);color:inherit;border-radius:3px;padd
 .tot{display:flex;justify-content:space-between;font-weight:800;font-size:20px}
 .send{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:16px;min-height:52px;border-radius:14px;background:var(--wa);color:#fff;font-weight:800;text-decoration:none;font-size:17px}
 .send[aria-disabled=true]{background:light-dark(#8fc9a6,#2c5a3f)}
+.wa-pending{margin:12px 0 0;padding:12px 14px;border:2px solid var(--line);border-radius:12px}
+.wa-pending p{margin:0 0 8px}
+.wa-pending button{background:var(--o);color:#111}
 .msg{padding:10px 14px;border-radius:12px;background:light-dark(#fde2dc,#4a1d16);font-weight:700;margin-top:10px}
 .note{color:var(--soft);font-size:14px}
 .empty{padding:24px;text-align:center;color:var(--soft);border:2px dashed var(--line);border-radius:14px}
@@ -136,9 +139,12 @@ details.seg summary{cursor:pointer;font-weight:800;list-style:none}details.seg s
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-180.png">
 <meta name="description" content="Haz tu pedido del super Mi Market y envíalo por WhatsApp.">
+<link rel="canonical" href="https://jeff1989x-creator.github.io/mimarket/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jeff1989x-creator.github.io/mimarket/">
 <meta property="og:title" content="Pedidos MiMarket">
 <meta property="og:description" content="Arma tu pedido y envíalo por WhatsApp. Entrega a domicilio.">
-<meta property="og:image" content="icon-512.png">
+<meta property="og:image" content="https://jeff1989x-creator.github.io/mimarket/icon-512.png">
 <link rel="stylesheet" href="destacados.css">
 <script src="destacados.js" defer></script>
 <style>
@@ -187,6 +193,10 @@ details.seg summary{cursor:pointer;font-weight:800;list-style:none}details.seg s
     </form>
     <div id="err"></div>
     <a class="send" id="send" href="#" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg>Enviar pedido por WhatsApp</a>
+    <div class="wa-pending" id="waPending" hidden>
+      <p>Tu carrito sigue guardado. Confirma aquí cuando hayas enviado el mensaje en WhatsApp.</p>
+      <button type="button" id="waDone">Ya envié el pedido</button>
+    </div>
     <details class="seg"><summary>🔒 Compra segura</summary><p id="seg"></p></details>
   </section>
 </main>
@@ -248,8 +258,9 @@ const cs=n=>{n=Number(n||0);return 'C$ '+n.toLocaleString('es-NI',{minimumFracti
 const ls={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 let LOC=ls.get('mm.loc',null),locMsg='';
 let cart=ls.get('mm.cart',{}),sec='Todo',vacArm=false,vacT=0,fav=ls.get('mm.fav',[]).filter(id=>P.some(p=>p.id===id)),editDat=false;
+let waPending=ls.get('mm.waPending',false);
 P.sort((a,b)=>SECS.indexOf(a.s)-SECS.indexOf(b.s)||a.n.localeCompare(b.n));
-const items=()=>Object.entries(cart).map(([id,c])=>{const p=getP(id);return ok(p)&&c>0?{...p,c}:null}).filter(Boolean);
+const items=(order=cart)=>Object.entries(order).map(([id,c])=>{const p=getP(id);return ok(p)&&c>0?{...p,c}:null}).filter(Boolean);
 const tot=it=>{const sub=Math.round(it.reduce((a,i)=>a+lt(i),0)*100)/100;const env=it.length&&!(GRATIS&&sub>=GRATIS)?ENVIO:0;return{sub,env,total:sub+env,aprox:it.some(i=>i.w)}};
 const prH=p=>p.combo?`<s class="old">${cs(p.full)}</s>${cs(p.p)}<span class="ofb">-${p.d}%</span>`:p.of?(p.of.n>1?`${cs(p.p)}<span class="ofb">-${p.of.d}% llevando ${p.of.n}+</span>`:`<s class="old">${cs(p.p)}</s>${cs(ofP(p))}<span class="ofb">-${p.of.d}%</span>`):`${cs(p.p)}${p.w?'<small>/lb</small>':''}`;
 const card=(p,tag,cls)=>{const c=cart[p.id]||0;return `<div class="dcard"><div class="tag${cls}">${tag}</div><div class="nm">${esc(p.n)}${p.w?'<small class="wt">por libra</small>':''}${p.combo?`<small class="wt">${esc(cTxt(p))}</small>`:''}</div><div class="ft"><span class="price">${prH(p)}</span><div class="step">${c?`<button class="m" data-dec="${p.id}" aria-label="Quitar uno">−</button><b>${pq(c,p.w)}</b>`:''}<button data-inc="${p.id}" aria-label="Agregar ${esc(p.n)}">+</button></div></div></div>`};
@@ -291,10 +302,22 @@ function extras(){const it=items(),t=tot(it);
   const sp=cand.map(id=>P.find(p=>p.id===id)).filter(ok).slice(0,4);
   $('#sugg').innerHTML=sp.length?`<div class="sgb"><b>¿Te falta algo?</b>${sp.map(p=>`<div class="sgi"><span>${esc(p.n)}</span><span class="price">${prH(p)}</span><button type="button" data-inc="${p.id}" aria-label="Agregar ${esc(p.n)}">+</button></div>`).join('')}</div>`:'';
   const pg=$('#pago').value==='Transferencia';$('#trf').hidden=!pg;$('#cambioW').hidden=pg;if(pg)$('#cambio').value='';$('#trf').textContent=BANCO?'Transfiere a: '+BANCO+'. Envía el comprobante por WhatsApp; despachamos al confirmarlo.':'Te enviaremos los datos para transferir por WhatsApp. Despachamos al recibir el comprobante.'}
-function repeatBox(){const last=ls.get('mm.last',null);const box=$('#rep');if(!last||items().length){box.innerHTML='';return}
-  const okk=Object.entries(last.cart||{}).filter(([id])=>(getP(id)&&!getP(id).o));if(!okk.length){box.innerHTML='';return}
-  const tt=okk.reduce((a,[id,c])=>a+P.find(p=>String(p.id)===id).p*c,0);
-  box.innerHTML=`<div class="repb"><div><b>¿Lo mismo de la vez pasada?</b><br><span class="note">${okk.length} productos · ${cs(tt)} a precios de hoy</span></div><button type="button" id="repBtn">Repetir pedido</button></div>`}
+const previousItems=()=>items(ls.get('mm.last',null)?.cart||{});
+function repeatBox(){const box=$('#rep');const previous=items().length?[]:previousItems();
+  if(!previous.length){box.innerHTML='';return}
+  const {sub,aprox}=tot(previous);
+  box.innerHTML=`<div class="repb"><div><b>¿Lo mismo de la vez pasada?</b><br><span class="note">${previous.length} ${previous.length===1?'producto':'productos'} · ${cs(sub)}${aprox?' aprox.':''} sin envío</span></div><button type="button" id="repBtn">Repetir pedido</button></div>`}
+function setWaPending(pending){
+  waPending=pending;
+  ls.set('mm.waPending',waPending);
+  $('#waPending').hidden=!waPending;
+}
+function saveCart(){
+  ls.set('mm.cart',cart);
+  setWaPending(false);
+  list();
+  slip();
+}
 function datos(){const n=$('#nom').value.trim(),d=$('#dir').value.trim(),r=$('#ref').value.trim();const card=!editDat&&n&&d;
   $('#datF').hidden=!!card;$('#datCard').innerHTML=card?`<div class="dat"><b>📦 Entregamos a ${esc(n)}</b>${esc(d)}${r?`<br><span class="note">Referencia: ${esc(r)}</span>`:''}<br><button type="button" id="datEd">Cambiar datos de entrega</button></div>`:''}
 function locUI(){$('#locW').innerHTML=LOC?`<p class="loc">✅ <b>Ubicación agregada.</b> El repartidor la recibe en el mensaje.<button type="button" class="lk" id="locB">Actualizar</button><button type="button" class="lk" id="locX">Quitar</button></p>`
@@ -308,6 +331,7 @@ function slip(){const it=items(),t=tot(it);
   const gone=Object.keys(cart).map(id=>getP(id)).filter(p=>p&&p.o);
   $('#lines').innerHTML=it.length?`<div class="lines">${it.map(i=>`<div class="ln"><button type="button" class="rm" data-rm="${i.id}" aria-label="Quitar ${esc(i.n)} del pedido">✕</button><span class="lt">${pq(i.c,i.w)} × ${esc(i.n)}</span><span class="price">${cs(lt(i))}</span></div>`).join('')}<div class="note"><span>Envío</span><span class="price">${cs(t.env)}</span></div></div><div class="tot"><span>${t.aprox?'Total aproximado':'Total'}</span><span>${cs(t.total)}</span></div>${t.aprox?'<p class="note" style="margin:6px 0 0">Los productos por libra se pesan al despachar; el total final puede variar un poco. Te confirmamos el monto por WhatsApp.</p>':''}<button type="button" class="vac" id="vac">${vacArm?'¿Seguro? Toca otra vez para vaciar':'Vaciar pedido'}</button>`:'<div class="empty">Agrega productos con el botón +</div>';
   if(gone.length)$('#lines').insertAdjacentHTML('afterbegin',`<div class="msg" style="margin:0 0 8px">⚠️ Ya no está disponible: ${gone.map(p=>esc(p.n)).join(', ')}. No se incluirá en tu pedido.</div>`);
+  $('#waPending').hidden=!waPending||!it.length;
   $('#bar').classList.toggle('on',it.length>0);$('#barTxt').textContent=`${it.length} ${it.length===1?'producto':'productos'} · ${cs(t.total)}`;$('#barTxt').style.whiteSpace='nowrap';link();extras();repeatBox()}
 function msg(){const it=items(),t=tot(it);const L=['*Pedido MiMarket a domicilio*',''];
   for(const i of it){if(i.combo){const tt=Math.round(i.p*i.c*100)/100,f=i.p/i.full;let acc=0;L.push(`🎁 ${i.c} x ${i.n} (-${i.d}%): ${cs(tt)}`);
@@ -329,9 +353,9 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   if(b.id==='ayuda'){guia(true);return}
   if(b.id==='guiaOk'){guia(false);ls.set('mm.guia',1);return}
   if(b.id==='confNo'){conf(false);return}
-  if(b.id==='repBtn'){const last=ls.get('mm.last',null);cart={};for(const[id,c]of Object.entries(last?.cart||{}))if((getP(id)&&!getP(id).o))cart[id]=c;ls.set('mm.cart',cart);list();slip();openSlip(true);return}
-  if(d.rm){delete cart[d.rm];ls.set('mm.cart',cart);list();slip();return}
-  if(b.id==='vac'){if(!vacArm){vacArm=true;slip();clearTimeout(vacT);vacT=setTimeout(()=>{vacArm=false;slip()},4000);return}vacArm=false;clearTimeout(vacT);cart={};ls.set('mm.cart',cart);list();slip();return}
+  if(b.id==='repBtn'){cart=Object.fromEntries(previousItems().map(({id,c})=>[id,c]));saveCart();openSlip(true);return}
+  if(d.rm){delete cart[d.rm];saveCart();return}
+  if(b.id==='vac'){if(!vacArm){vacArm=true;slip();clearTimeout(vacT);vacT=setTimeout(()=>{vacArm=false;slip()},4000);return}vacArm=false;clearTimeout(vacT);cart={};saveCart();return}
   if(d.rail){const r=$(`#dest .rail[data-k="${d.r}"]`);if(r)r.scrollBy({left:Number(d.rail)*Math.max(170,r.clientWidth*0.8),behavior:'smooth'});return}
   if(d.sec){sec=d.sec;$('#q').value='';chips();list();const y=$('main').offsetTop-4;if(scrollY>y)scrollTo({top:y})}
   else if(d.try){$('#q').value=d.try;sec='Todo';chips();list();return}
@@ -340,11 +364,21 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   else if(d.dec){const w=P.find(x=>String(x.id)===d.dec)?.w;cart[d.dec]=Math.max(0,(cart[d.dec]||0)-(w?0.5:1));if(!cart[d.dec])delete cart[d.dec]}
   else if(b.id==='barBtn'){openSlip(true);return}
   else if(b.id==='slipClose'){openSlip(false);return}
-  if(d.inc||d.dec){ls.set('mm.cart',cart);list();slip()}});
+  if(d.inc||d.dec)saveCart()});
 $('#send').addEventListener('click',e=>{const pr=problem();$('#err').innerHTML=pr?`<div class="msg">${esc(pr)}</div>`:'';if(pr){e.preventDefault();const f=!$('#nom').value.trim()?'#nom':!$('#dir').value.trim()?'#dir':null;if(f){$(f).scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>$(f).focus(),300)}setTimeout(()=>{$('#err').innerHTML=''},3500);return}
   e.preventDefault();conf(true)});
-$('#confGo').addEventListener('click',()=>{ls.set('mm.last',{cart:{...cart},at:Date.now()});editDat=false;
-  setTimeout(()=>{conf(false);cart={};ls.set('mm.cart',cart);list();slip();datos();openSlip(false)},1500)});
+$('#confGo').addEventListener('click',()=>{setWaPending(true);conf(false)});
+$('#waDone').addEventListener('click',()=>{
+  ls.set('mm.last',{cart:Object.fromEntries(items().map(({id,c})=>[id,c])),at:Date.now()});
+  cart={};
+  editDat=false;
+  vacArm=false;
+  clearTimeout(vacT);
+  saveCart();
+  datos();
+  openSlip(false);
+  $('#repBtn')?.focus();
+});
 let lastF=null;
 function ovr(id,on){const o=$(id);if(on){lastF=document.activeElement;o.hidden=false;setTimeout(()=>o.querySelector('a,button').focus(),50)}else if(!o.hidden){o.hidden=true;lastF?.focus?.()}}
 function guia(on){ovr('#guia',on)}
@@ -366,7 +400,7 @@ if(SR){const m=$('#mic');m.hidden=false;let rec=null;m.addEventListener('click',
 for(const k of['nom','dir','ref'])$('#'+k).value=ls.get('mm.'+k,'');
 $('#seg').innerHTML=`Mi Market nunca te pedirá claves, códigos de verificación ni datos de tarjeta. ${BANCO?`Solo recibimos transferencias a <b>${esc(BANCO)}</b>. `:''}Nuestro único WhatsApp es <b>+${WA.slice(0,3)} ${WA.slice(3,7)} ${WA.slice(7)}</b>.`;
 $('#pago').addEventListener('change',()=>{extras();link()});$('#hora').addEventListener('change',link);
-$('#f').addEventListener('input',()=>{for(const k of['nom','dir','ref'])ls.set('mm.'+k,$('#'+k).value);$('#err').innerHTML='';link()});
+$('#f').addEventListener('input',()=>{for(const k of['nom','dir','ref'])ls.set('mm.'+k,$('#'+k).value);if(waPending)setWaPending(false);$('#err').innerHTML='';link()});
 $('#q').addEventListener('input',()=>{if(sec!=='Todo'&&$('#q').value.trim()){sec='Todo';chips()}list()});
 $('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('#q').blur()}});
 addEventListener('scroll',()=>{$('#top').hidden=scrollY<900},{passive:true});
