@@ -1,0 +1,66 @@
+.stock-alt {
+  margin: 5px 0 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--ink);
+  text-align: left;
+}
+
+.stock-alt > strong {
+  font-size: 15px;
+}
+
+.stock-alt > ul {
+  display: grid;
+  gap: 5px;
+  margin: 5px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stock-alt-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 4px 8px;
+}
+
+.stock-alt-row + .stock-alt-row {
+  padding-top: 5px;
+  border-top: 1px solid var(--line);
+}
+
+.stock-alt-name {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.stock-alt-step {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+.stock-alt-step small {
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.stock-alt-step button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  background: var(--o);
+  color: #111;
+}
+
+@media (max-width: 460px) {
+  .stock-alt-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .stock-alt-name { grid-column: 1 / -1; }
+  .stock-alt-row .price { justify-self: start; }
+}
