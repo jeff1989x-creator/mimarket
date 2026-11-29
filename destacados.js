@@ -9,8 +9,40 @@
     23393: '🍅', 21798: '🍗', 22664: '🥫', 21667: '🥤',
   };
   const porCodigo = new Map();
-  const porNombre = new Map();
+  const medida = String.raw`(?:\d+(?:[.,]\d+)?(?:\s*[¼½¾])?|[¼½¾])\s*(?:kg|mg|ml|oz|lbs?|g|l|gal|litros?|libras?|unidades?|hojas?|rollos?|mm|cm|m)`;
+  const envase = 'vidrio|lata|latón|botella|retornable|desechable|sobre|bolsa|paquete|frasco|caja';
+  const sufijoPresentacion = new RegExp(String.raw`\s((?:(?:${envase})\s+)?${medida}(?:\s+(?:\([^()]+\)|${envase}))?|galón|${envase}|(?:\([^()]+\)\s*)+)$`, 'iu');
   let cargandoFotos = false;
+
+  function mostrarPresentacion(nombre) {
+    if (nombre.querySelector('.product-spec')) return;
+    const partes = [...nombre.childNodes].filter(nodo => nodo.nodeType === Node.TEXT_NODE || nodo.nodeName === 'MARK');
+    const texto = partes.map(parte => parte.textContent).join('');
+    const variante = texto.match(sufijoPresentacion);
+    if (!variante || !variante.index) return;
+
+    // Extrae el sufijo completo sin perder las coincidencias resaltadas de la búsqueda.
+    let desplazamiento = variante.index + 1;
+    const inicio = partes.find(parte => {
+      if (desplazamiento < parte.textContent.length) return true;
+      desplazamiento -= parte.textContent.length;
+      return false;
+    });
+    const ultimo = partes.at(-1);
+    const siguiente = ultimo.nextSibling;
+    const rango = document.createRange();
+    rango.setStart(inicio.nodeType === Node.TEXT_NODE ? inicio : inicio.firstChild, desplazamiento);
+    rango.setEndAfter(ultimo);
+
+    const etiqueta = document.createElement('span');
+    etiqueta.className = 'product-spec';
+    etiqueta.append(rango.extractContents());
+    nombre.insertBefore(etiqueta, siguiente);
+    if (variante[1] === '(libra)') {
+      const peso = nombre.querySelector('.wt');
+      if (peso?.textContent === 'por libra') peso.remove();
+    }
+  }
 
   function marcoFoto(archivo, clase, icono = '') {
     const marco = document.createElement('div');
@@ -51,11 +83,18 @@
     else nombre.before(marco);
   }
 
+  function codigoProducto(tarjeta) {
+    const control = tarjeta.querySelector('[data-inc], [data-fav]');
+    return tarjeta.dataset.productId || control?.dataset.inc || control?.dataset.fav;
+  }
+
   function mostrarCarruseles() {
     for (const tarjeta of destacados.querySelectorAll('.dcard')) {
       const nombre = tarjeta.querySelector('.nm');
       if (!nombre) continue;
-      const codigo = tarjeta.querySelector('[data-inc]')?.dataset.inc;
+      const codigo = codigoProducto(tarjeta);
+      if (!/^\d+$/.test(codigo)) continue;
+      mostrarPresentacion(nombre);
       const archivo = porCodigo.get(codigo);
       const icono = tarjeta.closest('[data-k="d"]') ? iconosDestacados[codigo] : '';
       mostrarFoto(tarjeta, nombre, archivo, 'dcard-photo', icono);
@@ -66,8 +105,10 @@
     for (const fila of lista.querySelectorAll('.prod')) {
       const nombre = fila.querySelector('.n');
       if (!nombre) continue;
-      const codigo = fila.querySelector('[data-inc]')?.dataset.inc;
-      const archivo = codigo ? porCodigo.get(codigo) : porNombre.get(nombre.textContent.trim());
+      mostrarPresentacion(nombre);
+      const codigo = codigoProducto(fila);
+      if (!/^\d+$/.test(codigo)) continue;
+      const archivo = porCodigo.get(codigo);
       mostrarFoto(fila, nombre, archivo, 'prod-photo');
     }
   }
@@ -82,14 +123,10 @@
       if (!fotos || typeof fotos !== 'object' || Array.isArray(fotos)) return;
 
       porCodigo.clear();
-      porNombre.clear();
       for (const [codigo, registro] of Object.entries(fotos)) {
-        const { archivo, nombre } = registro || {};
-        if (typeof nombre !== 'string' || !/^\d+$/.test(codigo)
-          || !/^img\/(catalogo|destacados)\/[a-z0-9-]+\.webp$/.test(archivo)) continue;
+        const { archivo } = registro || {};
+        if (!/^\d+$/.test(codigo) || !/^img\/(catalogo|destacados)\/[a-z0-9-]+\.webp$/.test(archivo)) continue;
         porCodigo.set(codigo, archivo);
-        if (porNombre.has(nombre)) porNombre.set(nombre, null);
-        else porNombre.set(nombre, archivo);
       }
       mostrarCarruseles();
       mostrarLista();
@@ -100,6 +137,8 @@
     }
   }
 
+  mostrarCarruseles();
+  mostrarLista();
   new MutationObserver(mostrarCarruseles).observe(destacados, { childList: true });
   new MutationObserver(mostrarLista).observe(lista, { childList: true });
   document.addEventListener('visibilitychange', actualizarFotos);

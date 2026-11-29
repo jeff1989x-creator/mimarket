@@ -550,6 +550,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "16460": {
+      "nombre": "Big Cola roja 3 L",
+      "archivo": "img/catalogo/16460.webp",
+      "fuente": "https://www.ajedelivery.ni/p/big-roja-pet-no-retornable-3030-ml-6-500862",
+      "autor": "AJE Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "16461": {
       "nombre": "Big Cola roja 1 L",
       "archivo": "img/catalogo/16461.webp",
@@ -954,6 +963,15 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
+    },
+    "17341": {
+      "nombre": "Coca Cola 1 L (vidrio)",
+      "archivo": "img/catalogo/17341.webp",
+      "fuente": "https://www.agatadistribuidora.com/product-page/refresco-coca-cola-1-lt-und",
+      "autor": "Agata Distribuidora",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
     },
     "17342": {
       "nombre": "Coca Cola ½ L (desechable)",
@@ -3436,6 +3454,15 @@
       "licenciaUrl": "",
       "referencia": true
     },
+    "23586": {
+      "nombre": "Toña botella 350 ml",
+      "archivo": "img/catalogo/23586.webp",
+      "fuente": "https://jotajotafoods.com/wp-content/uploads/2022/05/CER00022-CERVEZA-TONA-BOTELLA-350ml-Nicaragua-46o.pdf",
+      "autor": "JotaJota Foods",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "23587": {
       "nombre": "Toña lata Michelada 350 ml",
       "archivo": "img/catalogo/23587.webp",
@@ -3467,6 +3494,15 @@
       "nombre": "Toña latón 473 ml",
       "archivo": "img/catalogo/23590.webp",
       "fuente": "https://www.walmart.com.ni/cerveza-tona-lata-473-ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "23591": {
+      "nombre": "Toña Light 350 ml",
+      "archivo": "img/catalogo/23591.webp",
+      "fuente": "https://www.walmart.com.ni/cerveza-tona-light-lata-350ml/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
