@@ -35,6 +35,19 @@
   object-fit: contain;
 }
 
+.product-spec {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 4px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: light-dark(#fff1d6, #40321e);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 800;
+}
+
 @media (max-width: 600px) {
   .prod:has(.prod-photo) {
     display: grid;
