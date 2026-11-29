@@ -259,6 +259,13 @@ details.seg summary{cursor:pointer;font-weight:800;list-style:none}details.seg s
 </main>
 <button type="button" id="top" aria-label="Volver arriba" hidden>↑ Arriba</button>
 <div class="bar" id="bar"><span id="barTxt"></span><button id="barBtn" style="white-space:nowrap">Ver y enviar →</button></div>
+<div class="ov" id="exito" hidden role="dialog" aria-modal="true" aria-labelledby="exT"><div class="box" style="text-align:center">
+  <div style="font-size:56px;line-height:1">✅</div>
+  <h2 id="exT" style="margin:8px 0 6px">¡Pedido enviado!</h2>
+  <p style="margin:0 0 16px">Te confirmamos por WhatsApp en unos minutos. Tu carrito quedó listo para un nuevo pedido.</p>
+  <button type="button" id="exOk" style="width:100%;background:#ffa000;color:#111;font-weight:900;min-height:52px;border-radius:14px">Seguir comprando</button>
+  <a id="exAgain" href="#" target="_blank" rel="noopener" style="display:block;margin-top:12px;font-weight:800">¿No se abrió WhatsApp? Volver a enviar</a>
+</div></div>
 <div class="ov" id="guia" hidden role="dialog" aria-modal="true" aria-labelledby="gT"><div class="box">
   <h3 id="gT">Pedir es así de fácil</h3>
   <div class="gs"><span>1</span><p><b>Elige tus productos</b>Búscalos por nombre o hablando 🎤 y toca <b>+</b>. Marca con ♡ lo que siempre compras.</p></div>
@@ -572,9 +579,18 @@ $('#confGo').addEventListener('click',e=>{
     conf(true);
     return;
   }
+  ultimoLink=orderLink();
   setWaPending(true);
   conf(false);
+  setTimeout(terminar,400);
 });
+let ultimoLink='';
+function terminar(){if(!waPending)return;
+  const it=items();if(it.length)ls.set('mm.last',{cart:Object.fromEntries(it.map(({id,c})=>[id,c])),at:Date.now()});
+  cart={};editDat=false;vacArm=false;clearTimeout(vacT);saveCart();datos();setWaPending(false);openSlip(false);
+  sec='Todo';$('#q').value='';chips();list();scrollTo({top:0});
+  $('#exAgain').hidden=!ultimoLink;if(ultimoLink)$('#exAgain').href=ultimoLink;ovr('#exito',true)}
+$('#exOk').addEventListener('click',()=>ovr('#exito',false));
 $('#waDone').addEventListener('click',()=>{
   ls.set('mm.last',{cart:Object.fromEntries(items().map(({id,c})=>[id,c])),at:Date.now()});
   cart={};
@@ -612,6 +628,7 @@ $('#q').addEventListener('input',()=>{if(sec!=='Todo'&&$('#q').value.trim()){sec
 $('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('#q').blur()}});
 addEventListener('scroll',()=>{$('#top').hidden=scrollY<900},{passive:true});
 $('#top').addEventListener('click',()=>{scrollTo({top:$('main').offsetTop-8,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+if(waPending)setTimeout(terminar,0);
 initCoverage();bigF();horario();setInterval(()=>{horario();link()},60000);chips();list();slip();datos();locUI();
 /* Actualización en vivo: trae la última versión y cambia precios y disponibilidad sin cerrar la app */
 let baseSk=null,chk=false;
