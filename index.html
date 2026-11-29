@@ -303,7 +303,8 @@ P.forEach(aplicaOf);
 const COMBOS=[{"id": "c6", "n": "Combo Gritería", "tag": "🎉 Purísima", "d": 11, "hasta": "2026-12-08", "it": [[16402, 1], [16380, 2], [16359, 1], [16400, 2], [16937, 1]]}, {"id": "c7", "n": "Combo Quincena grande", "tag": "💰 Quincena", "d": 11, "q": 1, "it": [[16123, 1], [15583, 1], [15750, 1], [19335, 1], [19802, 15], [16933, 1], [18276, 1], [21223, 1], [22580, 1], [19833, 1]]}, {"id": "c8", "n": "Combo Quincena básico", "tag": "💰 Quincena", "d": 8, "q": 1, "it": [[16121, 3], [15581, 2], [15750, 1], [19802, 6], [16934, 2], [22580, 1]]}, {"id": "c1", "n": "Combo Desayuno nica", "d": 10, "it": [[21384, 1], [19802, 6], [17830, 1], [16921, 2]]}, {"id": "c2", "n": "Combo Almuerzo listo", "d": 10, "it": [[20888, 1], [16121, 2], [17241, 2], [17335, 1]]}, {"id": "c3", "n": "Combo Cervecero", "d": 13, "it": [[23588, 8], [24187, 4]]}, {"id": "c4", "n": "Combo Despensa", "d": 9, "it": [[16123, 1], [15583, 1], [15750, 1], [19335, 1], [21010, 1], [17241, 5]]}, {"id": "c5", "n": "Combo Limpieza", "d": 8, "it": [[18277, 1], [17263, 1], [19778, 1]]}];
 const esQuincena=h=>{const d=+h.slice(8);return(d>=13&&d<=17)||d>=28||d<=2};
 const activo=c=>{const h=HOY();return!(c.hasta&&h>c.hasta)&&!(c.desde&&h<c.desde)&&!(c.q&&!esQuincena(h))};
-const C=COMBOS.filter(activo).map(c=>({...c,s:'Combos',combo:true,w:false}));
+const COMBOS_ON=false; // combos pausados: poner true para volver a mostrarlos
+const C=COMBOS.filter(c=>COMBOS_ON&&activo(c)).map(c=>({...c,s:'Combos',combo:true,w:false}));
 function cRefresh(){for(const c of C){c.parts=c.it.map(([id,q])=>({p:P.find(x=>x.id===id),q}));c.o=c.parts.some(x=>!x.p||x.p.o);c.full=c.parts.reduce((a,x)=>a+(x.p?x.p.p*x.q:0),0);c.p=Math.round(c.full*(100-c.d))/100}}
 cRefresh();
 const getP=id=>P.find(x=>String(x.id)===String(id))||C.find(x=>x.id===id);
