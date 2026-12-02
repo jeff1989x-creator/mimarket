@@ -166,6 +166,8 @@ details.seg summary{cursor:pointer;font-weight:800;list-style:none}details.seg s
 #menuP button[aria-pressed=true]{background:var(--o);color:#111}
 
 /* promociones */
+.okd{display:block;width:max-content;margin-top:4px;font-size:12.5px;font-weight:800;color:#17692f;background:#e3f4e8;padding:2px 9px;border-radius:999px}
+.prod.off .na{color:#b3261e;background:#fdecea;font-weight:800;padding:3px 10px;border-radius:999px;font-size:13px}
 .lanza{margin:14px 0 0;padding:12px 16px;border-radius:14px;background:#0a0a0a;color:#fff;display:flex;flex-direction:column;gap:2px}.lanza b{color:#ffa000;font-size:20px}.lanza span{font-size:14px;font-weight:700}
 .top .brand{padding-right:64px}
 .loco{margin:14px 0 4px}.loco .dcard{flex:none;width:auto;border-color:var(--o);box-shadow:0 4px 16px #ffa00033}
@@ -381,7 +383,7 @@ P.sort((a,b)=>SECS.indexOf(a.s)-SECS.indexOf(b.s)||a.n.localeCompare(b.n));
 const items=(order=cart)=>Object.entries(order).map(([id,c])=>{const p=getP(id);return ok(p)&&c>0?{...p,c}:null}).filter(Boolean);
 const tot=it=>{const sub=Math.round(it.reduce((a,i)=>a+lt(i),0)*100)/100;const env=it.length&&!(GRATIS&&sub>=GRATIS)&&!lanza()?ENVIO:0;return{sub,env,total:sub+env,aprox:it.some(i=>i.w)}};
 const prH=p=>p.combo?`<s class="old">${cs(p.full)}</s>${cs(p.p)}<span class="ofb">-${p.d}%</span>`:p.of?(p.of.n>1?`${cs(p.p)}<span class="ofb">${p.of.n}+ ‑${p.of.d}%</span>`:`<s class="old">${cs(p.p)}</s>${cs(ofP(p))}<span class="ofb">-${p.of.d}%</span>`):`${cs(p.p)}${p.w?'<small>/lb</small>':''}`;
-const card=(p,tag,cls)=>{const c=cart[p.id]||0;return `<div class="dcard" data-product-id="${p.id}"><div class="tag${p.tag?' of':cls}">${p.tag||tag}</div><div class="nm">${esc(p.n)}${p.w?'<small class="wt">por libra</small>':''}${p.combo?`<details class="trae"><summary>Ver qué trae</summary>${esc(cTxt(p))}</details>`:''}</div><div class="ft"><span class="price">${prH(p)}</span><div class="step">${c?`<button class="m" data-dec="${p.id}" aria-label="Quitar uno">−</button><b>${pq(c,p.w)}</b>`:''}<button data-inc="${p.id}" aria-label="Agregar ${esc(p.n)}">+</button></div></div></div>`};
+const card=(p,tag,cls)=>{const c=cart[p.id]||0;return `<div class="dcard" data-product-id="${p.id}"><div class="tag${p.tag?' of':cls}">${p.tag||tag}</div><div class="nm">${esc(p.n)}${p.w?'<small class="wt">por libra</small>':''}${p.combo?'':'<small class="okd">● Disponible</small>'}${p.combo?`<details class="trae"><summary>Ver qué trae</summary>${esc(cTxt(p))}</details>`:''}</div><div class="ft"><span class="price">${prH(p)}</span><div class="step">${c?`<button class="m" data-dec="${p.id}" aria-label="Quitar uno">−</button><b>${pq(c,p.w)}</b>`:''}<button data-inc="${p.id}" aria-label="Agregar ${esc(p.n)}">+</button></div></div></div>`};
 const railH=(k,t,l,tag,cls)=>l.length?`<div class="dhd"><h3>${t}</h3>${{c:'Combos',o:'Ofertas',f:'Favoritos'}[k]?`<button type="button" class="vt" data-sec="${{c:'Combos',o:'Ofertas',f:'Favoritos'}[k]}">Ver todos ›</button>`:''}</div><div class="rail" data-k="${k}" tabindex="0" aria-label="${esc(t)}">${l.map(p=>card(p,tag,cls)).join('')}</div>`:'';
 function dest(){const show=!$('#q').value.trim()&&sec==='Todo';const box=$('#dest');if(!show){box.innerHTML='';return}
   const keep={};box.querySelectorAll('.rail').forEach(r=>keep[r.dataset.k]=r.scrollLeft);
@@ -422,11 +424,11 @@ function stockOptions(product){
 }
 function productRow(p,toks){
   const name=toks.length?hl(p.n,toks):esc(p.n);
-  if(p.o)return `<div><div class="prod off" aria-disabled="true" data-product-id="${p.id}"><span class="fav" aria-hidden="true"></span><div class="n">${name}</div><span class="na">Agotado</span></div>${stockOptions(p)}</div>`;
+  if(p.o)return `<div><div class="prod off" aria-disabled="true" data-product-id="${p.id}"><span class="fav" aria-hidden="true"></span><div class="n">${name}</div><span class="na">No disponible</span></div>${stockOptions(p)}</div>`;
   const c=cart[p.id]||0;
   const f=fav.includes(p.id);
   const favorite=p.combo?'<span class="fav" aria-hidden="true">🎁</span>':`<button type="button" class="fav" data-fav="${p.id}" aria-pressed="${f}" aria-label="${f?'Quitar de favoritos':'Guardar en favoritos'}: ${esc(p.n)}">${f?'♥':'♡'}</button>`;
-  return `<div class="prod${p.combo?' cmb':''}" data-product-id="${p.id}">${favorite}<div class="n">${name}${p.w?'<small class="wt">por libra</small>':''}${p.combo?`<details class="trae"><summary>Ver qué trae</summary>${esc(cTxt(p))}</details>`:''}</div><span class="price">${prH(p)}</span><div class="step">${c?`<button class="m" data-dec="${p.id}" aria-label="Quitar uno">−</button><b>${pq(c,p.w)}</b>`:''}<button data-inc="${p.id}" aria-label="Agregar ${esc(p.n)}">+</button></div></div>`;
+  return `<div class="prod${p.combo?' cmb':''}" data-product-id="${p.id}">${favorite}<div class="n">${name}${p.w?'<small class="wt">por libra</small>':''}${p.combo?'':'<small class="okd">● Disponible</small>'}${p.combo?`<details class="trae"><summary>Ver qué trae</summary>${esc(cTxt(p))}</details>`:''}</div><span class="price">${prH(p)}</span><div class="step">${c?`<button class="m" data-dec="${p.id}" aria-label="Quitar uno">−</button><b>${pq(c,p.w)}</b>`:''}<button data-inc="${p.id}" aria-label="Agregar ${esc(p.n)}">+</button></div></div>`;
 }
 const mob=()=>matchMedia('(max-width:860px)').matches;
 function openSlip(on){const sl=$('#slip');if(!mob()){if(on)sl.scrollIntoView({behavior:'smooth'});return}
@@ -491,7 +493,7 @@ function slip(){
   const it=items(),t=tot(it);
   const gone=Object.keys(cart).map(id=>getP(id)).filter(p=>p?.o);
   const unavailable=gone.map(p=>`<div class="unavailable-cart">
-    <div class="msg">${esc(p.n)} está agotado y queda fuera de este pedido.
+    <div class="msg">${esc(p.n)} ya no está disponible y queda fuera de este pedido.
       <button type="button" class="rm" data-rm="${p.id}" aria-label="Quitar ${esc(p.n)} del pedido">✕</button>
     </div>
     ${stockOptions(p)}
