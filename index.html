@@ -242,6 +242,8 @@ details.seg summary{cursor:pointer;font-weight:800;list-style:none}details.seg s
       <label for="nom">Nombre</label><input id="nom" autocomplete="name">
       <label for="dir">Dirección</label><textarea id="dir" rows="2" placeholder="Ej.: De la iglesia 2 c. al lago, casa verde"></textarea>
       <label for="ref">Punto de referencia</label><input id="ref" placeholder="Opcional. Ej.: portón negro, frente al parque">
+      <label for="tel">Teléfono</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="Opcional. Ej.: 8888 8888">
+      <p class="note" style="margin:6px 0 0">🔒 Guardamos tus datos solo para atender tus pedidos.</p>
       <p class="mini">Guardamos tus datos solo en este teléfono para tu próximo pedido.</p>
       </div>
       <div id="locW"></div>
@@ -414,6 +416,7 @@ function list(){const raw=$('#q').value.trim();const words=norm(raw).split(/\s+/
   const home=!toks.length&&sec==='Todo';$('#chips').hidden=home;
   $('#tiles').innerHTML=home?`<div class="dhd"><h3>Secciones</h3></div><div class="tiles">${SECS.filter(x=>SECN(x)).map(x=>`<button type="button" class="tile" data-sec="${esc(x)}"><span>${SICON[x]}</span>${esc(x)}<small>${SECN(x)}</small></button>`).join('')}</div>`:'';
   if(home){$('#info').innerHTML='';$('#list').innerHTML='';dest();return}
+  if(toks.length&&typeof regBusqueda==='function')regBusqueda(raw.toLowerCase(),l.filter(p=>!p.o).length);
   $('#info').innerHTML=toks.length?`<div class="info"><span>${l.length} ${l.length===1?'producto':'productos'} para “${esc(raw)}”</span><button type="button" data-clear="1">Borrar</button></div>`
     :`<div class="info"><span>${sec==='Combos'?`🎁 Combos hasta el 31 de diciembre`:sec==='Ofertas'?`🔥 Ofertas hasta el 31 de diciembre`:sec==='Favoritos'?'❤️ Mis favoritos':(SICON[sec]||'')+' '+esc(sec)} · ${l.length}</span><button type="button" data-sec="Todo">← Inicio</button></div>`;
   l=[...l.filter(p=>!p.o),...l.filter(p=>p.o)];
@@ -521,7 +524,7 @@ function slip(){
   $('#barTxt').textContent=it.length?`${it.length} ${it.length===1?'producto':'productos'} · ${ships?cs(t.total):'Subtotal '+cs(t.sub)}`:'Revisá tu pedido';
   link();extras();repeatBox();
 }
-function msg(){const it=items(),t=tot(it);const L=['*Pedido MiMarket a domicilio*',''];
+function msg(){const it=items(),t=tot(it);const L=['*Pedido MiMarket a domicilio*',`Pedido #${pid()}`,''];
   for(const i of it){if(i.combo){const tt=Math.round(i.p*i.c*100)/100,f=i.p/i.full;let acc=0;L.push(`🎁 ${i.c} x ${i.n} (-${i.d}%): ${cs(tt)}`);
     i.parts.forEach((x,k)=>{const q=x.q*i.c;const ln=k===i.parts.length-1?Math.round((tt-acc)*100)/100:Math.round(x.p.p*q*f*100)/100;acc+=ln;L.push(`   ${q} x ${x.p.n} (combo) — ${cs(ln)} (#${x.p.id})`)});continue}
   L.push(`${i.c}${i.w?' lb':''} x ${i.n}${i.of&&i.c>=(i.of.n||1)?` (${i.of.loco?'precio loco':'oferta'} -${i.of.d}%)`:''} — ${cs(lt(i))} (#${i.id})`)}
@@ -577,6 +580,23 @@ $('#send').addEventListener('click',e=>{
     $(field).scrollIntoView({behavior:'smooth',block:'center'});
   }
 });
+/* ===== Registro para el panel del dueño ===== */
+const REG=''; // URL de la aplicación web de Google Apps Script
+const DEV=(()=>{let d=ls.get('mm.dev',null);if(!d){d=Math.random().toString(36).slice(2,10);ls.set('mm.dev',d)}return d})();
+let PID=ls.get('mm.pid',null);
+function pid(){if(!PID){PID='MM-'+Date.now().toString(36).slice(-6).toUpperCase();ls.set('mm.pid',PID)}return PID}
+function reg(d){if(!REG)return;d.dev=DEV;const b=JSON.stringify(d);
+  try{if(navigator.sendBeacon&&navigator.sendBeacon(REG,new Blob([b],{type:'text/plain'})))return}catch(e){}
+  try{fetch(REG,{method:'POST',mode:'no-cors',body:b,keepalive:true}).catch(()=>{})}catch(e){}}
+function regPedido(){const id=pid();if(ls.get('mm.pidReg',null)===id)return;ls.set('mm.pidReg',id);const it=items(),t=tot(it);
+  reg({tipo:'pedido',id,nom:$('#nom').value.trim(),tel:($('#tel')||{value:''}).value.trim(),dir:$('#dir').value.trim(),ref:$('#ref').value.trim(),barrio:zone||'',
+    ubi:LOC?`https://maps.google.com/?q=${LOC.lat},${LOC.lng}`:'',pago:$('#pago').value,nota:$('#nota').value.trim(),sub:t.sub,env:t.env,tot:t.total,
+    items:it.map(i=>({id:i.id,n:i.n,s:i.s||'',c:i.c,p:i.p,lt:Math.round(lt(i)*100)/100}))})}
+const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+(()=>{const h=HOY();if(ls.get('mm.vday',null)!==h){ls.set('mm.vday',h);reg({tipo:'visita',ev:'abrió',inst:standalone(),pant:innerWidth+'x'+innerHeight})}})();
+addEventListener('appinstalled',()=>reg({tipo:'visita',ev:'instaló',inst:true,pant:innerWidth+'x'+innerHeight}));
+let busqT=0,busqUlt='';
+function regBusqueda(q,n){clearTimeout(busqT);if(n||q.length<3)return;busqT=setTimeout(()=>{if(q===busqUlt)return;busqUlt=q;reg({tipo:'busqueda',q})},2500)}
 $('#confGo').addEventListener('click',e=>{
   if(problem()){
     e.preventDefault();
@@ -590,16 +610,17 @@ $('#confGo').addEventListener('click',e=>{
     return;
   }
   ultimoLink=orderLink();
+  regPedido();
   setWaPending(true);
   conf(false);
   setTimeout(waAbierto,300);
 });
 function waAbierto(){if(!waPending)return;const l=ultimoLink||orderLink();$('#waOtra').href=l;ovr('#waAb',true)}
-$('#waSi').addEventListener('click',()=>{ovr('#waAb',false);terminar()});
+$('#waSi').addEventListener('click',()=>{reg({tipo:'estado',id:pid(),estado:'Enviado'});ovr('#waAb',false);terminar()});
 $('#waNo').addEventListener('click',()=>{ovr('#waAb',false);setWaPending(false)});
 $('#waOtra').addEventListener('click',e=>{if(!items().length){e.preventDefault()}});
 let ultimoLink='';
-function terminar(){if(!waPending)return;
+function terminar(){if(!waPending)return;PID=null;ls.set('mm.pid',null);
   const it=items();if(it.length)ls.set('mm.last',{cart:Object.fromEntries(it.map(({id,c})=>[id,c])),at:Date.now()});
   cart={};editDat=false;vacArm=false;clearTimeout(vacT);saveCart();datos();setWaPending(false);openSlip(false);
   sec='Todo';$('#q').value='';chips();list();scrollTo({top:0});
