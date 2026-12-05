@@ -46,7 +46,7 @@ main{max-width:1240px;margin:0 auto;padding:22px max(5vw,16px) 110px;display:gri
 .dcard .tag{background:#0a0a0a;color:var(--o);font-weight:800;font-size:13px;padding:6px 10px}
 .dcard .nm{padding:10px 10px 4px;font-weight:800;line-height:1.2;flex:1;font-size:15px}
 .dcard .ft{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:8px 10px 10px}
-.dcard .ft .step button{min-width:38px;min-height:38px}
+.dcard .ft .step button{min-width:38px;min-height:38px}.dcard .ft{flex-wrap:wrap;row-gap:6px}.dcard .ft .step{margin-left:auto}
 .lines .ln{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 12px;padding:9px 0}
 .lines .ln+.ln{border-top:1px solid var(--line)}
 .lines .lt{grid-column:1/-1;font-weight:800;line-height:1.25}
@@ -463,13 +463,21 @@ function setWaPending(pending){
   ls.set('mm.waPending',waPending);
   $('#waPending').hidden=!waPending;
 }
+function stepHTML(p){const c=cart[p.id]||0;return `${c?`<button class="m" data-dec="${p.id}" aria-label="Quitar uno">−</button><b>${pq(c,p.w)}</b>`:''}<button data-inc="${p.id}" aria-label="Agregar ${esc(p.n)}">+</button>`}
+/* Al tocar + o − en un producto de la lista, solo se cambia ese producto: la página no salta ni se mueve */
+function stepsInPlace(button){const card=button&&button.closest('[data-product-id]');if(!card||$('#slip').contains(card))return false;
+  const id=card.dataset.productId,p=getP(id);if(!p)return false;const key=button.dataset.dec&&cart[id]?'dec':'inc';
+  document.querySelectorAll(`[data-product-id="${id}"] .step`).forEach(st=>{if(!$('#slip').contains(st))st.innerHTML=stepHTML(p)});
+  const again=card.querySelector(`[data-${key}="${id}"]`)||card.querySelector('[data-inc]');if(again)again.focus({preventScroll:true});return true}
 function saveCart(button){
   const inLines=button&&$('#lines').contains(button)&&document.activeElement===button;
   const focusKey=inLines&&(button.dataset.inc||button.dataset.dec||button.dataset.rm);
   ls.set('mm.cart',cart);
   setWaPending(false);
-  list();
+  const y=scrollY;
+  if(!stepsInPlace(button))list();
   slip();
+  if(Math.abs(scrollY-y)>2&&!(button&&$('#slip').contains(button)))scrollTo({top:y});
   if(focusKey){
     const key=button.dataset.dec?'dec':'inc';
     const next=$(`#lines [data-${key}="${focusKey}"]`)||$('#lines button')||$(mob()?'#slipClose':'#q');
