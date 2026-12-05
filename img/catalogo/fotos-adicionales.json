@@ -1,5 +1,14 @@
 {
   "fotos": {
+    "15467": {
+      "nombre": "Ajo listo con perejil Don Julio 240 g",
+      "archivo": "img/catalogo/15467.webp",
+      "fuente": "https://www.maxidespensa.com.sv/ajo-con-perejil-don-julio-240-ml/p",
+      "autor": "Maxi Despensa El Salvador",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "15479": {
       "nombre": "Azistin Lavanda 450 ml",
       "archivo": "img/catalogo/15479.webp",
@@ -90,6 +99,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "16346": {
+      "nombre": "Café Presto stick caja 80 unidades",
+      "archivo": "img/catalogo/16346.webp",
+      "fuente": "https://distribuidorajiron.com.ni/es/cafes/510-cafe-presto-dispensador-80-sobres.html",
+      "autor": "Distribuidora Jirón Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "16402": {
       "nombre": "Caramelos rellenos surtidos (120 unidades)",
       "archivo": "img/catalogo/16402.webp",
@@ -112,6 +130,15 @@
       "nombre": "Caracolitos Milano 200 g",
       "archivo": "img/catalogo/16423.webp",
       "fuente": "https://www.launion.com.ni/pasta-milano-caracolitos-200gr-ni/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16902": {
+      "nombre": "Café instantáneo 1820 vaso 250 g",
+      "archivo": "img/catalogo/16902.webp",
+      "fuente": "https://www.launion.com.ni/cafe-1820-instantaneo-frasco-250gr/p",
       "autor": "La Unión Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
@@ -158,6 +185,42 @@
       "archivo": "img/catalogo/17269.webp",
       "fuente": "https://www.launion.com.ni/cremora-coffe-mate-original-311-g/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17695": {
+      "nombre": "Colcafé cappuccino vainilla 18 g",
+      "archivo": "img/catalogo/17695.webp",
+      "fuente": "https://www.maxidespensa.com.sv/colcafe-cappuccino-french-vainilla-18-g-8/p",
+      "autor": "Maxi Despensa El Salvador",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17832": {
+      "nombre": "Crema de hongos Maggi 65 g",
+      "archivo": "img/catalogo/17832.webp",
+      "fuente": "https://www.nestleprofessional-latam.com/sv/maggi/crema-de-hongos-sobre-65g",
+      "autor": "Nestlé Professional Centroamérica",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17834": {
+      "nombre": "Crema de mariscos Maggi 80 g",
+      "archivo": "img/catalogo/17834.webp",
+      "fuente": "https://www.latorre.com.gt/crema-mariscos-maggi-3406/p",
+      "autor": "Supermercados La Torre",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17837": {
+      "nombre": "Crema de pollo Maggi 64 g",
+      "archivo": "img/catalogo/17837.webp",
+      "fuente": "https://www.lacolonia.com/crema-maggi-pollo-64-gr-ref088169431187/p",
+      "autor": "Supermercados La Colonia Honduras",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -365,6 +428,24 @@
       "archivo": "img/catalogo/18859.webp",
       "fuente": "https://www.walmart.com.ni/desinfectante-multiusos-fabuloso-manzana-900ml/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18951": {
+      "nombre": "Salsita de carne Heinz 90 g",
+      "archivo": "img/catalogo/18951.webp",
+      "fuente": "https://www.walmart.com.hn/salsita-heinz-carne-90gr-2/p",
+      "autor": "Walmart Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18953": {
+      "nombre": "Salsita de hongos Heinz 90 g",
+      "archivo": "img/catalogo/18953.webp",
+      "fuente": "https://www.walmart.com.hn/salsita-heinz-hongos-90gr-1/p",
+      "autor": "Walmart Honduras",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -585,6 +666,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "20705": {
+      "nombre": "Mayonesa Ana Belly 400 g",
+      "archivo": "img/catalogo/20705.webp",
+      "fuente": "https://www.maxidespensa.com.gt/mayonesa-ana-belly-doy-pack-400g/p",
+      "autor": "Maxi Despensa Guatemala",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "20796": {
       "nombre": "Mirinda 500 ml",
       "archivo": "img/catalogo/20796.webp",
@@ -608,6 +698,42 @@
       "archivo": "img/catalogo/21126.webp",
       "fuente": "https://www.walmart.com.ni/refresco-gaseoso-mirinda-3000ml/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21192": {
+      "nombre": "Nescafé 200 g",
+      "archivo": "img/catalogo/21192.webp",
+      "fuente": "https://www.walmart.com.ni/cafe-soluble-nescafe-clasico-200gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21194": {
+      "nombre": "Nescafé Clásico 120 g",
+      "archivo": "img/catalogo/21194.webp",
+      "fuente": "https://www.walmart.com.ni/cafe-soluble-nescafe-clasico-120-gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21196": {
+      "nombre": "Nescafé Clásico 60 g",
+      "archivo": "img/catalogo/21196.webp",
+      "fuente": "https://super-del-corral.myshopify.com/products/nescafe-clasico-60-grs",
+      "autor": "Supermercado Del Corral Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21197": {
+      "nombre": "Nescafé Gold 100 g",
+      "archivo": "img/catalogo/21197.webp",
+      "fuente": "https://farmacorp.com/products/7613031154111",
+      "autor": "Farmacorp",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1242,6 +1368,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24583": {
+      "nombre": "Café Casa del Café espresso 400 g",
+      "archivo": "img/catalogo/24583.webp",
+      "fuente": "https://www.walmart.com.ni/cafe-casa-del-cafe-espresso-molido-400g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24628": {
       "nombre": "Helado cono Krunchy Dos Pinos",
       "archivo": "img/catalogo/24628.webp",
@@ -1373,6 +1508,15 @@
       "archivo": "img/catalogo/24922.webp",
       "fuente": "https://www.launion.com.ni/desinf-fabuloso-mar-fresco-900ml/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24948": {
+      "nombre": "Té de Jamaica Badia 25 bolsitas",
+      "archivo": "img/catalogo/24948.webp",
+      "fuente": "https://badiaspices.com/product/hibiscus-tea-bags-25-bags/",
+      "autor": "Badia Spices",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
