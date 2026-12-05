@@ -581,7 +581,7 @@ $('#send').addEventListener('click',e=>{
   }
 });
 /* ===== Registro para el panel del dueño ===== */
-const REG=''; // URL de la aplicación web de Google Apps Script
+const REG='https://script.google.com/macros/s/AKfycbx1zCv8SVvGgzkpECDTfpvR2e93NxctDYnV7Jwh6imP9mYOAfEcHq25n0G_sr8lBWCNug/exec'; // URL de la aplicación web de Google Apps Script
 const DEV=(()=>{let d=ls.get('mm.dev',null);if(!d){d=Math.random().toString(36).slice(2,10);ls.set('mm.dev',d)}return d})();
 let PID=ls.get('mm.pid',null);
 function pid(){if(!PID){PID='MM-'+Date.now().toString(36).slice(-6).toUpperCase();ls.set('mm.pid',PID)}return PID}
