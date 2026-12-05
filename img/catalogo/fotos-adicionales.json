@@ -27,6 +27,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "15568": {
+      "nombre": "Axe aerosol Dark Temptation 150 ml",
+      "archivo": "img/catalogo/15568.webp",
+      "fuente": "https://www.supermaxi.com/producto/desodorante-en-aerosol-corporal-dark-temptation-axe-150-ml-897673",
+      "autor": "Supermaxi Ecuador",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "15569": {
       "nombre": "Axe aerosol Epic Fresh 150 ml",
       "archivo": "img/catalogo/15569.webp",
@@ -324,6 +333,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "20222": {
+      "nombre": "Jugo Kerns Pera lata",
+      "archivo": "img/catalogo/20222.webp",
+      "fuente": "https://www.walmart.com.ni/nectar-kerns-pera-lata-340ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "20796": {
       "nombre": "Mirinda 500 ml",
       "archivo": "img/catalogo/20796.webp",
@@ -419,6 +437,15 @@
       "archivo": "img/catalogo/21684.webp",
       "fuente": "https://www.launion.com.ni/desodorante-rexona-powder-dry-en-barra-45-g/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21687": {
+      "nombre": "Rexona aerosol Aloe Vera 150 ml",
+      "archivo": "img/catalogo/21687.webp",
+      "fuente": "https://www.walmart.com.ni/desodorante-rexona-mujer-bamboo-en-spray-90-g/p",
+      "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -558,6 +585,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "22484": {
+      "nombre": "Suavitel Primavera doypack 720 ml",
+      "archivo": "img/catalogo/22484.webp",
+      "fuente": "https://www.super99.com/10063854-suav-primaveral-pack",
+      "autor": "Super 99",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "22727": {
       "nombre": "Salsa de soya McCormick 296 ml",
       "archivo": "img/catalogo/22727.webp",
@@ -567,10 +603,37 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24203": {
+      "nombre": "Yogurt La Perfecta fresa 125 g",
+      "archivo": "img/catalogo/24203.webp",
+      "fuente": "https://www.walmart.com.ni/yogurt-la-perfecta-bat-fresa-125gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24204": {
+      "nombre": "Yogurt La Perfecta fresa 750 g",
+      "archivo": "img/catalogo/24204.webp",
+      "fuente": "https://www.launion.com.ni/yogurt-la-perfecta-bebi-fresa-750gr/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24206": {
       "nombre": "Yogurt La Perfecta fresa y moras 750 g",
       "archivo": "img/catalogo/24206.webp",
       "fuente": "https://www.launion.com.ni/yoghurt-fresa-moras-lp-750g-4/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24207": {
+      "nombre": "Yogurt La Perfecta fresa y banano 200 g",
+      "archivo": "img/catalogo/24207.webp",
+      "fuente": "https://www.launion.com.ni/yoghurt-fresa-banano-lp-200g-8/p",
       "autor": "La Unión Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
@@ -608,6 +671,15 @@
       "archivo": "img/catalogo/24922.webp",
       "fuente": "https://www.launion.com.ni/desinf-fabuloso-mar-fresco-900ml/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "25038": {
+      "nombre": "Pringles Original 149 g",
+      "archivo": "img/catalogo/25038.webp",
+      "fuente": "https://elyerromenu.com/b/nuevacash/product/snack-pringles-original-149g",
+      "autor": "NuevaCash en El Yerro",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
