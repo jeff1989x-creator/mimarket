@@ -1,5 +1,14 @@
 {
   "fotos": {
+    "15479": {
+      "nombre": "Azistin Lavanda 450 ml",
+      "archivo": "img/catalogo/15479.webp",
+      "fuente": "https://compreloadomicilio.com/ni/producto/blanqueadores-con-fragancias/azistin-lavanda-450ml-4839",
+      "autor": "Cómprelo a Domicilio Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "15482": {
       "nombre": "Azistin Lavanda 900 ml",
       "archivo": "img/catalogo/15482.webp",
@@ -90,6 +99,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "16419": {
+      "nombre": "Caracol Anita 170 g",
+      "archivo": "img/catalogo/16419.webp",
+      "fuente": "https://lacolonia.com.ni/producto/1300451",
+      "autor": "La Colonia Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16423": {
+      "nombre": "Caracolitos Milano 200 g",
+      "archivo": "img/catalogo/16423.webp",
+      "fuente": "https://www.launion.com.ni/pasta-milano-caracolitos-200gr-ni/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "16911": {
       "nombre": "Café molido 1820 200 g",
       "archivo": "img/catalogo/16911.webp",
@@ -122,6 +149,15 @@
       "archivo": "img/catalogo/17269.webp",
       "fuente": "https://www.launion.com.ni/cremora-coffe-mate-original-311-g/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17961": {
+      "nombre": "Cremora Seda frasco 16 oz",
+      "archivo": "img/catalogo/17961.webp",
+      "fuente": "https://distribuidorajiron.com.ni/es/inicio/7442-cremora-seda-de-16-onzas.html",
+      "autor": "Distribuidora Jirón Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -216,6 +252,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "18605": {
+      "nombre": "Dogui cachorro 454 g",
+      "archivo": "img/catalogo/18605.webp",
+      "fuente": "https://abrasa.com.ni/index.php/producto/view?idarticulo=04855",
+      "autor": "ABRASA Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18608": {
+      "nombre": "Don Gato 454 g",
+      "archivo": "img/catalogo/18608.webp",
+      "fuente": "https://www.maxipali.co.cr/alimento-para-gatos-don-gato-454gr-4/p",
+      "autor": "Maxi Palí Costa Rica",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "18639": {
       "nombre": "Dulce de leche Nestlé",
       "archivo": "img/catalogo/18639.webp",
@@ -266,6 +320,15 @@
       "archivo": "img/catalogo/18850.webp",
       "fuente": "https://www.launion.com.ni/desinfectante-multiusos-fabuloso-citricos-y-frutas-900ml/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18854": {
+      "nombre": "Fabuloso Lavanda 450 ml",
+      "archivo": "img/catalogo/18854.webp",
+      "fuente": "https://www.superxtra.com/desinfectante-fabuloso-lavanda-450-ml/p",
+      "autor": "Súper Xtra Panamá",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -423,11 +486,74 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19988": {
+      "nombre": "Mantequilla La Perfecta 100 g",
+      "archivo": "img/catalogo/19988.webp",
+      "fuente": "https://www.launion.com.ni/mantequilla-la-perfecta-en-barra-100-g/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20081": {
+      "nombre": "Jabón Protex Aloe 110 g",
+      "archivo": "img/catalogo/20081.webp",
+      "fuente": "https://arrocha.com/products/jabon-de-tocador-antibacterial-protex-aloe-110-g",
+      "autor": "Farmacias Arrocha Panamá",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20086": {
+      "nombre": "Jabón Protex Fresh 110 g",
+      "archivo": "img/catalogo/20086.webp",
+      "fuente": "https://www.foodbarnpa.com/producto/protex-fresh-110-g",
+      "autor": "Foodbarn Panamá",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20087": {
+      "nombre": "Jabón Protex Limpieza Profunda 110 g",
+      "archivo": "img/catalogo/20087.webp",
+      "fuente": "https://farmaciaspasteur.com.co/products/jabon-protex-limpieza-profunda-barra-110-g?variant=51804132442358",
+      "autor": "Farmacias Pasteur Colombia",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20220": {
+      "nombre": "Jugo Kerns Melocotón lata",
+      "archivo": "img/catalogo/20220.webp",
+      "fuente": "https://www.maxidespensa.com.gt/nectar-kerns-melocoton-330ml/p",
+      "autor": "Maxi Despensa Guatemala",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "20222": {
       "nombre": "Jugo Kerns Pera lata",
       "archivo": "img/catalogo/20222.webp",
       "fuente": "https://www.walmart.com.ni/nectar-kerns-pera-lata-340ml/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20452": {
+      "nombre": "Leche evaporada Ideal 315 g",
+      "archivo": "img/catalogo/20452.webp",
+      "fuente": "https://www.nestleprofessional-latam.com/gt/ideal/leche-evaporada-entera-315g",
+      "autor": "Nestlé Professional",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20476": {
+      "nombre": "Leche Nutri Lety en polvo 420 g",
+      "archivo": "img/catalogo/20476.webp",
+      "fuente": "https://www.launion.com.ni/nutri-lety",
+      "autor": "La Unión Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -495,6 +621,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21577": {
+      "nombre": "Pringles Original 40 g",
+      "archivo": "img/catalogo/21577.webp",
+      "fuente": "https://www.sladke-potreby.cz/pringles-original-12-x-40-g/",
+      "autor": "Sladké Potřeby",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "21639": {
       "nombre": "Pepsi 1 litro",
       "archivo": "img/catalogo/21639.webp",
@@ -527,6 +662,24 @@
       "archivo": "img/catalogo/21650.webp",
       "fuente": "https://www.launion.com.ni/refresco-gaseosa-pepsi-reg-lata-335-ml/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21676": {
+      "nombre": "Rojita 1 litro",
+      "archivo": "img/catalogo/21676.webp",
+      "fuente": "https://www.lacolonia.com.ni/Product/Detail/1490250/gaseosa-rojita-pet-1-lt-002066-und-rojita",
+      "autor": "La Colonia Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21678": {
+      "nombre": "Rojita 2 litros retornable",
+      "archivo": "img/catalogo/21678.webp",
+      "fuente": "https://www.walmart.com.ni/pepsi-bebida-gaseosa-rojita-2000ml/p",
+      "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -810,6 +963,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "22485": {
+      "nombre": "Suavitel Primaveral doypack 670 ml",
+      "archivo": "img/catalogo/22485.webp",
+      "fuente": "https://www.superselectos.com/products-landing/SUAVITELNEWBLUE?productId=102648",
+      "autor": "Súper Selectos El Salvador",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22488": {
+      "nombre": "Suavitel Vainilla 850 ml",
+      "archivo": "img/catalogo/22488.webp",
+      "fuente": "https://supermix.com.do/products/suavitel-suavizante-vainilla-850-ml",
+      "autor": "Supermix República Dominicana",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "22489": {
       "nombre": "Suavitel Vainilla doypack 670 ml",
       "archivo": "img/catalogo/22489.webp",
@@ -850,6 +1021,24 @@
       "nombre": "Salsa Natura Ketchup 100 g",
       "archivo": "img/catalogo/22753.webp",
       "fuente": "https://www.walmart.com.ni/naturas-ketchup-salsa-de-tomate-100g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "23359": {
+      "nombre": "Tornillos Roma 200 g",
+      "archivo": "img/catalogo/23359.webp",
+      "fuente": "https://lacolonia.com.ni/producto/1300727",
+      "autor": "La Colonia Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24139": {
+      "nombre": "Vinagre de manzana Goya 16 oz",
+      "archivo": "img/catalogo/24139.webp",
+      "fuente": "https://www.walmart.com.ni/vinagre-cidra-de-manzana-goya-473ml-ni41/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
@@ -896,6 +1085,15 @@
       "archivo": "img/catalogo/24209.webp",
       "fuente": "https://www.walmart.com.ni/yogurt-la-perfecta-bebible-manzana-200gr/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24271": {
+      "nombre": "Yogurt Lala Aloe manzana verde 200 g",
+      "archivo": "img/catalogo/24271.webp",
+      "fuente": "https://www.tunicaragua.com/index.php/es/component/virtuemart/?view=productdetails&virtuemart_category_id=401&virtuemart_product_id=10977",
+      "autor": "Tu Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -981,6 +1179,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24794": {
+      "nombre": "Suavitel Aroma de Sol 800 ml",
+      "archivo": "img/catalogo/24794.webp",
+      "fuente": "https://farmaciacalderon.com/products/suavitel-complete-fresco-aroma-de-sol-con-800ml",
+      "autor": "Farmacia Calderón",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24795": {
+      "nombre": "Suavitel Anochecer 800 ml",
+      "archivo": "img/catalogo/24795.webp",
+      "fuente": "https://farmaciacalderon.com/products/suavitel-complete-aroma-anochecer-con-800ml?variant=39595810226247",
+      "autor": "Farmacia Calderón",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24796": {
       "nombre": "Suavitel Primaveral doypack 1.8 L",
       "archivo": "img/catalogo/24796.webp",
@@ -1031,6 +1247,15 @@
       "archivo": "img/catalogo/25038.webp",
       "fuente": "https://elyerromenu.com/b/nuevacash/product/snack-pringles-original-149g",
       "autor": "NuevaCash en El Yerro",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "25039": {
+      "nombre": "Pringles Crema y Cebolla 149 g",
+      "archivo": "img/catalogo/25039.webp",
+      "fuente": "https://www.launion.com.ni/papas-pringles-crema-y-cebolla-nav-149gr/p",
+      "autor": "La Unión Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
