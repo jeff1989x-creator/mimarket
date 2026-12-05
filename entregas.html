@@ -39,15 +39,13 @@ button:disabled{opacity:.5}
 <body>
 <main>
   <div class="top">
-    <div><h1>🛵 Entregas MiMarket</h1><div class="mut">Para el personal: marcá cada pedido de la app cuando se entregue.</div></div>
+    <div><h1>🛵 Entregas MiMarket</h1><div class="mut" id="sub">Para el personal: marcá cada pedido de la app cuando se entregue.</div></div>
     <button type="button" class="sec" id="salir" hidden>Salir</button>
   </div>
 
   <section class="card" id="entrar">
-    <label for="quien">Tu nombre</label>
-    <input id="quien" autocomplete="name" maxlength="40" placeholder="Ej.: Carlos">
-    <label for="pin">Clave de entregas</label>
-    <input id="pin" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="La clave te la da el dueño">
+    <label for="pin">Tu clave de entregas</label>
+    <input id="pin" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="Cada repartidor tiene su clave">
     <div class="row"><button type="button" id="entrarB">Entrar</button></div>
   </section>
 
@@ -80,7 +78,8 @@ async function api(params){
   const r=await fetch(u,{redirect:'follow'});const j=await r.json();
   if(!j.ok&&/Clave incorrecta/.test(j.msg)){ls.set('ent.pin','');ver()}
   return j}
-function ver(){const dentro=!!ls.get('ent.pin');$('#entrar').hidden=dentro;$('#app').hidden=!dentro;$('#salir').hidden=!dentro;$('#quien').value=ls.get('ent.quien');if(dentro)cargar()}
+function ver(){const dentro=!!ls.get('ent.pin');$('#entrar').hidden=dentro;$('#app').hidden=!dentro;$('#salir').hidden=!dentro;
+  $('#sub').textContent=dentro&&ls.get('ent.quien')?`👤 ${ls.get('ent.quien')} · marcá cada pedido apenas lo entregués.`:'Para el personal: marcá cada pedido de la app cuando se entregue.';if(dentro)cargar()}
 async function cargar(){
   const l=$('#lista');l.textContent='Cargando…';
   try{const j=await api({accion:'pendientes'});l.textContent='';
@@ -98,9 +97,15 @@ async function cargar(){
   }catch(err){l.textContent='';aviso('No hay conexión con el registro. Revisá el internet e intentá otra vez.',false)}}
 let armado=null;
 document.addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b)return;
-  if(b.id==='entrarB'){const q=$('#quien').value.trim(),p=$('#pin').value.trim();if(!q||!p){aviso('Escribí tu nombre y la clave.',false);return}
-    ls.set('ent.quien',q);ls.set('ent.pin',p);$('#pin').value='';aviso('');ver();return}
-  if(b.id==='salir'){ls.set('ent.pin','');aviso('');ver();return}
+  if(b.id==='entrarB'){const p=$('#pin').value.trim();if(!p){aviso('Escribí tu clave.',false);return}
+    b.disabled=true;ls.set('ent.pin',p);ls.set('ent.quien','');
+    try{const j=await api({accion:'yo'});
+      if(j.ok){ls.set('ent.quien',j.nombre||'');$('#pin').value='';aviso('¡Hola '+(j.nombre||'')+'!',true)}
+      else if(/Clave incorrecta|intentos/.test(j.msg)){ls.set('ent.pin','');aviso(j.msg,false)}
+      else{$('#pin').value='';aviso('')}}
+    catch(err){ls.set('ent.pin','');aviso('No hay conexión. Revisá el internet e intentá otra vez.',false)}
+    finally{b.disabled=false}ver();return}
+  if(b.id==='salir'){ls.set('ent.pin','');ls.set('ent.quien','');aviso('');ver();return}
   if(b.id==='recargar'){aviso('');cargar();return}
   if(b.dataset.est){const id=b.dataset.manual?$('#num').value.trim():b.dataset.id;if(!id){aviso('Escribí el número del pedido.',false);return}
     if(b.dataset.est==='Cancelado'&&armado!==b){armado=b;const t=b.textContent;b.textContent='¿Seguro? Tocá otra vez';setTimeout(()=>{if(armado===b){armado=null;b.textContent=t}},4000);return}
