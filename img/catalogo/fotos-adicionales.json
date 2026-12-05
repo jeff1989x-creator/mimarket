@@ -189,6 +189,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "17413": {
+      "nombre": "Chocolate Ferrero Rocher 3 unidades",
+      "archivo": "img/catalogo/17413.webp",
+      "fuente": "https://www.launion.com.ni/chocolates-ferrero-rocher-t3-37-5-g/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "17695": {
       "nombre": "Colcafé cappuccino vainilla 18 g",
       "archivo": "img/catalogo/17695.webp",
@@ -230,6 +239,15 @@
       "archivo": "img/catalogo/17961.webp",
       "fuente": "https://distribuidorajiron.com.ni/es/inicio/7442-cremora-seda-de-16-onzas.html",
       "autor": "Distribuidora Jirón Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18085": {
+      "nombre": "De Todito Fiesta 105 g",
+      "archivo": "img/catalogo/18085.webp",
+      "fuente": "https://www.launion.com.ni/detodito-fiesta-snax-105gr/p",
+      "autor": "La Unión Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -477,6 +495,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19158": {
+      "nombre": "Galleta Príncipe limón 85 g",
+      "archivo": "img/catalogo/19158.webp",
+      "fuente": "https://www.launion.com.ni/galleta-principe-limon-marinela-85gr/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19191": {
       "nombre": "Gerber pera vaso",
       "archivo": "img/catalogo/19191.webp",
@@ -666,6 +693,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "20692": {
+      "nombre": "Mega Pizza 30 g",
+      "archivo": "img/catalogo/20692.webp",
+      "fuente": "https://www.aguilaentrevolcanes.com/shop/golosina-bocadeli-mega-trompetas-pizza-30g-x-docena-11559",
+      "autor": "Águila Entre Volcanes",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "20705": {
       "nombre": "Mayonesa Ana Belly 400 g",
       "archivo": "img/catalogo/20705.webp",
@@ -788,6 +824,15 @@
       "archivo": "img/catalogo/21482.webp",
       "fuente": "https://www.superxtra.com/panales-desechables-para-adultos-slip-comfort-m-tena-7501019054068/p",
       "autor": "Super Xtra Panamá",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21574": {
+      "nombre": "Papitas Zibas crema y especias 23 g",
+      "archivo": "img/catalogo/21574.webp",
+      "fuente": "https://www.walmart.co.cr/snack-papa-zibas-crema-23gr/p",
+      "autor": "Walmart Costa Rica",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1224,6 +1269,33 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "23332": {
+      "nombre": "Torti Chip 150 g",
+      "archivo": "img/catalogo/23332.webp",
+      "fuente": "https://www.walmart.com.ni/tortichips-limon-150-gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "23336": {
+      "nombre": "Tortrix barbacoa 150 g",
+      "archivo": "img/catalogo/23336.webp",
+      "fuente": "https://www.walmart.com.gt/tortrix-bbq-150gr-7/p",
+      "autor": "Walmart Guatemala",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "23339": {
+      "nombre": "Tortrix picante 150 g",
+      "archivo": "img/catalogo/23339.webp",
+      "fuente": "https://www.launion.com.ni/tortrix-picante-150-gr-4/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "23359": {
       "nombre": "Tornillos Roma 200 g",
       "archivo": "img/catalogo/23359.webp",
@@ -1449,6 +1521,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24712": {
+      "nombre": "Tortrix taco chile 170 g",
+      "archivo": "img/catalogo/24712.webp",
+      "fuente": "https://www.launion.com.ni/tortrix-chilero-170gr/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24794": {
       "nombre": "Suavitel Aroma de Sol 800 ml",
       "archivo": "img/catalogo/24794.webp",
@@ -1535,6 +1616,15 @@
       "archivo": "img/catalogo/25039.webp",
       "fuente": "https://www.launion.com.ni/papas-pringles-crema-y-cebolla-nav-149gr/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "25040": {
+      "nombre": "Papas Zibas sour cream 190 g",
+      "archivo": "img/catalogo/25040.webp",
+      "fuente": "https://www.walmart.com.gt/zibas-papa-crema-y-especias-190-gr-1/p",
+      "autor": "Walmart Guatemala",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
