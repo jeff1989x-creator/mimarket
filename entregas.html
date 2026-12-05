@@ -5,7 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Entregas MiMarket</title>
-<link rel="icon" href="icon-96.png">
+<link rel="icon" href="entregas-192.png">
+<link rel="manifest" href="entregas.webmanifest">
+<link rel="apple-touch-icon" href="entregas-192.png">
+<meta name="theme-color" content="#17703a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Entregas">
 <style>
 :root{--o:#ffa000;--ink:#1d1a16;--mut:#6b6256;--line:#eadfcb;--bg:#fff9ef;--ok:#17703a;--bad:#b3261e}
 *{box-sizing:border-box}
@@ -44,6 +49,12 @@ button:disabled{opacity:.5}
     <label for="pin">Clave de entregas</label>
     <input id="pin" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="La clave te la da el dueño">
     <div class="row"><button type="button" id="entrarB">Entrar</button></div>
+  </section>
+
+  <section class="card" id="instalar" hidden>
+    <b>📲 Instalá Entregas como app</b>
+    <div class="mut" id="instTxt">Queda con su ícono en el celular y se abre directo.</div>
+    <div class="row"><button type="button" id="instB">Instalar app</button></div>
   </section>
 
   <div id="aviso" role="status"></div>
@@ -99,6 +110,14 @@ document.addEventListener('click',async ev=>{const b=ev.target.closest('button')
     finally{document.querySelectorAll('button[data-est]').forEach(x=>x.disabled=false)}}
 });
 ver();
+/* Instalar como app */
+const enApp=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+let instEv=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEv=e;if(!enApp()){$('#instalar').hidden=false;$('#instB').hidden=false}});
+addEventListener('appinstalled',()=>{$('#instalar').hidden=true});
+$('#instB').addEventListener('click',async()=>{if(!instEv)return;instEv.prompt();await instEv.userChoice.catch(()=>{});instEv=null;$('#instalar').hidden=true});
+if(!enApp()&&/iphone|ipad|ipod/i.test(navigator.userAgent)){$('#instalar').hidden=false;$('#instB').hidden=true;$('#instTxt').textContent='En iPhone: tocá Compartir (cuadro con flecha) y luego «Agregar a pantalla de inicio».'}
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 </script>
 </body>
 </html>

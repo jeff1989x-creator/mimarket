@@ -1,0 +1,18 @@
+{
+ "id": "./entregas.html",
+ "name": "Entregas MiMarket",
+ "short_name": "Entregas",
+ "description": "Para el personal de Mi Market: marcar los pedidos de la app como entregados o cancelados.",
+ "lang": "es",
+ "start_url": "./entregas.html",
+ "scope": "./entregas",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#fff9ef",
+ "theme_color": "#17703a",
+ "icons": [
+  {"src": "entregas-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "entregas-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "entregas-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}
