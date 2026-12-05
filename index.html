@@ -593,7 +593,7 @@ function regPedido(){const id=pid();if(ls.get('mm.pidReg',null)===id)return;ls.s
     ubi:LOC?`https://maps.google.com/?q=${LOC.lat},${LOC.lng}`:'',pago:$('#pago').value,nota:$('#nota').value.trim(),sub:t.sub,env:t.env,tot:t.total,
     items:it.map(i=>({id:i.id,n:i.n,s:i.s||'',c:i.c,p:i.p,lt:Math.round(lt(i)*100)/100}))})}
 const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
-(()=>{const h=HOY();if(ls.get('mm.vday',null)!==h){ls.set('mm.vday',h);reg({tipo:'visita',ev:'abrió',inst:standalone(),pant:innerWidth+'x'+innerHeight})}})();
+(()=>{const h=HOY();if(ls.get('mm.vday',null)!==h){ls.set('mm.vday',h);reg({tipo:'visita',ev:new URLSearchParams(location.search).get('o')==='qr'?'abrió (QR)':'abrió',inst:standalone(),pant:innerWidth+'x'+innerHeight})}})();
 addEventListener('appinstalled',()=>reg({tipo:'visita',ev:'instaló',inst:true,pant:innerWidth+'x'+innerHeight}));
 let busqT=0,busqUlt='';
 function regBusqueda(q,n){clearTimeout(busqT);if(n||q.length<3)return;busqT=setTimeout(()=>{if(q===busqUlt)return;busqUlt=q;reg({tipo:'busqueda',q})},2500)}
