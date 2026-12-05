@@ -30,9 +30,18 @@
     }
 
     async function cargarCreditos() {
-      const respuesta = await fetch('fotos.json', { cache: 'no-cache' });
-      if (!respuesta.ok) throw new Error('Créditos no disponibles');
-      const { fotos } = await respuesta.json();
+      const rutas = ['fotos-adicionales.json', 'fotos.json'];
+      const resultados = await Promise.allSettled(rutas.map(async ruta => {
+        const respuesta = await fetch(ruta, { cache: 'no-cache' });
+        if (!respuesta.ok) throw new Error('Créditos no disponibles');
+        const { fotos } = await respuesta.json();
+        if (!fotos || typeof fotos !== 'object' || Array.isArray(fotos)) throw new Error('Créditos no disponibles');
+        return fotos;
+      }));
+      const fuentes = resultados.filter(resultado => resultado.status === 'fulfilled');
+      if (!fuentes.length) throw new Error('Créditos no disponibles');
+
+      const fotos = Object.assign(Object.create(null), ...fuentes.map(fuente => fuente.value));
       const registros = Object.values(fotos).sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
       for (const foto of registros) {
         const fila = document.createElement('li');
@@ -49,3 +58,4 @@
   </script>
 </body>
 </html>
+

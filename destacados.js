@@ -9,6 +9,10 @@
     23393: '🍅', 21798: '🍗', 22664: '🥫', 21667: '🥤',
   };
   const porCodigo = new Map();
+  const fotosPorArchivo = new Map([
+    ['img/catalogo/fotos-adicionales.json', {}],
+    ['img/catalogo/fotos.json', {}],
+  ]);
   const medida = String.raw`(?:\d+(?:[.,]\d+)?(?:\s*[¼½¾])?|[¼½¾])\s*(?:kg|mg|ml|oz|lbs?|g|l|gal|litros?|libras?|unidades?|hojas?|rollos?|mm|cm|m)`;
   const envase = 'vidrio|lata|latón|botella|retornable|desechable|sobre|bolsa|paquete|frasco|caja';
   const sufijoPresentacion = new RegExp(String.raw`\s((?:(?:${envase})\s+)?${medida}(?:\s+(?:\([^()]+\)|${envase}))?|galón|${envase}|(?:\([^()]+\)\s*)+)$`, 'iu');
@@ -113,25 +117,34 @@
     }
   }
 
-  async function actualizarFotos() {
-    if (cargandoFotos || document.hidden) return;
-    cargandoFotos = true;
+  async function leerArchivoDeFotos(ruta) {
     try {
-      const respuesta = await fetch('img/catalogo/fotos.json', { cache: 'no-cache' });
+      const respuesta = await fetch(ruta, { cache: 'no-cache' });
       if (!respuesta.ok) return;
       const { fotos } = await respuesta.json();
       if (!fotos || typeof fotos !== 'object' || Array.isArray(fotos)) return;
 
+      fotosPorArchivo.set(ruta, fotos);
+    } catch {
+      // Conserva las fotos de esta fuente si el catálogo queda sin conexión.
+    }
+  }
+
+  async function actualizarFotos() {
+    if (cargandoFotos || document.hidden) return;
+    cargandoFotos = true;
+    try {
+      await Promise.all([...fotosPorArchivo.keys()].map(leerArchivoDeFotos));
       porCodigo.clear();
-      for (const [codigo, registro] of Object.entries(fotos)) {
-        const { archivo } = registro || {};
-        if (!/^\d+$/.test(codigo) || !/^img\/(catalogo|destacados)\/[a-z0-9-]+\.webp$/.test(archivo)) continue;
-        porCodigo.set(codigo, archivo);
+      for (const fotos of fotosPorArchivo.values()) {
+        for (const [codigo, registro] of Object.entries(fotos)) {
+          const { archivo } = registro || {};
+          if (!/^\d+$/.test(codigo) || !/^img\/(catalogo|destacados)\/[a-z0-9-]+\.webp$/.test(archivo)) continue;
+          porCodigo.set(codigo, archivo);
+        }
       }
       mostrarCarruseles();
       mostrarLista();
-    } catch {
-      // Conserva las fotos cargadas si el catálogo queda sin conexión.
     } finally {
       cargandoFotos = false;
     }
@@ -157,3 +170,4 @@
     nota.append(' · ', creditos);
   }
 })();
+
