@@ -312,7 +312,7 @@ function horario(){const h=nowNI(),open=h>=ABRE&&h<CIERRA;
   const sel=$('#hora'),cur=sel.value;sel.innerHTML=o.map(x=>`<option>${esc(x)}</option>`).join('');if(o.includes(cur))sel.value=cur;
   coverage(h,open)}
 const ENVIO=20,MINIMO=0;
-const LANZA=['2026-12-01','2026-12-07']; // envío gratis de lanzamiento
+const LANZA=['2026-12-01','2026-12-31']; // envío gratis por la app todo diciembre
 const lanza=()=>{const h=HOY();return h>=LANZA[0]&&h<=LANZA[1]};
 const RIFA={desde:'2026-12-05',hasta:'2026-12-22',sorteo:'2026-12-23'}; // rifa de una canasta básica: 1 boleto por pedido entregado
 const rifa=()=>{const h=HOY();return h>=RIFA.desde&&h<=RIFA.hasta};
@@ -356,7 +356,7 @@ const coverageFields=[
   {input:$('#checkoutZone'),status:$('#checkoutStatus'),contact:$('#checkoutContact')}
 ];
 function coverage(h,open){
-  const rate=lanza()?'Envío GRATIS hasta el 7 de dic. · 7 a. m. a 6 p. m.':`Envío ${cs(ENVIO)} · 7 a. m. a 6 p. m.`;
+  const rate=lanza()?'Envío GRATIS todo diciembre · 7 a. m. a 6 p. m.':`Envío ${cs(ENVIO)} · 7 a. m. a 6 p. m.`;
   let message=rate;
   if(zoneKnown()){
     const next=h<ABRE?'hoy':'mañana';
@@ -402,7 +402,7 @@ const railH=(k,t,l,tag,cls)=>l.length?`<div class="dhd"><h3>${t}</h3>${{c:'Combo
 function dest(){const show=!$('#q').value.trim()&&sec==='Todo';const box=$('#dest');if(!show){box.innerHTML='';return}
   const keep={};box.querySelectorAll('.rail').forEach(r=>keep[r.dataset.k]=r.scrollLeft);
   const fl=fav.map(id=>P.find(p=>p.id===id)).filter(ok),dl=DEST.map(id=>P.find(p=>p.id===id)).filter(ok);
-  const ol=P.filter(p=>p.of&&!p.o),cl=C.filter(c=>!c.o);const lh=locoHoy(),lp=lh&&P.find(p=>p.id===lh[0]&&ok(p)&&p.of&&p.of.loco);box.innerHTML=rifaHTML()+(lanza()?'<div class="lanza"><b>🚚 Envío GRATIS</b><span>Lanzamiento de la app · hasta el 7 de diciembre</span></div>':'')+(lp?`<div class="loco">${card(lp,'⚡ Precio loco · solo hoy',' lc')}</div>`:'')+railH('c','🎁 Combos',cl,'🎁 Combo',' of')+railH('o','🔥 Ofertas',ol,'🔥 Oferta',' of')+railH('f','❤️ Mis favoritos',fl,'♥ Favorito',' fv')+railH('d','Destacados',dl,'★ Más vendido','');
+  const ol=P.filter(p=>p.of&&!p.o),cl=C.filter(c=>!c.o);const lh=locoHoy(),lp=lh&&P.find(p=>p.id===lh[0]&&ok(p)&&p.of&&p.of.loco);box.innerHTML=rifaHTML()+(lanza()?'<div class="lanza"><b>🚚 Envío GRATIS</b><span>Pidiendo por la app · todo diciembre</span></div>':'')+(lp?`<div class="loco">${card(lp,'⚡ Precio loco · solo hoy',' lc')}</div>`:'')+railH('c','🎁 Combos',cl,'🎁 Combo',' of')+railH('o','🔥 Ofertas',ol,'🔥 Oferta',' of')+railH('f','❤️ Mis favoritos',fl,'♥ Favorito',' fv')+railH('d','Destacados',dl,'★ Más vendido','');
   box.querySelectorAll('.rail').forEach(r=>{r.scrollLeft=keep[r.dataset.k]||0;r.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();r.scrollBy({left:(e.key==='ArrowRight'?1:-1)*170,behavior:'smooth'})}})})}
 function chips(){const have=new Set(P.map(p=>p.s));if(sec==='Favoritos'&&!fav.length)sec='Todo';$('#chips').innerHTML=['Todo',...(C.length?['Combos']:[]),...(P.some(p=>p.of)?['Ofertas']:[]),...(fav.length?['Favoritos']:[]),...SECS.filter(s=>have.has(s))].map(s=>`<button data-sec="${esc(s)}" aria-pressed="${s===sec}">${s==='Todo'?'🏠 Inicio':(SICON[s]||'')+' '+esc(s)}</button>`).join('')}
 const norm=t=>String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
@@ -451,7 +451,7 @@ function openSlip(on){const sl=$('#slip');if(!mob()){if(on)sl.scrollIntoView({be
 addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#slip').classList.contains('open'))openSlip(false)});
 function extras(){const it=items(),t=tot(it);
   const g=$('#gratis');if(g)g.remove();
-  if(lanza()&&it.length){const el=document.createElement('p');el.id='gratis';el.className='note';el.style.cssText='margin:8px 0 0;font-weight:800;color:var(--ink)';el.textContent='🚚 ¡Envío gratis! Promoción de lanzamiento hasta el 7 de diciembre.';$('#lines').appendChild(el)}
+  if(lanza()&&it.length){const el=document.createElement('p');el.id='gratis';el.className='note';el.style.cssText='margin:8px 0 0;font-weight:800;color:var(--ink)';el.textContent='🚚 ¡Envío gratis! Por pedir en la app, todo diciembre.';$('#lines').appendChild(el)}
   else if(GRATIS&&it.length){const el=document.createElement('p');el.id='gratis';el.className='note';el.style.cssText='margin:8px 0 0;font-weight:800;color:var(--ink)';el.textContent=t.sub>=GRATIS?'🎉 ¡Tu envío es gratis!':`Te faltan ${cs(GRATIS-t.sub)} para envío gratis`;$('#lines').appendChild(el)}
   const have=new Set(it.map(i=>String(i.id)));const cand=[];for(const i of it)for(const id of (SUG[i.id]||[]))if(!have.has(String(id))&&!cand.includes(id))cand.push(id);
   const sp=cand.map(id=>P.find(p=>p.id===id)).filter(ok).slice(0,4);
@@ -540,7 +540,7 @@ function msg(){const it=items(),t=tot(it);const L=['*Pedido MiMarket a domicilio
   for(const i of it){if(i.combo){const tt=Math.round(i.p*i.c*100)/100,f=i.p/i.full;let acc=0;L.push(`🎁 ${i.c} x ${i.n} (-${i.d}%): ${cs(tt)}`);
     i.parts.forEach((x,k)=>{const q=x.q*i.c;const ln=k===i.parts.length-1?Math.round((tt-acc)*100)/100:Math.round(x.p.p*q*f*100)/100;acc+=ln;L.push(`   ${q} x ${x.p.n} (combo) — ${cs(ln)} (#${x.p.id})`)});continue}
   L.push(`${i.c}${i.w?' lb':''} x ${i.n}${i.of&&i.c>=(i.of.n||1)?` (${i.of.loco?'precio loco':'oferta'} -${i.of.d}%)`:''} — ${cs(lt(i))} (#${i.id})`)}
-  L.push('',`Subtotal: ${cs(t.sub)}`,(t.env||!lanza()?`Envío: ${cs(t.env)}`:'Envío: GRATIS (lanzamiento de la app)'),(t.aprox?`*Total aproximado: ${cs(t.total)}*`:`*Total: ${cs(t.total)}*`),'',`Nombre: ${$('#nom').value.trim()}`,`Dirección: ${$('#dir').value.trim()} · ${zone}`,...($('#ref').value.trim()?[`Referencia: ${$('#ref').value.trim()}`]:[]),`Entrega: ${$('#hora').value}`,`Pago: ${$('#pago').value}`);if($('#pago').value==='Transferencia')L.push(BANCO?`(Transferir a: ${BANCO}. Envío el comprobante por aquí.)`:'(Por favor envíenme los datos para transferir.)');
+  L.push('',`Subtotal: ${cs(t.sub)}`,(t.env||!lanza()?`Envío: ${cs(t.env)}`:'Envío: GRATIS (promoción de diciembre por la app)'),(t.aprox?`*Total aproximado: ${cs(t.total)}*`:`*Total: ${cs(t.total)}*`),'',`Nombre: ${$('#nom').value.trim()}`,`Dirección: ${$('#dir').value.trim()} · ${zone}`,...($('#ref').value.trim()?[`Referencia: ${$('#ref').value.trim()}`]:[]),`Entrega: ${$('#hora').value}`,`Pago: ${$('#pago').value}`);if($('#pago').value==='Transferencia')L.push(BANCO?`(Transferir a: ${BANCO}. Envío el comprobante por aquí.)`:'(Por favor envíenme los datos para transferir.)');
   const c=Number($('#cambio').value);if(c)L.push(`Paga con: ${cs(c)}`);const n=$('#nota').value.trim();if(n)L.push(`Nota: ${n}`);if(t.aprox)L.push('','_Los productos por libra se pesan al despachar; el total final puede variar un poco._');L.push('',LOC?`📍 Mi ubicación: https://maps.google.com/?q=${LOC.lat},${LOC.lng}`:'📍 Ahora les comparto mi ubicación.');return L.join('\n')}
 function problem(){const it=items();if(!WA)return'El número de WhatsApp de la tienda aún no está configurado.';if(!it.length)return'Agrega al menos un producto.';
   if(tot(it).sub<MINIMO)return`El pedido mínimo es ${cs(MINIMO)}.`;
