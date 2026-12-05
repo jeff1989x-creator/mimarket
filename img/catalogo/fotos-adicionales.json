@@ -9,11 +9,65 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "15484": {
+      "nombre": "Azistin Manzana 450 ml",
+      "archivo": "img/catalogo/15484.webp",
+      "fuente": "https://www.launion.com.ni/desinfectante-multiusos-azistin-forta-manzana-450-ml/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "15565": {
+      "nombre": "Rexona aerosol Powder Dry 150 ml",
+      "archivo": "img/catalogo/15565.webp",
+      "fuente": "https://www.walmart.com.ni/desodorante-en-aerosol-rexona-powder-dry-150ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "15569": {
       "nombre": "Axe aerosol Epic Fresh 150 ml",
       "archivo": "img/catalogo/15569.webp",
       "fuente": "https://www.walmart.com.ni/desodorante-axe-aerosol-bodyspray-epic-fresh-150ml/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "15910": {
+      "nombre": "Dove aerosol Clear Tone 150 ml",
+      "archivo": "img/catalogo/15910.webp",
+      "fuente": "https://www.walmart.com.ni/desodorante-dove-spray-ap-clear-tone-150ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "15912": {
+      "nombre": "Dove aerosol Dermo Aclarante 150 ml",
+      "archivo": "img/catalogo/15912.webp",
+      "fuente": "https://www.walmart.com.ni/desodorante-dove-spray-dermo-aclarante-150ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16222": {
+      "nombre": "Axe aerosol Collision 150 ml",
+      "archivo": "img/catalogo/16222.webp",
+      "fuente": "https://www.walmart.com.ni/desodorante-axe-collision-en-aerosol-150-ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16226": {
+      "nombre": "Axe aerosol Excite 150 ml",
+      "archivo": "img/catalogo/16226.webp",
+      "fuente": "https://www.launion.com.ni/desodorante-axe-excite-en-body-spray-150-ml/p",
+      "autor": "La Unión Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -27,11 +81,83 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "17269": {
+      "nombre": "Cremora Coffee Mate 311 g",
+      "archivo": "img/catalogo/17269.webp",
+      "fuente": "https://www.launion.com.ni/cremora-coffe-mate-original-311-g/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18243": {
+      "nombre": "Lady Speed Stick aerosol Powder Fresh 150 ml",
+      "archivo": "img/catalogo/18243.webp",
+      "fuente": "https://www.launion.com.ni/deo-ladyspeeds-stick-spray-powder-150ml/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18250": {
+      "nombre": "Lady Speed Stick barra Complete 45 g",
+      "archivo": "img/catalogo/18250.webp",
+      "fuente": "https://www.launion.com.ni/desodorante-en-barra-lady-speed-stick-clinical-complete-antibacterial-45g-6/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18252": {
+      "nombre": "Lady Speed Stick barra Invisible 45 g",
+      "archivo": "img/catalogo/18252.webp",
+      "fuente": "https://www.walmart.com.ni/desodorante-barra-lady-speedstick-floral-45gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18339": {
+      "nombre": "Fabuloso Lavanda 900 ml",
+      "archivo": "img/catalogo/18339.webp",
+      "fuente": "https://www.walmart.com.ni/desinfectante-multiusos-fabuloso-lavanda-900ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "18342": {
       "nombre": "Fabuloso Manzana galón",
       "archivo": "img/catalogo/18342.webp",
       "fuente": "https://www.launion.com.ni/desinfectante-multiusos-fabuloso-manzana-1g/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18452": {
+      "nombre": "Desodorante Dove Orquídea barra 45 g",
+      "archivo": "img/catalogo/18452.webp",
+      "fuente": "https://www.walmart.com.ni/desodorante-dove-orquidea-y-vitamina-e-en-barra-45-g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18459": {
+      "nombre": "Dove aerosol Pepino 150 ml",
+      "archivo": "img/catalogo/18459.webp",
+      "fuente": "https://www.walmart.com.ni/dove-deo-aer-ap-pepino-72h-150-ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18514": {
+      "nombre": "Desodorante Dove Original barra 45 g",
+      "archivo": "img/catalogo/18514.webp",
+      "fuente": "https://www.walmart.com.ni/desodorante-dove-original-en-barra-45-g/p",
+      "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -81,6 +207,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "18859": {
+      "nombre": "Fabuloso Manzana 900 ml",
+      "archivo": "img/catalogo/18859.webp",
+      "fuente": "https://www.walmart.com.ni/desinfectante-multiusos-fabuloso-manzana-900ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "18995": {
       "nombre": "Gatorade Berry Blue 500 ml",
       "archivo": "img/catalogo/18995.webp",
@@ -117,10 +252,100 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19819": {
+      "nombre": "Jabón Dove Original 135 g",
+      "archivo": "img/catalogo/19819.webp",
+      "fuente": "https://www.walmart.com.ni/jabon-dove-original-en-barra-135-g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19936": {
+      "nombre": "Leche NAN 1 900 g",
+      "archivo": "img/catalogo/19936.webp",
+      "fuente": "https://www.launion.com.ni/nan-optipro-1-900g/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19948": {
+      "nombre": "Leche NAN sin lactosa 400 g",
+      "archivo": "img/catalogo/19948.webp",
+      "fuente": "https://www.walmart.com.ni/nan-sin-lactosa-400g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19950": {
+      "nombre": "Leche Nestógeno 1 400 g",
+      "archivo": "img/catalogo/19950.webp",
+      "fuente": "https://www.launion.com.ni/nestogeno1-400g/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19952": {
+      "nombre": "Leche Nestógeno 1 900 g",
+      "archivo": "img/catalogo/19952.webp",
+      "fuente": "https://www.walmart.com.ni/nestogeno1-900g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19954": {
+      "nombre": "Leche Nestógeno 2 400 g",
+      "archivo": "img/catalogo/19954.webp",
+      "fuente": "https://www.walmart.com.ni/nestogeno2-400g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19969": {
+      "nombre": "Leche Nido 1+ tarro 800 g",
+      "archivo": "img/catalogo/19969.webp",
+      "fuente": "https://www.walmart.com.ni/nido1-800g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19978": {
+      "nombre": "Leche Nido Esencial 325 g",
+      "archivo": "img/catalogo/19978.webp",
+      "fuente": "https://www.launion.com.ni/bebida-lactea-nestle-esencial-325-ea-0/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20796": {
+      "nombre": "Mirinda 500 ml",
+      "archivo": "img/catalogo/20796.webp",
+      "fuente": "https://www.launion.com.ni/refrescos-gaseosa-mirinda-500-ml/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "20977": {
       "nombre": "Maruchan pollo (bolsa, nuevo)",
       "archivo": "img/catalogo/20977.webp",
       "fuente": "https://www.walmart.com.ni/sopa-maruchan-instantanea-ramen-pollo-85gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21126": {
+      "nombre": "Mirinda 3 litros",
+      "archivo": "img/catalogo/21126.webp",
+      "fuente": "https://www.walmart.com.ni/refresco-gaseoso-mirinda-3000ml/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
@@ -153,10 +378,118 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21650": {
+      "nombre": "Pepsi lata 355 ml",
+      "archivo": "img/catalogo/21650.webp",
+      "fuente": "https://www.launion.com.ni/refresco-gaseosa-pepsi-reg-lata-335-ml/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21679": {
+      "nombre": "Rojita 3 litros",
+      "archivo": "img/catalogo/21679.webp",
+      "fuente": "https://www.launion.com.ni/refresco-gaseosa-rojita-3000ml/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21680": {
+      "nombre": "Rojita 500 ml",
+      "archivo": "img/catalogo/21680.webp",
+      "fuente": "https://www.launion.com.ni/refresco-rojita-gaseosa-500ml/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21682": {
+      "nombre": "Rexona Bamboo y Aloe barra 45 g",
+      "archivo": "img/catalogo/21682.webp",
+      "fuente": "https://www.launion.com.ni/desodorante-rexona-bamboo-en-barra-45-g/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21684": {
+      "nombre": "Rexona Powder Dry barra 45 g",
+      "archivo": "img/catalogo/21684.webp",
+      "fuente": "https://www.launion.com.ni/desodorante-rexona-powder-dry-en-barra-45-g/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21716": {
+      "nombre": "Rexona Emotion barra 45 g",
+      "archivo": "img/catalogo/21716.webp",
+      "fuente": "https://www.launion.com.ni/desodorante-rexona-en-barra-active-emotion-45g/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21935": {
+      "nombre": "Pasta dental Colgate Triple Acción familiar 150 ml",
+      "archivo": "img/catalogo/21935.webp",
+      "fuente": "https://www.walmart.com.ni/crema-dental-colgate-triple-accion-150-ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22223": {
+      "nombre": "Galleta Príncipe limón 42 g",
+      "archivo": "img/catalogo/22223.webp",
+      "fuente": "https://www.walmart.com.ni/galleta-marinela-principe-limon-42gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22228": {
+      "nombre": "Pringles Crema y Cebolla 40 g",
+      "archivo": "img/catalogo/22228.webp",
+      "fuente": "https://www.walmart.com.ni/papas-pringles-tostadas-sabor-crema-y-cebolla-40-g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22229": {
+      "nombre": "Pringles Crema y Cebolla 71 g",
+      "archivo": "img/catalogo/22229.webp",
+      "fuente": "https://www.launion.com.ni/snack-pringles-papa-crema-cebolla-71gr/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22231": {
+      "nombre": "Pringles Queso 40 g",
+      "archivo": "img/catalogo/22231.webp",
+      "fuente": "https://www.launion.com.ni/papas-pringles-sabor-queso-crujientes-y-sabrosas-40-g/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "22237": {
       "nombre": "Pringles Queso 124 g",
       "archivo": "img/catalogo/22237.webp",
       "fuente": "https://www.launion.com.ni/papas-pringles-queso-124gr/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22452": {
+      "nombre": "Salsa Lizano 130 ml",
+      "archivo": "img/catalogo/22452.webp",
+      "fuente": "https://www.launion.com.ni/salsa-lizano-criolla-en-botella-135-ml/p",
       "autor": "La Unión Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
@@ -189,6 +522,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "22472": {
+      "nombre": "Suavitel Fresca Primavera 850 ml",
+      "archivo": "img/catalogo/22472.webp",
+      "fuente": "https://www.walmart.com.ni/suavizante-de-ropa-suavitel-primavera-botella-850ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22475": {
+      "nombre": "Suavitel Fresca Primavera 5 L",
+      "archivo": "img/catalogo/22475.webp",
+      "fuente": "https://www.walmart.com.ni/suavizante-de-ropa-suavitel-complete-fresca-primavera-5l/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "22476": {
       "nombre": "Suavitel Fresca Primavera 800 ml",
       "archivo": "img/catalogo/22476.webp",
@@ -207,10 +558,46 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "22727": {
+      "nombre": "Salsa de soya McCormick 296 ml",
+      "archivo": "img/catalogo/22727.webp",
+      "fuente": "https://www.launion.com.ni/salsa-de-soya-mccormick-296ml/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24206": {
+      "nombre": "Yogurt La Perfecta fresa y moras 750 g",
+      "archivo": "img/catalogo/24206.webp",
+      "fuente": "https://www.launion.com.ni/yoghurt-fresa-moras-lp-750g-4/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24209": {
+      "nombre": "Yogurt La Perfecta manzana 200 g",
+      "archivo": "img/catalogo/24209.webp",
+      "fuente": "https://www.walmart.com.ni/yogurt-la-perfecta-bebible-manzana-200gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24542": {
       "nombre": "Pasta dental Colgate Doble Frescura 150 ml",
       "archivo": "img/catalogo/24542.webp",
       "fuente": "https://www.walmart.com.ni/crema-dental-colgate-doble-frescura-150ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24796": {
+      "nombre": "Suavitel Primaveral doypack 1.8 L",
+      "archivo": "img/catalogo/24796.webp",
+      "fuente": "https://www.walmart.com.ni/suav-suavitel-cs-primav-doypack-1800ml-ni5166-2-7/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
@@ -225,10 +612,28 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "25051": {
+      "nombre": "Desodorante Dove Tono Uniforme barra 45 g",
+      "archivo": "img/catalogo/25051.webp",
+      "fuente": "https://www.walmart.com.ni/desodorante-dove-antitranspirante-en-barra-45-g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "25063": {
       "nombre": "Azistin Manzana galón",
       "archivo": "img/catalogo/25063.webp",
       "fuente": "https://www.walmart.com.ni/desinfectante-multiusos-azistin-forta-manzana-1g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "25065": {
+      "nombre": "Fabuloso Lavanda galón",
+      "archivo": "img/catalogo/25065.webp",
+      "fuente": "https://www.walmart.com.ni/desinfectante-multiusos-fabuloso-lavanda-1g/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
