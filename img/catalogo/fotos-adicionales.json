@@ -549,6 +549,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19795": {
+      "nombre": "Galleta Chiky 14 unidades",
+      "archivo": "img/catalogo/19795.webp",
+      "fuente": "https://www.walmart.co.cr/gall-chiky-10s-c-2s-fresa-560-g-8162-6-0/p",
+      "autor": "Walmart Costa Rica",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19819": {
       "nombre": "Jabón Dove Original 135 g",
       "archivo": "img/catalogo/19819.webp",
@@ -1319,6 +1328,15 @@
       "archivo": "img/catalogo/24139.webp",
       "fuente": "https://www.walmart.com.ni/vinagre-cidra-de-manzana-goya-473ml-ni41/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24182": {
+      "nombre": "Yuca Sal Pro 42.5 g",
+      "archivo": "img/catalogo/24182.webp",
+      "fuente": "https://zuarse.es/catalogo/?pagina=2",
+      "autor": "Zuarse",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
