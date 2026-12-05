@@ -81,10 +81,37 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "16402": {
+      "nombre": "Caramelos rellenos surtidos (120 unidades)",
+      "archivo": "img/catalogo/16402.webp",
+      "fuente": "https://www.walmart.com.ni/caramelo-colombina-rellen-surtido-360gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16911": {
+      "nombre": "Café molido 1820 200 g",
+      "archivo": "img/catalogo/16911.webp",
+      "fuente": "https://www.super99.com/20103028-cafe-1820-puro-24-200g",
+      "autor": "Super 99",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "17155": {
       "nombre": "Chícharos La Costeña 220 g",
       "archivo": "img/catalogo/17155.webp",
       "fuente": "https://www.walmart.com.ni/chicharros-la-costena-en-lata-220-g-ni43/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17156": {
+      "nombre": "Chícharos La Costeña 410 g",
+      "archivo": "img/catalogo/17156.webp",
+      "fuente": "https://www.walmart.com.ni/chicharos-la-costena-lata-420gr/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
@@ -108,6 +135,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "18245": {
+      "nombre": "Speed Stick aerosol X5 150 ml",
+      "archivo": "img/catalogo/18245.webp",
+      "fuente": "https://www.supermaxi.com/producto/desodorante-en-aerosol-para-hombre-active-x5-speed-stick-150-ml-1129839",
+      "autor": "Supermaxi Ecuador",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "18250": {
       "nombre": "Lady Speed Stick barra Complete 45 g",
       "archivo": "img/catalogo/18250.webp",
@@ -121,6 +157,15 @@
       "nombre": "Lady Speed Stick barra Invisible 45 g",
       "archivo": "img/catalogo/18252.webp",
       "fuente": "https://www.walmart.com.ni/desodorante-barra-lady-speedstick-floral-45gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18259": {
+      "nombre": "Speed Stick barra Sport Talc 50 g",
+      "archivo": "img/catalogo/18259.webp",
+      "fuente": "https://www.walmart.com.ni/desodorante-speed-stick-sport-talc-barra-50gr/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
@@ -166,6 +211,15 @@
       "nombre": "Desodorante Dove Original barra 45 g",
       "archivo": "img/catalogo/18514.webp",
       "fuente": "https://www.walmart.com.ni/desodorante-dove-original-en-barra-45-g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18639": {
+      "nombre": "Dulce de leche Nestlé",
+      "archivo": "img/catalogo/18639.webp",
+      "fuente": "https://www.walmart.com.ni/dulce-leche-nestle-la-lechera-lata-360gr/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
@@ -252,10 +306,46 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19191": {
+      "nombre": "Gerber pera vaso",
+      "archivo": "img/catalogo/19191.webp",
+      "fuente": "https://www.lacolonia.com/colado-gerber-de-pera-tarro-100-gr/p",
+      "autor": "Supermercados La Colonia Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19195": {
+      "nombre": "Gerber frutas mixtas vaso",
+      "archivo": "img/catalogo/19195.webp",
+      "fuente": "https://www.lacolonia.com/colado-gerber-frutas-mixtas-tarro-100-gr/p",
+      "autor": "Supermercados La Colonia Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19198": {
+      "nombre": "Gerber manzana vaso",
+      "archivo": "img/catalogo/19198.webp",
+      "fuente": "https://www.lacolonia.com/colado-gerber-manzana-tarro-100gr/p",
+      "autor": "Supermercados La Colonia Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19389": {
       "nombre": "Gatorade Naranja 500 ml",
       "archivo": "img/catalogo/19389.webp",
       "fuente": "https://www.walmart.com.ni/gatorade-naranja-500ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19468": {
+      "nombre": "Gerber ciruela vaso",
+      "archivo": "img/catalogo/19468.webp",
+      "fuente": "https://www.walmart.com.ni/gerber-colado-de-ciruela-paso-2-113-gr/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
@@ -369,6 +459,42 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21413": {
+      "nombre": "Pañales Huggies Active Sec talla 2 (M) · 50",
+      "archivo": "img/catalogo/21413.webp",
+      "fuente": "https://distribuidorajiron.com.ni/es/panal-de-bebe/5134-panales-huggies-active-sec-megapack-m.html",
+      "autor": "Distribuidora Jirón",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21478": {
+      "nombre": "Pañal calzón adulto Tena G",
+      "archivo": "img/catalogo/21478.webp",
+      "fuente": "https://www.walmart.com.ni/tena-panst-comfort-g-6x10-3/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21481": {
+      "nombre": "Pañales de adulto Tena G",
+      "archivo": "img/catalogo/21481.webp",
+      "fuente": "https://www.walmart.com.ni/slip-comfort-tena-g-8pcs/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21482": {
+      "nombre": "Pañales de adulto Tena M",
+      "archivo": "img/catalogo/21482.webp",
+      "fuente": "https://www.superxtra.com/panales-desechables-para-adultos-slip-comfort-m-tena-7501019054068/p",
+      "autor": "Super Xtra Panamá",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "21639": {
       "nombre": "Pepsi 1 litro",
       "archivo": "img/catalogo/21639.webp",
@@ -450,6 +576,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21702": {
+      "nombre": "Rexona Clinical Classic 58 g",
+      "archivo": "img/catalogo/21702.webp",
+      "fuente": "https://www.supermaxi.com/producto/desodorante-en-crema-en-crema-para-mujer-clinica-clasico-rexona-58-g-1702027",
+      "autor": "Supermaxi Ecuador",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21712": {
+      "nombre": "Rexona Clinical Refresh 58 g",
+      "archivo": "img/catalogo/21712.webp",
+      "fuente": "https://www.walmart.com.ni/desodorante-rexona-clinical-refresh-en-crema-58-g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "21716": {
       "nombre": "Rexona Emotion barra 45 g",
       "archivo": "img/catalogo/21716.webp",
@@ -459,10 +603,64 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21807": {
+      "nombre": "Queso amarillo Premier 180 g",
+      "archivo": "img/catalogo/21807.webp",
+      "fuente": "https://www.walmart.com.ni/queso-procesado-premier-180-g-6/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21898": {
+      "nombre": "Pasta dental Colgate Max White 160 ml",
+      "archivo": "img/catalogo/21898.webp",
+      "fuente": "https://www.walmart.com.ni/pasta-dental-colgate-max-white-complete-clean-160-ml-0/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21907": {
+      "nombre": "Pasta dental Colgate Triple Acción 75 ml",
+      "archivo": "img/catalogo/21907.webp",
+      "fuente": "https://www.supermaxi.com/producto/pasta-dental-triple-accion-colgate-75-ml-259547",
+      "autor": "Supermaxi Ecuador",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21917": {
+      "nombre": "Pasta dental Colgate Doble Frescura 100 ml",
+      "archivo": "img/catalogo/21917.webp",
+      "fuente": "https://www.walmart.com.ni/colgate-tp-doble-freshness-100-ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21918": {
+      "nombre": "Pasta dental Colgate Doble Frescura 50 ml",
+      "archivo": "img/catalogo/21918.webp",
+      "fuente": "https://distribuidorajiron.com.ni/es/pasta-dental/2824-pasta-dental-colgate-doble-frescura-50-ml.html",
+      "autor": "Distribuidora Jirón",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "21935": {
       "nombre": "Pasta dental Colgate Triple Acción familiar 150 ml",
       "archivo": "img/catalogo/21935.webp",
       "fuente": "https://www.walmart.com.ni/crema-dental-colgate-triple-accion-150-ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22220": {
+      "nombre": "Galleta Príncipe chocolate 85 g",
+      "archivo": "img/catalogo/22220.webp",
+      "fuente": "https://www.walmart.com.ni/galleta-principe-choco-blanco-85gr/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
@@ -509,6 +707,24 @@
       "archivo": "img/catalogo/22237.webp",
       "fuente": "https://www.launion.com.ni/papas-pringles-queso-124gr/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22239": {
+      "nombre": "Pringles Queso Cheddar 71 g",
+      "archivo": "img/catalogo/22239.webp",
+      "fuente": "https://www.launion.com.ni/snack-pringles-papa-sabor-queso-71gr/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22293": {
+      "nombre": "Rajas de jalapeño La Costeña 220 g",
+      "archivo": "img/catalogo/22293.webp",
+      "fuente": "https://mojopicon.com/productos/la-costena-rajas-de-jalapeno-220g-7501017005024/",
+      "autor": "Mojo Picón",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -594,11 +810,47 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "22489": {
+      "nombre": "Suavitel Vainilla doypack 670 ml",
+      "archivo": "img/catalogo/22489.webp",
+      "fuente": "https://www.lacolonia.com/suavizante-ropa-suavitel-cuidado-superior-vainilla-670-ml-ref7509546075303/p",
+      "autor": "Supermercados La Colonia Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22724": {
+      "nombre": "Salsa china 296 ml",
+      "archivo": "img/catalogo/22724.webp",
+      "fuente": "https://www.walmart.com.ni/salsa-china-mccormick-296ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "22727": {
       "nombre": "Salsa de soya McCormick 296 ml",
       "archivo": "img/catalogo/22727.webp",
       "fuente": "https://www.launion.com.ni/salsa-de-soya-mccormick-296ml/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22741": {
+      "nombre": "Salsa inglesa McCormick 148 ml",
+      "archivo": "img/catalogo/22741.webp",
+      "fuente": "https://www.walmart.com.ni/salsa-inglesa-mccormick-148ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22753": {
+      "nombre": "Salsa Natura Ketchup 100 g",
+      "archivo": "img/catalogo/22753.webp",
+      "fuente": "https://www.walmart.com.ni/naturas-ketchup-salsa-de-tomate-100g/p",
+      "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -648,6 +900,42 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24329": {
+      "nombre": "Yogurt Yoplait fresa 1 L",
+      "archivo": "img/catalogo/24329.webp",
+      "fuente": "https://www.walmart.com.ni/yogurt-yoplait-liquido-fresa-1000ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24336": {
+      "nombre": "Yogurt Yoplait frutas tropicales 750 ml",
+      "archivo": "img/catalogo/24336.webp",
+      "fuente": "https://www.walmart.com.ni/yogurt-yoplait-beber-frutas-tropicales-750-g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24407": {
+      "nombre": "Suavitel Manzana 850 ml",
+      "archivo": "img/catalogo/24407.webp",
+      "fuente": "https://www.super99.com/20094915-suavitel-manzn-850ml",
+      "autor": "Super 99",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24529": {
+      "nombre": "Rexona Clinical Classic 46 g",
+      "archivo": "img/catalogo/24529.webp",
+      "fuente": "https://www.supermaxi.com/producto/desodorante-en-barra-para-dama-antitranspirante-clinical-expert-rexona-46-g-1580318",
+      "autor": "Supermaxi Ecuador",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24542": {
       "nombre": "Pasta dental Colgate Doble Frescura 150 ml",
       "archivo": "img/catalogo/24542.webp",
@@ -657,10 +945,73 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24628": {
+      "nombre": "Helado cono Krunchy Dos Pinos",
+      "archivo": "img/catalogo/24628.webp",
+      "fuente": "https://www.launion.com.ni/helado-dos-pinos-cono-krunchy-75-gr/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24637": {
+      "nombre": "Helado ron con pasas Dos Pinos 1 L",
+      "archivo": "img/catalogo/24637.webp",
+      "fuente": "https://www.launion.com.ni/helado-dos-pinos-ron-pasas-499gr/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24647": {
+      "nombre": "Helado Cremoleta naranja Dos Pinos",
+      "archivo": "img/catalogo/24647.webp",
+      "fuente": "https://www.lacolonia.com/paleta-dos-pinos-cremoleta-naranja-75-gr/p",
+      "autor": "Supermercados La Colonia Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24650": {
+      "nombre": "Helado Dos Pinos Chocoleta",
+      "archivo": "img/catalogo/24650.webp",
+      "fuente": "https://www.walmart.com.ni/helado-dos-pinos-paleta-chocoleta-75gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24796": {
       "nombre": "Suavitel Primaveral doypack 1.8 L",
       "archivo": "img/catalogo/24796.webp",
       "fuente": "https://www.walmart.com.ni/suav-suavitel-cs-primav-doypack-1800ml-ni5166-2-7/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24801": {
+      "nombre": "Tapita Dos Pinos",
+      "archivo": "img/catalogo/24801.webp",
+      "fuente": "https://www.walmart.com.ni/paleta-gallito-tapita-85-g-ni7631-2-7/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24881": {
+      "nombre": "Mostaza Regia 880 g",
+      "archivo": "img/catalogo/24881.webp",
+      "fuente": "https://www.walmart.com.ni/mostaza-regia-880-gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24918": {
+      "nombre": "Lady Speed Stick gel Floral Fresh 65 g",
+      "archivo": "img/catalogo/24918.webp",
+      "fuente": "https://www.walmart.com.ni/desodorante-antitranspirante-lady-speed-stick-floral-fresh-gel-65-g/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
