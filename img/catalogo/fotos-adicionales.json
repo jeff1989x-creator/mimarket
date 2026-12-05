@@ -126,6 +126,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "16937": {
+      "nombre": "Cajeta de leche Perfecta 100 g",
+      "archivo": "img/catalogo/16937.webp",
+      "fuente": "https://distribuidorajiron.com.ni/es/postre-nicaragueense/3847-cajeta-de-leche-parmalat-227-gr.html",
+      "autor": "Distribuidora Jirón Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "17155": {
       "nombre": "Chícharos La Costeña 220 g",
       "archivo": "img/catalogo/17155.webp",
@@ -158,6 +167,15 @@
       "archivo": "img/catalogo/17961.webp",
       "fuente": "https://distribuidorajiron.com.ni/es/inicio/7442-cremora-seda-de-16-onzas.html",
       "autor": "Distribuidora Jirón Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18239": {
+      "nombre": "Lady Speed Stick aerosol Clinical 150 ml",
+      "archivo": "img/catalogo/18239.webp",
+      "fuente": "https://www.oechsle.pe/desodorante-lady-speed-stick-clinical-complete-protection-frasco-150-ml-1000265974/p",
+      "autor": "Oechsle Perú",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -239,6 +257,15 @@
       "archivo": "img/catalogo/18459.webp",
       "fuente": "https://www.walmart.com.ni/dove-deo-aer-ap-pepino-72h-150-ml/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18508": {
+      "nombre": "Desodorante Dove Caléndula barra 45 g",
+      "archivo": "img/catalogo/18508.webp",
+      "fuente": "https://www.dove.com/cl/p/antitranspirante-tono-uniforme-cal%C3%A9ndula-barra.html/00000075062828",
+      "autor": "Dove / Unilever",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -585,11 +612,29 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21410": {
+      "nombre": "Pañales Huggies Active Sec talla 1 (P) · 25",
+      "archivo": "img/catalogo/21410.webp",
+      "fuente": "https://www.surtibaby.com/products/panal-active-sec-et1-x25-huggies",
+      "autor": "Surtibaby",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "21413": {
       "nombre": "Pañales Huggies Active Sec talla 2 (M) · 50",
       "archivo": "img/catalogo/21413.webp",
       "fuente": "https://distribuidorajiron.com.ni/es/panal-de-bebe/5134-panales-huggies-active-sec-megapack-m.html",
       "autor": "Distribuidora Jirón",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21449": {
+      "nombre": "Pañales Huggies Active Sec talla 2 (M) · 25",
+      "archivo": "img/catalogo/21449.webp",
+      "fuente": "https://www.axalotiene.com/panal-huggies-act-sec-etapa-2-paquete-x-25-unds-7702425199262/p",
+      "autor": "AXA Colombia",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -760,6 +805,33 @@
       "nombre": "Queso amarillo Premier 180 g",
       "archivo": "img/catalogo/21807.webp",
       "fuente": "https://www.walmart.com.ni/queso-procesado-premier-180-g-6/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21826": {
+      "nombre": "Ron Plata Lite 1750 ml",
+      "archivo": "img/catalogo/21826.webp",
+      "fuente": "https://www.walmart.com.ni/ron-plata-lite-1750-ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21827": {
+      "nombre": "Ron Plata Lite 360 ml",
+      "archivo": "img/catalogo/21827.webp",
+      "fuente": "https://lacolonia.com.ni/producto/1620055",
+      "autor": "La Colonia Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21829": {
+      "nombre": "Ron Plata Suave 1750 ml",
+      "archivo": "img/catalogo/21829.webp",
+      "fuente": "https://www.walmart.com.ni/ron-plata-especial-suave-1750-ml/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
@@ -1035,6 +1107,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "23870": {
+      "nombre": "Toalla de cocina Nevax Practimas",
+      "archivo": "img/catalogo/23870.webp",
+      "fuente": "https://automercado.cr/p/toalla-de-cocina-reutilizable-practicas-100h-nevax-paquete-226-g/id/6a3ab1a8-eae9-488c-9574-ae232eae6c74",
+      "autor": "Auto Mercado Costa Rica",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24139": {
       "nombre": "Vinagre de manzana Goya 16 oz",
       "archivo": "img/catalogo/24139.webp",
@@ -1116,6 +1197,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24378": {
+      "nombre": "Papel higiénico Encanto azul 1000 hojas",
+      "archivo": "img/catalogo/24378.webp",
+      "fuente": "https://www.superarias.com/papel-higienico-encanto-economico-1000h/",
+      "autor": "Supermercado Arias",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24380": {
+      "nombre": "Papel higiénico Encanto azul 6 rollos",
+      "archivo": "img/catalogo/24380.webp",
+      "fuente": "https://efastonline.com/product/1039829",
+      "autor": "Efast Online Panamá",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24407": {
       "nombre": "Suavitel Manzana 850 ml",
       "archivo": "img/catalogo/24407.webp",
@@ -1152,11 +1251,29 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24630": {
+      "nombre": "Helado cono Alaska chocolate Dos Pinos",
+      "archivo": "img/catalogo/24630.webp",
+      "fuente": "https://www.maxipali.co.cr/helado-alaska-cono-chocolate-70gr/p",
+      "autor": "Maxi Palí Costa Rica",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24637": {
       "nombre": "Helado ron con pasas Dos Pinos 1 L",
       "archivo": "img/catalogo/24637.webp",
       "fuente": "https://www.launion.com.ni/helado-dos-pinos-ron-pasas-499gr/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24642": {
+      "nombre": "Helado tacita fresa Dos Pinos",
+      "archivo": "img/catalogo/24642.webp",
+      "fuente": "https://www.walmart.co.cr/helado-dos-pinos-fresa-60-g-2/p",
+      "autor": "Walmart Costa Rica",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1170,11 +1287,29 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24648": {
+      "nombre": "Helado Alaska leche condensada Dos Pinos",
+      "archivo": "img/catalogo/24648.webp",
+      "fuente": "https://www.ladespensadedonjuan.com.sv/paleta-alaska-leche-condensada-75g-4/p",
+      "autor": "La Despensa de Don Juan El Salvador",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24650": {
       "nombre": "Helado Dos Pinos Chocoleta",
       "archivo": "img/catalogo/24650.webp",
       "fuente": "https://www.walmart.com.ni/helado-dos-pinos-paleta-chocoleta-75gr/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24651": {
+      "nombre": "Helado Dos Pinos Choco Snack",
+      "archivo": "img/catalogo/24651.webp",
+      "fuente": "https://express.dospinos.com/paleta-chocosnack-60g",
+      "autor": "Dos Pinos",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1256,6 +1391,15 @@
       "archivo": "img/catalogo/25039.webp",
       "fuente": "https://www.launion.com.ni/papas-pringles-crema-y-cebolla-nav-149gr/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "25045": {
+      "nombre": "Helado Dos Pinos combinado limón 131 g",
+      "archivo": "img/catalogo/25045.webp",
+      "fuente": "https://www.megasuper.com/p/helado-dos-pinos-combinado-13g-7441001609800",
+      "autor": "Mega Súper Costa Rica",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
