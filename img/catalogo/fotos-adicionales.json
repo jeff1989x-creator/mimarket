@@ -9,11 +9,38 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "15472": {
+      "nombre": "Azistin Manzana sobre 80 ml",
+      "archivo": "img/catalogo/15472.webp",
+      "fuente": "https://minimarket-dd.catalog.kyte.site/limpieza",
+      "autor": "Minimarket DD",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "15475": {
+      "nombre": "Azistin Fresca Primavera sobre 80 ml",
+      "archivo": "img/catalogo/15475.webp",
+      "fuente": "https://tiendasujey.catalog.kyte.site/varios",
+      "autor": "Tienda Sujey",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "15479": {
       "nombre": "Azistin Lavanda 450 ml",
       "archivo": "img/catalogo/15479.webp",
       "fuente": "https://compreloadomicilio.com/ni/producto/blanqueadores-con-fragancias/azistin-lavanda-450ml-4839",
       "autor": "Cómprelo a Domicilio Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "15480": {
+      "nombre": "Azistin Lavanda sobre 80 ml",
+      "archivo": "img/catalogo/15480.webp",
+      "fuente": "https://tiendaenlinea.supermercadoelexito.hn/shop/099176006268-azistin-lavanda-6x12-80ml-32221",
+      "autor": "Supermercado El Éxito Honduras",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -32,6 +59,24 @@
       "archivo": "img/catalogo/15484.webp",
       "fuente": "https://www.launion.com.ni/desinfectante-multiusos-azistin-forta-manzana-450-ml/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "15496": {
+      "nombre": "Shampoo Head & Shoulders 2 en 1, 90 ml",
+      "archivo": "img/catalogo/15496.webp",
+      "fuente": "https://despensa.bodegaaurrera.com.mx/ip/shampoo-head-shoulders-suave-y-manejable-2-en-1-control-caspa-90-ml/00750619514867",
+      "autor": "Bodega Aurrera México",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "15497": {
+      "nombre": "Shampoo Head & Shoulders limpieza profunda, 90 ml",
+      "archivo": "img/catalogo/15497.webp",
+      "fuente": "https://despensa.bodegaaurrera.com.mx/ip/despensa.bodegaaurrera.com.mx/p/shampoo-head-shoulders-control-caspa-limpieza-renovadora-90-ml/00750619514868",
+      "autor": "Bodega Aurrera México",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -252,6 +297,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "18238": {
+      "nombre": "Lady Speed Stick aerosol Carbón 150 ml",
+      "archivo": "img/catalogo/18238.webp",
+      "fuente": "https://farmacorp.com/products/7509546688220",
+      "autor": "Farmacorp",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "18239": {
       "nombre": "Lady Speed Stick aerosol Clinical 150 ml",
       "archivo": "img/catalogo/18239.webp",
@@ -266,6 +320,15 @@
       "archivo": "img/catalogo/18243.webp",
       "fuente": "https://www.launion.com.ni/deo-ladyspeeds-stick-spray-powder-150ml/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18244": {
+      "nombre": "Speed Stick aerosol 24/7 150 ml",
+      "archivo": "img/catalogo/18244.webp",
+      "fuente": "https://www.walmart.com.ni/desodor-speedstick-spray-24-7-extr-150ml/p",
+      "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -302,6 +365,33 @@
       "archivo": "img/catalogo/18259.webp",
       "fuente": "https://www.walmart.com.ni/desodorante-speed-stick-sport-talc-barra-50gr/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18260": {
+      "nombre": "Desodorante Speed Stick X5 barra 50 ml",
+      "archivo": "img/catalogo/18260.webp",
+      "fuente": "https://www.launion.com.ni/desodoranteantitranspirante-speed-stick-24-7-x5-multi-protect-barra-50-g-1/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18266": {
+      "nombre": "Desodorante Dove Clinical tono 150 ml",
+      "archivo": "img/catalogo/18266.webp",
+      "fuente": "https://www.launion.com.ni/dove-w-aer-ap-clinical-tono-150-ml-1/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18267": {
+      "nombre": "Desodorante Gillette spray Cool Wave 150 ml",
+      "archivo": "img/catalogo/18267.webp",
+      "fuente": "https://www.soriana.com/antitranspirante-gillette-spray-cool-wave-150-ml/11056210.html",
+      "autor": "Soriana México",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1026,6 +1116,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21905": {
+      "nombre": "Pasta dental Colgate Total 12 50 ml",
+      "archivo": "img/catalogo/21905.webp",
+      "fuente": "https://drogueriaxuasha.com/es/productos/crema-dental-colgate-total-clean-mint-dad4a696-ec6b-4ec1-93d8-08443d6c4f72",
+      "autor": "Droguería Xuasha",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21906": {
+      "nombre": "Pasta dental Colgate Triple Acción 50 ml",
+      "archivo": "img/catalogo/21906.webp",
+      "fuente": "https://www.maxidespensa.com.gt/crema-dent-colgate-triple-accion-50-ml/p",
+      "autor": "Maxi Despensa Guatemala",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "21907": {
       "nombre": "Pasta dental Colgate Triple Acción 75 ml",
       "archivo": "img/catalogo/21907.webp",
@@ -1049,6 +1157,33 @@
       "archivo": "img/catalogo/21918.webp",
       "fuente": "https://distribuidorajiron.com.ni/es/pasta-dental/2824-pasta-dental-colgate-doble-frescura-50-ml.html",
       "autor": "Distribuidora Jirón",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21920": {
+      "nombre": "Pasta dental Colgate Luminous White 50 ml",
+      "archivo": "img/catalogo/21920.webp",
+      "fuente": "https://www.maxidespensa.com.sv/pasta-dental-colgate-luminous-white-brilliant-50-ml-4/p",
+      "autor": "Maxi Despensa El Salvador",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21927": {
+      "nombre": "Pasta dental Colgate Máxima Protección 75 ml",
+      "archivo": "img/catalogo/21927.webp",
+      "fuente": "https://www.maxidespensa.com.gt/crema-dental-colgate-maxima-proteccion-anticaries-75ml/p",
+      "autor": "Maxi Despensa Guatemala",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21932": {
+      "nombre": "Pasta dental Colgate Total 12 75 ml",
+      "archivo": "img/catalogo/21932.webp",
+      "fuente": "https://www.launion.com.ni/pasta-dental-colgate-total-original-mint-prevencion-activa-75-ml-6/p",
+      "autor": "La Unión Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1422,6 +1557,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24379": {
+      "nombre": "Papel higiénico Encanto azul 4 rollos",
+      "archivo": "img/catalogo/24379.webp",
+      "fuente": "https://www.superxtra.com/papel-higienico-encanto-4-un-4000-hoja-sencilla/p",
+      "autor": "Super Xtra Panamá",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24380": {
       "nombre": "Papel higiénico Encanto azul 6 rollos",
       "archivo": "img/catalogo/24380.webp",
@@ -1463,6 +1607,15 @@
       "archivo": "img/catalogo/24583.webp",
       "fuente": "https://www.walmart.com.ni/cafe-casa-del-cafe-espresso-molido-400g/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24606": {
+      "nombre": "Speed Stick barra Carbón 50 g",
+      "archivo": "img/catalogo/24606.webp",
+      "fuente": "https://www.paiz.com.gt/desodorante-men-speed-stick-carbon-absorb-50-g-8-8-3-7-8-5/p",
+      "autor": "Paiz Guatemala",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1593,11 +1746,29 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24900": {
+      "nombre": "Dove aerosol Raspberry 150 ml",
+      "archivo": "img/catalogo/24900.webp",
+      "fuente": "https://www.launion.com.ni/dove-aer-ap-jazmin-y-raspberry-150-ml-ni2428-2-6/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24918": {
       "nombre": "Lady Speed Stick gel Floral Fresh 65 g",
       "archivo": "img/catalogo/24918.webp",
       "fuente": "https://www.walmart.com.ni/desodorante-antitranspirante-lady-speed-stick-floral-fresh-gel-65-g/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24919": {
+      "nombre": "Suavitel Complete Todo en Uno sobre 80 ml",
+      "archivo": "img/catalogo/24919.webp",
+      "fuente": "https://mydimport.catalog.to/s/gallery/m--d-import-s-de-rl/catalogo-de-productos-/293/product/-OkzCv-Y6kBHUdvr7AvY",
+      "autor": "M & D Import",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
