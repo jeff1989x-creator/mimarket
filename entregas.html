@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Entregas MiMarket</title>
+<link rel="icon" href="icon-96.png">
+<style>
+:root{--o:#ffa000;--ink:#1d1a16;--mut:#6b6256;--line:#eadfcb;--bg:#fff9ef;--ok:#17703a;--bad:#b3261e}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+main{max-width:560px;margin:0 auto;padding:16px}
+h1{font-size:22px;margin:4px 0 2px}
+.mut{color:var(--mut);font-size:14px}
+.card{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px;margin:12px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+input{width:100%;font:inherit;padding:12px;border:2px solid var(--line);border-radius:12px;background:#fff}
+button{font:inherit;font-weight:700;min-height:48px;padding:10px 16px;border-radius:12px;border:0;background:var(--o);color:#111;cursor:pointer}
+button.sec{background:#fff;box-shadow:inset 0 0 0 2px var(--line)}
+button.ok{background:var(--ok);color:#fff}
+button.no{background:#fff;color:var(--bad);box-shadow:inset 0 0 0 2px var(--bad)}
+button:disabled{opacity:.5}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.row button{flex:1}
+.ped h2{font-size:18px;margin:0}
+.ped .prod{white-space:pre-line;font-size:14px;color:var(--mut);margin:6px 0 0}
+.tarde{color:var(--bad);font-weight:700}
+.msg{padding:12px;border-radius:12px;margin:12px 0;font-weight:600}
+.msg.ok{background:#e3f3e8;color:var(--ok)}.msg.no{background:#fbe5e3;color:var(--bad)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <div><h1>🛵 Entregas MiMarket</h1><div class="mut">Para el personal: marcá cada pedido de la app cuando se entregue.</div></div>
+    <button type="button" class="sec" id="salir" hidden>Salir</button>
+  </div>
+
+  <section class="card" id="entrar">
+    <label for="quien">Tu nombre</label>
+    <input id="quien" autocomplete="name" maxlength="40" placeholder="Ej.: Carlos">
+    <label for="pin">Clave de entregas</label>
+    <input id="pin" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="La clave te la da el dueño">
+    <div class="row"><button type="button" id="entrarB">Entrar</button></div>
+  </section>
+
+  <div id="aviso" role="status"></div>
+
+  <section id="app" hidden>
+    <div class="row"><button type="button" class="sec" id="recargar">🔄 Actualizar lista</button></div>
+    <div id="lista"></div>
+    <details class="card"><summary><b>Marcar por número de pedido</b></summary>
+      <label for="num">Número (sale en el WhatsApp: «Pedido #MM-…»)</label>
+      <input id="num" autocapitalize="characters" placeholder="MM-ABC123">
+      <div class="row"><button type="button" class="ok" data-est="Entregado" data-manual="1">✓ Entregado</button><button type="button" class="no" data-est="Cancelado" data-manual="1">✕ Cancelado</button></div>
+    </details>
+  </section>
+</main>
+<script>
+const REG='https://script.google.com/macros/s/AKfycbx1zCv8SVvGgzkpECDTfpvR2e93NxctDYnV7Jwh6imP9mYOAfEcHq25n0G_sr8lBWCNug/exec';
+const $=s=>document.querySelector(s);
+const ls={get:k=>{try{return localStorage.getItem(k)||''}catch(e){return ''}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+const cs=n=>'C$ '+Number(n||0).toLocaleString('es-NI',{maximumFractionDigits:2});
+function aviso(t,ok){const a=$('#aviso');a.textContent='';if(!t)return;const d=document.createElement('div');d.className='msg '+(ok?'ok':'no');d.textContent=t;a.append(d)}
+async function api(params){
+  const u=new URL(REG);Object.entries({...params,pin:ls.get('ent.pin'),quien:ls.get('ent.quien')}).forEach(([k,v])=>u.searchParams.set(k,v));
+  const r=await fetch(u,{redirect:'follow'});const j=await r.json();
+  if(!j.ok&&/Clave incorrecta/.test(j.msg)){ls.set('ent.pin','');ver()}
+  return j}
+function ver(){const dentro=!!ls.get('ent.pin');$('#entrar').hidden=dentro;$('#app').hidden=!dentro;$('#salir').hidden=!dentro;$('#quien').value=ls.get('ent.quien');if(dentro)cargar()}
+async function cargar(){
+  const l=$('#lista');l.textContent='Cargando…';
+  try{const j=await api({accion:'pendientes'});l.textContent='';
+    if(!j.ok){aviso(j.msg,false);return}
+    if(!j.pedidos.length){const p=document.createElement('p');p.className='card';p.textContent='✅ No hay pedidos pendientes.';l.append(p);return}
+    for(const p of j.pedidos){const c=document.createElement('div');c.className='card ped';
+      const min=p.hora?Math.round((Date.now()-p.hora)/60000):0;
+      const h=document.createElement('h2');h.textContent=`${p.id} · ${p.cliente||'Cliente'}`;
+      const s=document.createElement('div');s.className='mut';s.innerHTML='';s.append(`${p.barrio||'Sin barrio'} · ${cs(p.total)} · `);
+      const e=document.createElement('span');e.textContent=min<60?`hace ${min} min`:`hace ${Math.floor(min/60)} h ${min%60} min`;if(min>45)e.className='tarde';s.append(e);
+      const pr=document.createElement('div');pr.className='prod';pr.textContent=p.productos;
+      const row=document.createElement('div');row.className='row';
+      [['✓ Entregado','Entregado','ok'],['✕ Cancelado','Cancelado','no']].forEach(([t,est,cl])=>{const b=document.createElement('button');b.type='button';b.className=cl;b.textContent=t;b.dataset.est=est;b.dataset.id=p.id;row.append(b)});
+      c.append(h,s,pr,row);l.append(c)}
+  }catch(err){l.textContent='';aviso('No hay conexión con el registro. Revisá el internet e intentá otra vez.',false)}}
+let armado=null;
+document.addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b)return;
+  if(b.id==='entrarB'){const q=$('#quien').value.trim(),p=$('#pin').value.trim();if(!q||!p){aviso('Escribí tu nombre y la clave.',false);return}
+    ls.set('ent.quien',q);ls.set('ent.pin',p);$('#pin').value='';aviso('');ver();return}
+  if(b.id==='salir'){ls.set('ent.pin','');aviso('');ver();return}
+  if(b.id==='recargar'){aviso('');cargar();return}
+  if(b.dataset.est){const id=b.dataset.manual?$('#num').value.trim():b.dataset.id;if(!id){aviso('Escribí el número del pedido.',false);return}
+    if(b.dataset.est==='Cancelado'&&armado!==b){armado=b;const t=b.textContent;b.textContent='¿Seguro? Tocá otra vez';setTimeout(()=>{if(armado===b){armado=null;b.textContent=t}},4000);return}
+    armado=null;document.querySelectorAll('button[data-est]').forEach(x=>x.disabled=true);
+    try{const j=await api({accion:'marcar',id,estado:b.dataset.est});aviso(j.msg,j.ok);if(j.ok){$('#num').value='';}cargar()}
+    catch(err){aviso('No se pudo guardar. Revisá el internet e intentá otra vez.',false)}
+    finally{document.querySelectorAll('button[data-est]').forEach(x=>x.disabled=false)}}
+});
+ver();
+</script>
+</body>
+</html>
