@@ -603,6 +603,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19193": {
+      "nombre": "Gerber banano vaso",
+      "archivo": "img/catalogo/19193.webp",
+      "fuente": "https://www.walmart.com.hn/colado-gerber-banano-p2-100-gr/p",
+      "autor": "Walmart Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19195": {
       "nombre": "Gerber frutas mixtas vaso",
       "archivo": "img/catalogo/19195.webp",
@@ -666,6 +675,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19943": {
+      "nombre": "Leche NAN 3 800 g",
+      "archivo": "img/catalogo/19943.webp",
+      "fuente": "https://www.launion.com.ni/nan-optipro-3-800g/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19948": {
       "nombre": "Leche NAN sin lactosa 400 g",
       "archivo": "img/catalogo/19948.webp",
@@ -702,11 +720,56 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19955": {
+      "nombre": "Leche Nestógeno 3 800 g",
+      "archivo": "img/catalogo/19955.webp",
+      "fuente": "https://www.walmart.com.ni/nestogeno3-800g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19963": {
+      "nombre": "Leche Nido 1+ 2.8 kg",
+      "archivo": "img/catalogo/19963.webp",
+      "fuente": "https://tiendaenlinea.supermercadoelexito.hn/shop/7501058656049-leche-nido-1-proteccion-2800g-21199",
+      "autor": "Supermercado El Éxito Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19969": {
       "nombre": "Leche Nido 1+ tarro 800 g",
       "archivo": "img/catalogo/19969.webp",
       "fuente": "https://www.walmart.com.ni/nido1-800g/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19971": {
+      "nombre": "Leche Nido 3 tarro 1600 g",
+      "archivo": "img/catalogo/19971.webp",
+      "fuente": "https://www.walmart.com.ni/nestle-nido-3-desarrollo-alimento-lacteo-a-base-de-leche-instantanea-lata-1-6kg/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19973": {
+      "nombre": "Leche Nido 5+ 800 g",
+      "archivo": "img/catalogo/19973.webp",
+      "fuente": "https://www.launion.com.ni/leche-nestle-nido-5-en-polvo-semidescremada-advanced-protectus-bote-800gr/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19975": {
+      "nombre": "Leche Nido deslactosada 1+ 800 g",
+      "archivo": "img/catalogo/19975.webp",
+      "fuente": "https://www.familynescam.com/producto/nido-1-deslactosada",
+      "autor": "Nestlé FamilyNes Centroamérica",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -819,6 +882,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "20841": {
+      "nombre": "Leche Nestógeno 3 350 g",
+      "archivo": "img/catalogo/20841.webp",
+      "fuente": "https://www.launion.com.ni/nestogeno-3-350gr/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "20977": {
       "nombre": "Maruchan pollo (bolsa, nuevo)",
       "archivo": "img/catalogo/20977.webp",
@@ -873,6 +945,42 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21206": {
+      "nombre": "Nestum arroz 200 g",
+      "archivo": "img/catalogo/21206.webp",
+      "fuente": "https://www.walmart.com.hn/nestum-arroz-200g/p",
+      "autor": "Walmart Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21207": {
+      "nombre": "Nestum 5 cereales 200 g",
+      "archivo": "img/catalogo/21207.webp",
+      "fuente": "https://www.walmart.com.ni/nestle-nestum-5-cereales-cereal-infantil-caja-200g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21208": {
+      "nombre": "Nestum avena 200 g",
+      "archivo": "img/catalogo/21208.webp",
+      "fuente": "https://www.walmart.com.ni/nestum-avena-200g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21210": {
+      "nombre": "Nestum trigo miel 200 g",
+      "archivo": "img/catalogo/21210.webp",
+      "fuente": "https://www.launion.com.ni/nestum-trigo-miel-200g/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "21410": {
       "nombre": "Pañales Huggies Active Sec talla 1 (P) · 25",
       "archivo": "img/catalogo/21410.webp",
@@ -887,6 +995,42 @@
       "archivo": "img/catalogo/21413.webp",
       "fuente": "https://distribuidorajiron.com.ni/es/panal-de-bebe/5134-panales-huggies-active-sec-megapack-m.html",
       "autor": "Distribuidora Jirón",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21442": {
+      "nombre": "Pañales Huggies Classic talla 3 (G)",
+      "archivo": "img/catalogo/21442.webp",
+      "fuente": "https://www.walmart.com.ni/panal-huggies-classic-jumbo-g-50-ea-8/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21444": {
+      "nombre": "Pañales Huggies Classic talla 2 (M)",
+      "archivo": "img/catalogo/21444.webp",
+      "fuente": "https://www.walmart.com.hn/panal-huggies-classic-m-50-ea-0/p",
+      "autor": "Walmart Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21446": {
+      "nombre": "Pañales Huggies Classic talla 1 (P)",
+      "archivo": "img/catalogo/21446.webp",
+      "fuente": "https://www.launion.com.ni/panal-huggies-classic-sup-mega-tp-50u/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21447": {
+      "nombre": "Pañales Huggies Classic talla 4 (XG)",
+      "archivo": "img/catalogo/21447.webp",
+      "fuente": "https://www.super99.com/20139027-panales-huggies-maxi-protect-etapa-4-xg-50u",
+      "autor": "Super 99 Panamá",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1458,6 +1602,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "23883": {
+      "nombre": "Toallitas húmedas Huggies (80)",
+      "archivo": "img/catalogo/23883.webp",
+      "fuente": "https://www.launion.com.ni/toallas-humedas-marca-huggies-manitos-y-carita-ftop-80gr/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24139": {
       "nombre": "Vinagre de manzana Goya 16 oz",
       "archivo": "img/catalogo/24139.webp",
@@ -1850,6 +2003,15 @@
       "archivo": "img/catalogo/25065.webp",
       "fuente": "https://www.walmart.com.ni/desinfectante-multiusos-fabuloso-lavanda-1g/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "25067": {
+      "nombre": "Leche Nido 1+ 2.2 kg con vaso entrenador",
+      "archivo": "img/catalogo/25067.webp",
+      "fuente": "https://www.familynescam.com/nido-paw-patrol-22",
+      "autor": "Nestlé FamilyNes Centroamérica",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
