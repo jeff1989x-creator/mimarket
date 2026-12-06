@@ -63,6 +63,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "15485": {
+      "nombre": "Azistin manzana 900 ml",
+      "archivo": "img/catalogo/15485.webp",
+      "fuente": "https://www.lacolonia.com/desinfectante-azistin-aroma-manzana-900-ml-ref099176005612/p",
+      "autor": "Supermercados La Colonia Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "15496": {
       "nombre": "Shampoo Head & Shoulders 2 en 1, 90 ml",
       "archivo": "img/catalogo/15496.webp",
@@ -531,6 +540,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "17818": {
+      "nombre": "Crema Chantilly",
+      "archivo": "img/catalogo/17818.webp",
+      "fuente": "https://www.walmart.com.hn/crema-chantilly-de-la-fam-454g/p",
+      "autor": "Walmart Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "17832": {
       "nombre": "Crema de hongos Maggi 65 g",
       "archivo": "img/catalogo/17832.webp",
@@ -581,6 +599,15 @@
       "archivo": "img/catalogo/18095.webp",
       "fuente": "https://www.walmart.com.ni/empanizador-maya-bolsa-50gr/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18179": {
+      "nombre": "Eskimo ron con pasas 1 L",
+      "archivo": "img/catalogo/18179.webp",
+      "fuente": "https://www.launion.com.ni/helado-ron-con-pasas-eskimo-lt-484gr/p",
+      "autor": "La Unión Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1161,6 +1188,15 @@
       "licenciaUrl": "https://www.pexels.com/license/",
       "referencia": true
     },
+    "19891": {
+      "nombre": "Kola Shaler",
+      "archivo": "img/catalogo/19891.webp",
+      "fuente": "https://www.walmart.com.ni/kola-shaler-bebida-carbonatada-355ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19929": {
       "nombre": "Leche Eskimo descremada 1 L",
       "archivo": "img/catalogo/19929.webp",
@@ -1512,6 +1548,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21075": {
+      "nombre": "Marcador permanente Pelikan azul",
+      "archivo": "img/catalogo/21075.webp",
+      "fuente": "https://www.neotres.com/marcadores-permanentes-marcador-permanente-pelikan-710-bisel-azul--det--MARCP710AZ",
+      "autor": "Neotres",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "21100": {
       "nombre": "Mi Café 25 g",
       "archivo": "img/catalogo/21100.webp",
@@ -1602,6 +1647,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21223": {
+      "nombre": "Papel higiénico Nevax rendidor (4 rollos)",
+      "archivo": "img/catalogo/21223.webp",
+      "fuente": "https://prices.nedostavka.net/es/product/7501036623735",
+      "autor": "Prices NedosTavka",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "21410": {
       "nombre": "Pañales Huggies Active Sec talla 1 (P) · 25",
       "archivo": "img/catalogo/21410.webp",
@@ -1661,6 +1715,33 @@
       "archivo": "img/catalogo/21449.webp",
       "fuente": "https://www.axalotiene.com/panal-huggies-act-sec-etapa-2-paquete-x-25-unds-7702425199262/p",
       "autor": "AXA Colombia",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21465": {
+      "nombre": "Pañales Pampers G · 20",
+      "archivo": "img/catalogo/21465.webp",
+      "fuente": "https://super.eltit.cl/products/panal-pampers-20unid-g-confort-sec",
+      "autor": "Supermercados Eltit",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21467": {
+      "nombre": "Pañales Pampers XG · 16",
+      "archivo": "img/catalogo/21467.webp",
+      "fuente": "https://prices.nedostavka.net/es/product/7500435122467",
+      "autor": "Prices NedosTavka",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21475": {
+      "nombre": "Pañal calzón adulto Tena CH/M",
+      "archivo": "img/catalogo/21475.webp",
+      "fuente": "https://farmaciagloria.mx/Incontinencia/633-calzon-para-adulto-tena-pants-unisex-chico-mediano-con-10-piezas.html",
+      "autor": "Farmacia Gloria",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -2106,6 +2187,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "22311": {
+      "nombre": "Rastrillo plástico económico",
+      "archivo": "img/catalogo/22311.webp",
+      "fuente": "https://tiendaenlinea.supermercadoelexito.hn/shop/762992030440-rastrillo-plastico-con-palo-5597",
+      "autor": "Supermercado El Éxito",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "22452": {
       "nombre": "Salsa Lizano 130 ml",
       "archivo": "img/catalogo/22452.webp",
@@ -2421,6 +2511,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "23574": {
+      "nombre": "Tortas de pollo 300 g",
+      "archivo": "img/catalogo/23574.webp",
+      "fuente": "https://www.walmart.com.ni/tortitas-de-pollo-empanizadas-kimby-335-g-1/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "23870": {
       "nombre": "Toalla de cocina Nevax Practimas",
       "archivo": "img/catalogo/23870.webp",
@@ -2718,6 +2817,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24649": {
+      "nombre": "Helado Alaska chocolate Dos Pinos",
+      "archivo": "img/catalogo/24649.webp",
+      "fuente": "https://www.superarias.com/paleta-alaska-chocolate-75g/",
+      "autor": "Supermercado Arias",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24650": {
       "nombre": "Helado Dos Pinos Chocoleta",
       "archivo": "img/catalogo/24650.webp",
@@ -2807,6 +2915,15 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": true
+    },
+    "24846": {
+      "nombre": "Chorizo parrillero queso cheddar San Rafael",
+      "archivo": "img/catalogo/24846.webp",
+      "fuente": "https://www.launion.com.ni/chorizo-con-queso-cheddar-s-rafael-300gr/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
     },
     "24881": {
       "nombre": "Mostaza Regia 880 g",
