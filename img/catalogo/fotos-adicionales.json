@@ -243,6 +243,60 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "17448": {
+      "nombre": "Chorizo cheddar Yoplait 300 g",
+      "archivo": "img/catalogo/17448.webp",
+      "fuente": "https://www.launion.com.ni/chorizo-con-queso-cheddar-s-rafael-300gr/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17449": {
+      "nombre": "Chorizo chipotle Yoplait 300 g",
+      "archivo": "img/catalogo/17449.webp",
+      "fuente": "https://www.walmart.com.ni/chorizo-de-cerdo-san-rafael-con-chile-chipotle-300-g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17454": {
+      "nombre": "Chorizo finas hierbas Yoplait 300 g",
+      "archivo": "img/catalogo/17454.webp",
+      "fuente": "https://www.launion.com.ni/chorizo-de-cerdo-san-rafael-con-finas-hiervas-300-g/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17455": {
+      "nombre": "Chorizo Kimby Tip Top",
+      "archivo": "img/catalogo/17455.webp",
+      "fuente": "https://www.walmart.com.ni/chorizo-criollo-kimby-227-g-0/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17457": {
+      "nombre": "Chorizo mexicano Yoplait 600 g",
+      "archivo": "img/catalogo/17457.webp",
+      "fuente": "https://lacoopeenlinea.com/carnes-embutidos-y-alimentos-congelados/862-chorizo-mexicano-600g.html",
+      "autor": "La Coope en Línea",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17465": {
+      "nombre": "Deditos de pollo 340 g",
+      "archivo": "img/catalogo/17465.webp",
+      "fuente": "https://www.walmart.com.ni/deditos-de-pollo-empanizado-tiptop-340-g-4/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "17695": {
       "nombre": "Colcafé cappuccino vainilla 18 g",
       "archivo": "img/catalogo/17695.webp",
@@ -413,6 +467,15 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
+    },
+    "18402": {
+      "nombre": "Filete de pollo (libra)",
+      "archivo": "img/catalogo/18402.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Kycklingfil%C3%A9.jpg",
+      "autor": "Dnor",
+      "licencia": "Dominio público",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Kycklingfil%C3%A9.jpg#Licensing",
+      "referencia": true
     },
     "18452": {
       "nombre": "Desodorante Dove Orquídea barra 45 g",
@@ -792,6 +855,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "20028": {
+      "nombre": "Jamón de pavo ahumado 250 g",
+      "archivo": "img/catalogo/20028.webp",
+      "fuente": "https://www.launion.com.ni/jamon-cinta-azul-de-pavo-ahumado-250-g-1/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "20081": {
       "nombre": "Jabón Protex Aloe 110 g",
       "archivo": "img/catalogo/20081.webp",
@@ -890,6 +962,24 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
+    },
+    "20886": {
+      "nombre": "Medallones de pollo Kimby 200 g",
+      "archivo": "img/catalogo/20886.webp",
+      "fuente": "https://www.walmart.com.ni/medallones-kimby-de-pollo-empanizado-200-g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20912": {
+      "nombre": "Papas para freír Tip Top (libra)",
+      "archivo": "img/catalogo/20912.webp",
+      "fuente": "https://www.chefstore.com/p/harvest-value-potato-french-fries-38-inch_3327046/",
+      "autor": "US Foods CHEF’STORE",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
     },
     "20977": {
       "nombre": "Maruchan pollo (bolsa, nuevo)",
@@ -1521,6 +1611,51 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "22629": {
+      "nombre": "Salchichón manguera picante (libra)",
+      "archivo": "img/catalogo/22629.webp",
+      "fuente": "https://kimby.co/ni/productos/salchichones/salchichon-picante-granel",
+      "autor": "Kimby Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
+    },
+    "22630": {
+      "nombre": "Salchichón manguera sin chile (libra)",
+      "archivo": "img/catalogo/22630.webp",
+      "fuente": "https://kimby.co/ni/productos/salchichones/salchichon-regular-granel-lb",
+      "autor": "Kimby Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
+    },
+    "22634": {
+      "nombre": "Salchichón sin chile (unidad)",
+      "archivo": "img/catalogo/22634.webp",
+      "fuente": "https://www.walmart.com.ni/salchichon-simple-delicia-200-g-4/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22635": {
+      "nombre": "Salchichón picante (unidad)",
+      "archivo": "img/catalogo/22635.webp",
+      "fuente": "https://www.walmart.com.ni/salchichon-picante-delicia-200-g-5/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22636": {
+      "nombre": "Salchichón Zurquí con chile 200 g",
+      "archivo": "img/catalogo/22636.webp",
+      "fuente": "https://www.walmart.com.ni/salchichon-zurqui-con-chile-200gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "22724": {
       "nombre": "Salsa china 296 ml",
       "archivo": "img/catalogo/22724.webp",
@@ -1890,6 +2025,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24833": {
+      "nombre": "Torta de res de la casa 454 g",
+      "archivo": "img/catalogo/24833.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Five_raw_beef_patties.jpg",
+      "autor": "Shixart1985",
+      "licencia": "CC BY 2.0 (encuadre y conversión a WebP)",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "referencia": true
+    },
+    "24834": {
+      "nombre": "Posta de cerdo de la casa (libra)",
+      "archivo": "img/catalogo/24834.webp",
+      "fuente": "https://distribuidorajiron.com.ni/es/cerdo/609-posta-de-cerdo-libra.html",
+      "autor": "Distribuidora Jirón",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "24881": {
       "nombre": "Mostaza Regia 880 g",
       "archivo": "img/catalogo/24881.webp",
@@ -1898,6 +2051,15 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
+    },
+    "24887": {
+      "nombre": "Hueso especial (libra)",
+      "archivo": "img/catalogo/24887.webp",
+      "fuente": "https://www.launion.com.ni/hueso-rojo-especial-1lb/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
     },
     "24900": {
       "nombre": "Dove aerosol Raspberry 150 ml",
