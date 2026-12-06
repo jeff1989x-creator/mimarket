@@ -459,6 +459,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "16506": {
+      "nombre": "Cepillo Colgate Smiles (5 años o más)",
+      "archivo": "img/catalogo/16506.webp",
+      "fuente": "https://www.barcelosatacado.com.br/9-perfumaria_e_higiene_pessoal.pdf#page=27",
+      "autor": "Barcelos Atacado / Colgate",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "16535": {
       "nombre": "Bianchi chocolate blanco con maní 40 g",
       "archivo": "img/catalogo/16535.webp",
@@ -1521,6 +1530,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19152": {
+      "nombre": "Galleta Pindi chocolate (unidad)",
+      "archivo": "img/catalogo/19152.webp",
+      "fuente": "https://sumerlabs.com/catalogo/bocadeli-alumnowilliamreinag/producto/pindi-chocolate-smr-b064f6bf8fc7cbcf85733a2db3dc03c63f5401fe",
+      "autor": "Catálogo Bocadeli en SumerLabs",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19154": {
       "nombre": "Galleta Pindi fresa (unidad)",
       "archivo": "img/catalogo/19154.webp",
@@ -1823,6 +1841,15 @@
       "archivo": "img/catalogo/19929.webp",
       "fuente": "https://www.launion.com.ni/eskimo-leche-uht-descremada-0-porc-1lt/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19934": {
+      "nombre": "Leche Forticrece 24 g",
+      "archivo": "img/catalogo/19934.webp",
+      "fuente": "https://distribuidorajiron.com.ni/es/leches-en-polvo/3317-leche-nido-bolsa-26-gr-1-ristra-de-12-sobres.html",
+      "autor": "Distribuidora Jirón",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -3830,6 +3857,15 @@
       "archivo": "img/catalogo/24542.webp",
       "fuente": "https://www.walmart.com.ni/crema-dental-colgate-doble-frescura-150ml/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24548": {
+      "nombre": "Nescafé stick caja 40 unidades",
+      "archivo": "img/catalogo/24548.webp",
+      "fuente": "https://www.superselectos.com/products-landing/SEGUNDO75?productId=110379",
+      "autor": "Súper Selectos",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
