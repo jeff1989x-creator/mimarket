@@ -297,6 +297,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "16425": {
+      "nombre": "Carne molida de soya",
+      "archivo": "img/catalogo/16425.webp",
+      "fuente": "https://www.maniadecastanha.com.br/para-cozinhar/proteina-de-soja-natural",
+      "autor": "Mania de Castanha",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "16486": {
       "nombre": "Cfrut naranja 1 L",
       "archivo": "img/catalogo/16486.webp",
@@ -377,6 +386,15 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": true
+    },
+    "16901": {
+      "nombre": "Café instantáneo 1820 (vaso) 50 g",
+      "archivo": "img/catalogo/16901.webp",
+      "fuente": "https://www.launion.com.ni/cafe-1820-instant-bote-50-gr/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
     },
     "16902": {
       "nombre": "Café instantáneo 1820 vaso 250 g",
@@ -1170,6 +1188,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19168": {
+      "nombre": "Galleta Ritz con queso 34 g (paquete)",
+      "archivo": "img/catalogo/19168.webp",
+      "fuente": "https://www.ubereats.com/mx/product/b/29ce0239-cae9-58f8-9be5-271352caea0f",
+      "autor": "Ficha comercial de Uber Eats México",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19171": {
       "nombre": "Galleta Soda Pozuelo (paquete)",
       "archivo": "img/catalogo/19171.webp",
@@ -1611,6 +1638,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "20700": {
+      "nombre": "Palitos de papa ketchup 12 g",
+      "archivo": "img/catalogo/20700.webp",
+      "fuente": "https://distribuidorajiron.com.ni/es/meneito/7550-palitos-de-papas-12-unidades-de-12-gr-cuno.html",
+      "autor": "Distribuidora Jirón Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20703": {
+      "nombre": "Mayonesa Ana Belly 100 g",
+      "archivo": "img/catalogo/20703.webp",
+      "fuente": "https://acsagt.com/alimentos-salsas-y-bebidas/?id=1",
+      "autor": "ACSA Guatemala",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "20705": {
       "nombre": "Mayonesa Ana Belly 400 g",
       "archivo": "img/catalogo/20705.webp",
@@ -1719,6 +1764,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21041": {
+      "nombre": "Mayonesa Regia reducida en lípidos 175 g",
+      "archivo": "img/catalogo/21041.webp",
+      "fuente": "https://findyourprices.com/p/mayonesa-regia-doypack-175-gr",
+      "autor": "Supermercados La Colonia Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "21075": {
       "nombre": "Marcador permanente Pelikan azul",
       "archivo": "img/catalogo/21075.webp",
@@ -1814,6 +1868,15 @@
       "archivo": "img/catalogo/21210.webp",
       "fuente": "https://www.launion.com.ni/nestum-trigo-miel-200g/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21211": {
+      "nombre": "Nestum trigo miel 50 g",
+      "archivo": "img/catalogo/21211.webp",
+      "fuente": "https://www.maxidespensa.com.sv/cereal-infantil-nestum-trigo-miel-50g/p",
+      "autor": "Maxi Despensa El Salvador",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -2156,6 +2219,15 @@
       "archivo": "img/catalogo/21716.webp",
       "fuente": "https://www.launion.com.ni/desodorante-rexona-en-barra-active-emotion-45g/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21727": {
+      "nombre": "Desodorante Rexona Tono Perfecto 50 g",
+      "archivo": "img/catalogo/21727.webp",
+      "fuente": "https://www.rexona.com/mx/products/desodorantes-antitranspirantes-mujer.html",
+      "autor": "Unilever / Rexona",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -2574,6 +2646,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "22671": {
+      "nombre": "Seltzer Spark Raspbex naked 350 ml",
+      "archivo": "img/catalogo/22671.webp",
+      "fuente": "https://www.walmart.com.ni/seltzer-spark-naked-350ml-lata/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "22724": {
       "nombre": "Salsa china 296 ml",
       "archivo": "img/catalogo/22724.webp",
@@ -2687,6 +2768,15 @@
       "archivo": "img/catalogo/23339.webp",
       "fuente": "https://www.launion.com.ni/tortrix-picante-150-gr-4/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "23340": {
+      "nombre": "Toztecas moradas picantes Max 30 g",
+      "archivo": "img/catalogo/23340.webp",
+      "fuente": "https://www.productosdiana.com/productos/toztecas-fire-spots",
+      "autor": "Productos Diana",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -2889,6 +2979,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24349": {
+      "nombre": "Yumix tropical 31 g",
+      "archivo": "img/catalogo/24349.webp",
+      "fuente": "https://tiendaenlinea.supermercadoelexito.hn/shop/750894609734-yummix-tropical-ristra-12-un-22374",
+      "autor": "Supermercado El Éxito",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24378": {
       "nombre": "Papel higiénico Encanto azul 1000 hojas",
       "archivo": "img/catalogo/24378.webp",
@@ -3087,6 +3186,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24702": {
+      "nombre": "Café instantáneo Coex (sobre)",
+      "archivo": "img/catalogo/24702.webp",
+      "fuente": "https://www.maxidespensa.com.sv/cafe-coex-instantaneo-24-60-1-8-g/p",
+      "autor": "Maxi Despensa El Salvador",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "24712": {
       "nombre": "Tortrix taco chile 170 g",
       "archivo": "img/catalogo/24712.webp",
@@ -3266,6 +3374,15 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
+    },
+    "24949": {
+      "nombre": "Hielo (bolsa 5 lb)",
+      "archivo": "img/catalogo/24949.webp",
+      "fuente": "https://www.walmart.com.ni/hielo-glacial-5lb/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
     },
     "24962": {
       "nombre": "Yoplait Top Doble Cero natural 165 g",
