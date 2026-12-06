@@ -162,6 +162,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "15629": {
+      "nombre": "Acetaminofén MK (tableta)",
+      "archivo": "img/catalogo/15629.webp",
+      "fuente": "https://medco.online.com.ni/Product/Detail/6650020",
+      "autor": "Farmacias Medco",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
+    },
+    "15646": {
+      "nombre": "Alka-AD antidiarreico",
+      "archivo": "img/catalogo/15646.webp",
+      "fuente": "https://www.pacifiko.com/compras-en-linea/alka-ad-60-tabletas%26pid%3DNTY0MDdkYm",
+      "autor": "Pacifiko",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "15647": {
       "nombre": "Alka-Seltzer",
       "archivo": "img/catalogo/15647.webp",
@@ -170,6 +188,15 @@
       "licencia": "CC BY-SA 3.0",
       "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "referencia": false
+    },
+    "15648": {
+      "nombre": "Alka-Seltzer Black",
+      "archivo": "img/catalogo/15648.webp",
+      "fuente": "https://www.dominicanbuy.com/es/home/223-alkaseltzer-boost-negro-50-tab.html",
+      "autor": "Dominican Buy",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
     },
     "15727": {
       "nombre": "Ablandador McCormick 6 g (sobre)",
@@ -702,6 +729,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "17486": {
+      "nombre": "Chicharrones Picositos Yummies (unidad)",
+      "archivo": "img/catalogo/17486.webp",
+      "fuente": "https://www.ladespensadedonjuan.com.sv/chicharron-del-rancho-picosito-18-g/p",
+      "autor": "La Despensa de Don Juan",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "17550": {
       "nombre": "Chocomelher 300 g",
       "archivo": "img/catalogo/17550.webp",
@@ -792,6 +828,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "18147": {
+      "nombre": "Eskimo chocolate ½ L",
+      "archivo": "img/catalogo/18147.webp",
+      "fuente": "https://lacolonia.com.ni/producto/1510624",
+      "autor": "Supermercados La Colonia",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "18154": {
       "nombre": "Helado Eskimo crema con galletas pichinga",
       "archivo": "img/catalogo/18154.webp",
@@ -807,6 +852,24 @@
       "fuente": "https://www.launion.com.ni/helado-ron-con-pasas-eskimo-lt-484gr/p",
       "autor": "La Unión Nicaragua",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18193": {
+      "nombre": "Eskimo vaso 8 oz napolitano",
+      "archivo": "img/catalogo/18193.webp",
+      "fuente": "https://lacolonia.com.ni/producto/1510612",
+      "autor": "Supermercados La Colonia",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18194": {
+      "nombre": "Eskimo vaso 8 oz ron con pasas",
+      "archivo": "img/catalogo/18194.webp",
+      "fuente": "https://lacolonia.com.ni/producto/1510276",
+      "autor": "Supermercados La Colonia",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -1170,6 +1233,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19061": {
+      "nombre": "Ibuprofeno 800 mg (tableta)",
+      "archivo": "img/catalogo/19061.webp",
+      "fuente": "https://www.lamonjaras.com/index.php?product_id=2139&view=producto",
+      "autor": "Farmacia La Monjarás",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "19071": {
       "nombre": "Galleta Best con maní (unidad)",
       "archivo": "img/catalogo/19071.webp",
@@ -1212,6 +1284,15 @@
       "fuente": "https://www.paiz.com.gt/galleta-pozuelo-chiky-chocolate-153-g-8/p",
       "autor": "Paiz Guatemala",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19095": {
+      "nombre": "Galleta Choco Mad (paquete)",
+      "archivo": "img/catalogo/19095.webp",
+      "fuente": "https://lacolonia.com.ni/producto/1241067",
+      "autor": "Supermercados La Colonia",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -1455,6 +1536,15 @@
       "fuente": "https://www.walmart.com.ni/leche-condensada-doypack-320gr/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19843": {
+      "nombre": "Jugo naranja y zanahoria La Perfecta 473 ml",
+      "archivo": "img/catalogo/19843.webp",
+      "fuente": "https://lacolonia.com.ni/producto/1530448",
+      "autor": "Supermercados La Colonia",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -2250,6 +2340,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21483": {
+      "nombre": "Pañal de adulto Tena (unidad)",
+      "archivo": "img/catalogo/21483.webp",
+      "fuente": "https://www.tena.com.co/productos/panal-tena-slip-ultra-protect/",
+      "autor": "TENA",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "21574": {
       "nombre": "Papitas Zibas crema y especias 23 g",
       "archivo": "img/catalogo/21574.webp",
@@ -2283,6 +2382,15 @@
       "fuente": "https://www.launion.com.ni/boquitas-diana-quesitos-maiz-queso-125g/p",
       "autor": "La Unión Nicaragua",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21589": {
+      "nombre": "Papel higiénico Nevax rendidor (6 rollos)",
+      "archivo": "img/catalogo/21589.webp",
+      "fuente": "https://lacolonia.com.ni/producto/4300209",
+      "autor": "Supermercados La Colonia",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -2868,6 +2976,15 @@
       "fuente": "https://www.walmart.com.ni/salchichon-zurqui-con-chile-200gr/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22637": {
+      "nombre": "Salchichón Zurquí con tocino 200 g",
+      "archivo": "img/catalogo/22637.webp",
+      "fuente": "https://lacolonia.com.ni/producto/1541740",
+      "autor": "Supermercados La Colonia",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
