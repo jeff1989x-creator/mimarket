@@ -810,6 +810,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "17429": {
+      "nombre": "Choys Roll display 15 unidades",
+      "archivo": "img/catalogo/17429.webp",
+      "fuente": "https://world.openfoodfacts.org/product/7501088211713",
+      "autor": "pulpeexpress / Open Food Facts",
+      "licencia": "CC BY-SA 3.0 (recorte y conversión a WebP)",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": false
+    },
     "17448": {
       "nombre": "Chorizo cheddar Yoplait 300 g",
       "archivo": "img/catalogo/17448.webp",
@@ -1611,6 +1620,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19161": {
+      "nombre": "Galleta Recreo (unidad)",
+      "archivo": "img/catalogo/19161.webp",
+      "fuente": "https://storage.googleapis.com/pibox-prd/galletas/galletasconfiteriaypasabocas/pozuelo/7441163400680/7441163400680_H1C1.png",
+      "autor": "Pozuelo / Mi Tienda Pozuelo",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19163": {
       "nombre": "Galleta Renata chocolate 115 g",
       "archivo": "img/catalogo/19163.webp",
@@ -2248,6 +2266,15 @@
       "autor": "Supermercado El Éxito Honduras",
       "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
+      "referencia": false
+    },
+    "20699": {
+      "nombre": "Palito Diana chilimón 40 g",
+      "archivo": "img/catalogo/20699.webp",
+      "fuente": "https://world.openfoodfacts.org/product/0748757011398",
+      "autor": "municorn-calorie-counter-app / Open Food Facts",
+      "licencia": "CC BY-SA 3.0 (recorte y conversión a WebP)",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "referencia": false
     },
     "20700": {
