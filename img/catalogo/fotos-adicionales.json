@@ -189,6 +189,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "15987": {
+      "nombre": "Ajo en trocitos Maggi (sobre)",
+      "archivo": "img/catalogo/15987.webp",
+      "fuente": "https://www.walmart.com.sv/sv-maggi-dlh-ajo-en-trocitos-sobre-5gr-4/p",
+      "autor": "Walmart El Salvador",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "16123": {
       "nombre": "Arroz Faisán 2 kg",
       "archivo": "img/catalogo/16123.webp",
@@ -239,6 +248,15 @@
       "archivo": "img/catalogo/16346.webp",
       "fuente": "https://distribuidorajiron.com.ni/es/cafes/510-cafe-presto-dispensador-80-sobres.html",
       "autor": "Distribuidora Jirón Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16348": {
+      "nombre": "Café Presto vaso 50 g",
+      "archivo": "img/catalogo/16348.webp",
+      "fuente": "https://www.walmart.com.ni/presto-cafe-instantaneo-frasco-50gr-3/p",
+      "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -464,6 +482,15 @@
       "archivo": "img/catalogo/16938.webp",
       "fuente": "https://www.walmart.com.ni/dulce-de-leche-yoplait-100-g-8/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16995": {
+      "nombre": "Canela en polvo Maggi 3 g",
+      "archivo": "img/catalogo/16995.webp",
+      "fuente": "https://www.ladespensadedonjuan.com.sv/sv-maggi-dlh-canela-en-polvo-sobre-3gr-2/p",
+      "autor": "La Despensa de Don Juan El Salvador",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -728,6 +755,15 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
+    },
+    "18154": {
+      "nombre": "Helado Eskimo crema con galletas pichinga",
+      "archivo": "img/catalogo/18154.webp",
+      "fuente": "https://www.launion.com.ni/helado-eskimo-crema-gallet-pichin-1980ml/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
     },
     "18179": {
       "nombre": "Eskimo ron con pasas 1 L",
@@ -1152,6 +1188,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19156": {
+      "nombre": "Galleta Pindi vainilla 12 unidades",
+      "archivo": "img/catalogo/19156.webp",
+      "fuente": "https://dulceriasroma.com/producto/galleta-pindi-vainilla-paquete-de-12-unidades-de-17-g-vainilla--roma-815",
+      "autor": "Dulcerías Roma",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19158": {
       "nombre": "Galleta Príncipe limón 85 g",
       "archivo": "img/catalogo/19158.webp",
@@ -1314,6 +1359,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19443": {
+      "nombre": "Gelatina Nieve (paquete)",
+      "archivo": "img/catalogo/19443.webp",
+      "fuente": "https://www.walmart.com.ni/gelatina-24siete-nieve-liquid-frut-900gr-2/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19468": {
       "nombre": "Gerber ciruela vaso",
       "archivo": "img/catalogo/19468.webp",
@@ -1395,11 +1449,38 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19935": {
+      "nombre": "Leche NAN 1 350 g",
+      "archivo": "img/catalogo/19935.webp",
+      "fuente": "https://www.walmart.com.ni/nan-optipro-1-350g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19936": {
       "nombre": "Leche NAN 1 900 g",
       "archivo": "img/catalogo/19936.webp",
       "fuente": "https://www.launion.com.ni/nan-optipro-1-900g/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19939": {
+      "nombre": "Leche NAN 2 900 g",
+      "archivo": "img/catalogo/19939.webp",
+      "fuente": "https://www.launion.com.ni/nan-optipro-2-900g/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19940": {
+      "nombre": "Leche NAN 2 Optipro 350 g",
+      "archivo": "img/catalogo/19940.webp",
+      "fuente": "https://www.walmart.com.ni/nan-optipro-2-350g/p",
+      "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1435,6 +1516,15 @@
       "nombre": "Leche Nestógeno 1 900 g",
       "archivo": "img/catalogo/19952.webp",
       "fuente": "https://www.walmart.com.ni/nestogeno1-900g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19953": {
+      "nombre": "Leche Nestógeno 2 900 g",
+      "archivo": "img/catalogo/19953.webp",
+      "fuente": "https://www.walmart.com.ni/nestogeno2-900g/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
@@ -1494,6 +1584,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19974": {
+      "nombre": "Leche Nido deslactosada 1+ 1600 g",
+      "archivo": "img/catalogo/19974.webp",
+      "fuente": "https://www.walmart.com.ni/nido-1-deslactosada-1600g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19975": {
       "nombre": "Leche Nido deslactosada 1+ 800 g",
       "archivo": "img/catalogo/19975.webp",
@@ -1535,6 +1634,24 @@
       "archivo": "img/catalogo/20028.webp",
       "fuente": "https://www.launion.com.ni/jamon-cinta-azul-de-pavo-ahumado-250-g-1/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20054": {
+      "nombre": "Leche Nido 1+ bolsa 120 g",
+      "archivo": "img/catalogo/20054.webp",
+      "fuente": "https://www.superarias.com/leche-en-polvo-marca-nido-1-bolsa-120g/",
+      "autor": "Supermercado Arias",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20057": {
+      "nombre": "Leche Nido Esencial 2000 g",
+      "archivo": "img/catalogo/20057.webp",
+      "fuente": "https://www.walmart.com.ni/bebida-lactea-nestle-esencial-2000g/p",
+      "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1607,6 +1724,24 @@
       "archivo": "img/catalogo/20452.webp",
       "fuente": "https://www.nestleprofessional-latam.com/gt/ideal/leche-evaporada-entera-315g",
       "autor": "Nestlé Professional",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20460": {
+      "nombre": "Leche condensada La Lechera 100 g",
+      "archivo": "img/catalogo/20460.webp",
+      "fuente": "https://www.walmart.com.ni/leche-condensada-marca-la-lechera-en-lata-100gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20461": {
+      "nombre": "Leche condensada La Lechera 375 g",
+      "archivo": "img/catalogo/20461.webp",
+      "fuente": "https://www.nestleprofessional-latam.com/ni/la-lechera/leche-condensada-375g",
+      "autor": "Nestlé Professional Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1688,6 +1823,15 @@
       "archivo": "img/catalogo/20713.webp",
       "fuente": "https://www.walmart.com.ni/mokaccino-nescafe-caja-6-sobres-de-150-g-ni110/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20716": {
+      "nombre": "Mini gelatina 24/7 (unidad)",
+      "archivo": "img/catalogo/20716.webp",
+      "fuente": "https://www.mercadolibre.com.mx/mini-gelatina-frutales-sabores-surtidos-50-piezas-24siete/p/MLM37278357",
+      "autor": "Ficha comercial de Mercado Libre México",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -2601,6 +2745,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "22595": {
+      "nombre": "Sopa Maggi de pollo 27.5 g",
+      "archivo": "img/catalogo/22595.webp",
+      "fuente": "https://findyourprices.com/p/sopa-de-pollo-con-fideos-maggi-sobre-27-5-g",
+      "autor": "Walmart Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "22629": {
       "nombre": "Salchichón manguera picante (libra)",
       "archivo": "img/catalogo/22629.webp",
@@ -2651,6 +2804,15 @@
       "archivo": "img/catalogo/22671.webp",
       "fuente": "https://www.walmart.com.ni/seltzer-spark-naked-350ml-lata/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22674": {
+      "nombre": "Smirnoff manzana botella",
+      "archivo": "img/catalogo/22674.webp",
+      "fuente": "https://www.super99.com/20043278-smirnoff-ice-apple-bot",
+      "autor": "Super 99 Panamá",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -3015,6 +3177,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24393": {
+      "nombre": "Barra Nutrix",
+      "archivo": "img/catalogo/24393.webp",
+      "fuente": "https://elyerromenu.com/b/your-store/product/sorbeto-de-chocolate-con-mani-nutrix-60g",
+      "autor": "Your Store",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24400": {
+      "nombre": "Cereal Nesquik 230 g",
+      "archivo": "img/catalogo/24400.webp",
+      "fuente": "https://www.sucom.com.mx/productos/110172-cereal-nesquik-nestle-230-grs",
+      "autor": "SuCom México",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24407": {
       "nombre": "Suavitel Manzana 850 ml",
       "archivo": "img/catalogo/24407.webp",
@@ -3074,6 +3254,15 @@
       "archivo": "img/catalogo/24583.webp",
       "fuente": "https://www.walmart.com.ni/cafe-casa-del-cafe-espresso-molido-400g/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24602": {
+      "nombre": "Leche condensada 395 g",
+      "archivo": "img/catalogo/24602.webp",
+      "fuente": "https://www.nestleprofessional-latam.com/cr/la-lechera/leche-condensada-lata",
+      "autor": "Nestlé Professional Costa Rica",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -3213,6 +3402,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24721": {
+      "nombre": "Corn Flakes Nestlé 235 g",
+      "archivo": "img/catalogo/24721.webp",
+      "fuente": "https://www.walmart.com.ni/nestle-corn-flakes-sin-gluten-cereal-235g-caja/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24730": {
       "nombre": "Galleta Merendina Gatico (paquete)",
       "archivo": "img/catalogo/24730.webp",
@@ -3227,6 +3425,15 @@
       "archivo": "img/catalogo/24760.webp",
       "fuente": "https://www.masxmenos.cr/helado-dos-pinos-combinado-272-g-7/p",
       "autor": "Más x Menos Costa Rica",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24775": {
+      "nombre": "Nestum 8 cereales",
+      "archivo": "img/catalogo/24775.webp",
+      "fuente": "https://distribuidoraojodeagua.com/collections/vendors?q=nestle",
+      "autor": "Distribuidora Ojo de Agua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
