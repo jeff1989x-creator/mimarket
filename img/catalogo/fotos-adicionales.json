@@ -117,6 +117,24 @@
       "licenciaUrl": "https://www.pexels.com/license/",
       "referencia": true
     },
+    "15515": {
+      "nombre": "Achiote (porción de C$ 10)",
+      "archivo": "img/catalogo/15515.webp",
+      "fuente": "https://ribuni.uni.edu.ni/6572/1/200166.PDF#page=105",
+      "autor": "Cynthia Raquel Jirón González, Deyling Helieth Siles Méndez y Fátima del Carmen Cuarezma Huete",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
+    },
+    "15516": {
+      "nombre": "Achiote (porción de C$ 5)",
+      "archivo": "img/catalogo/15516.webp",
+      "fuente": "https://ribuni.uni.edu.ni/6572/1/200166.PDF#page=105",
+      "autor": "Cynthia Raquel Jirón González, Deyling Helieth Siles Méndez y Fátima del Carmen Cuarezma Huete",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "15531": {
       "nombre": "Adrenalina pequeña",
       "archivo": "img/catalogo/15531.webp",
@@ -225,6 +243,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "15750": {
+      "nombre": "Aceite chorreado (botella)",
+      "archivo": "img/catalogo/15750.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cooking_oil.jpg",
+      "autor": "Corn cheese",
+      "licencia": "CC BY-SA 4.0. Adaptación a WebP de 320 × 224",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "referencia": true
+    },
     "15910": {
       "nombre": "Dove aerosol Clear Tone 150 ml",
       "archivo": "img/catalogo/15910.webp",
@@ -258,6 +285,15 @@
       "fuente": "https://www.walmart.com.sv/sv-maggi-dlh-ajo-en-trocitos-sobre-5gr-4/p",
       "autor": "Walmart El Salvador",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16121": {
+      "nombre": "Arroz Faisán 1 lb (empacado)",
+      "archivo": "img/catalogo/16121.webp",
+      "fuente": "https://www.agricorp.com.ni/wp-content/uploads/2022/07/Alimentos-Cata%CC%81logo-Web_Agricorp-optimizado.pdf#page=1",
+      "autor": "Agricorp",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -600,6 +636,15 @@
       "fuente": "https://www.walmart.com.ni/chicharos-la-costena-lata-420gr/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17227": {
+      "nombre": "Chicharrones Auténticos 18 g",
+      "archivo": "img/catalogo/17227.webp",
+      "fuente": "https://mamatona.kyte.site/es/p/chicharrones-autenticos-peq-18gr-033/1736518527418-Jorh3",
+      "autor": "Distribuidora Mamá Toña",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -1296,6 +1341,15 @@
       "licenciaUrl": "",
       "referencia": true
     },
+    "19058": {
+      "nombre": "Ibuprofeno 600 mg (tableta)",
+      "archivo": "img/catalogo/19058.webp",
+      "fuente": "https://planconfianzacaplin.com/wp-content/themes/templateX/pdf/caplin.pdf#page=20",
+      "autor": "Caplin Point",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "19059": {
       "nombre": "Ibuprofeno 600 mg gel (cápsula)",
       "archivo": "img/catalogo/19059.webp",
@@ -1572,6 +1626,15 @@
       "fuente": "https://www.walmart.co.cr/gall-chiky-10s-c-2s-fresa-560-g-8162-6-0/p",
       "autor": "Walmart Costa Rica",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19799": {
+      "nombre": "Galleta Wafer fresa 24 unidades",
+      "archivo": "img/catalogo/19799.webp",
+      "fuente": "https://dulceriasroma.com/producto/galleta-wafer-colombina-fresa-paquete-de-24-unidades-de-14-g--roma-368",
+      "autor": "Dulcerías Roma",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -3906,6 +3969,15 @@
       "licenciaUrl": "",
       "referencia": true
     },
+    "24891": {
+      "nombre": "Delisoya 3+ sin lactosa 360 g",
+      "archivo": "img/catalogo/24891.webp",
+      "fuente": "https://www.cafesoluble.com/nuestras-marcas/delisoy/delisoy-3-mas/",
+      "autor": "Café Soluble S. A.",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24900": {
       "nombre": "Dove aerosol Raspberry 150 ml",
       "archivo": "img/catalogo/24900.webp",
@@ -3993,6 +4065,15 @@
       "fuente": "https://www.paiz.com.gt/yogurt-topping-adulto-natural-165-g-2/p",
       "autor": "Paiz Guatemala",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24964": {
+      "nombre": "Príncipe avellana Tentación 85 g",
+      "archivo": "img/catalogo/24964.webp",
+      "fuente": "https://basicosexpress.com/producto/1738-principe-avellana-85g",
+      "autor": "Básicos Express",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
