@@ -9,6 +9,15 @@
       "licenciaUrl": "",
       "referencia": true
     },
+    "15463": {
+      "nombre": "Alboroto Diana 19 g",
+      "archivo": "img/catalogo/15463.webp",
+      "fuente": "https://mayaland.us/wp-content/uploads/2021/11/Catalogo-Mayaland-Noviembre-2021.pdf#page=27",
+      "autor": "Mayaland",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "15467": {
       "nombre": "Ajo listo con perejil Don Julio 240 g",
       "archivo": "img/catalogo/15467.webp",
@@ -720,6 +729,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "17405": {
+      "nombre": "Purina pollo inicio (libra)",
+      "archivo": "img/catalogo/17405.webp",
+      "fuente": "https://www.agrocentronica.com/productos/iniciarina/",
+      "autor": "AgroCentro Nica",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "17413": {
       "nombre": "Chocolate Ferrero Rocher 3 unidades",
       "archivo": "img/catalogo/17413.webp",
@@ -1404,6 +1422,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19080": {
+      "nombre": "Galleta Canasta guayaba (unidad)",
+      "archivo": "img/catalogo/19080.webp",
+      "fuente": "https://world.openfoodfacts.org/product/0086581017828",
+      "autor": "macrofactor, colaborador de Open Food Facts",
+      "licencia": "CC BY-SA 3.0. Recorte y conversión a WebP",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": false
+    },
     "19091": {
       "nombre": "Galleta Chiky (tubo)",
       "archivo": "img/catalogo/19091.webp",
@@ -1422,6 +1449,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19113": {
+      "nombre": "Galleta Crema mixtas (unidad)",
+      "archivo": "img/catalogo/19113.webp",
+      "fuente": "https://www.etiqueteando.com/shop/galletas-y-barritas/galletas-dulces/pozuelo-galletas-cremas/",
+      "autor": "Clínica de Nutrición Etiqueteando",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19128": {
+      "nombre": "Galleta Kilate 12 unidades",
+      "archivo": "img/catalogo/19128.webp",
+      "fuente": "https://www.niasa.com/?page_id=451",
+      "autor": "NIASA",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19136": {
       "nombre": "Galleta María (tubo) 135 g",
       "archivo": "img/catalogo/19136.webp",
@@ -1429,6 +1474,15 @@
       "autor": "Maxi Despensa Guatemala",
       "licencia": "",
       "licenciaUrl": "",
+      "referencia": false
+    },
+    "19154": {
+      "nombre": "Galleta Pindi fresa (unidad)",
+      "archivo": "img/catalogo/19154.webp",
+      "fuente": "https://world.openfoodfacts.org/product/0660756010694",
+      "autor": "pulpeexpress, colaborador de Open Food Facts",
+      "licencia": "CC BY-SA 3.0. Recorte y conversión a WebP",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "referencia": false
     },
     "19156": {
@@ -2070,6 +2124,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "20697": {
+      "nombre": "Palito Chilimón 18 g",
+      "archivo": "img/catalogo/20697.webp",
+      "fuente": "https://tiendaenlinea.supermercadoelexito.hn/shop/748757004390-palito-chilimon-rt-18g-diana-31659",
+      "autor": "Supermercado El Éxito Honduras",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "20700": {
       "nombre": "Palitos de papa ketchup 12 g",
       "archivo": "img/catalogo/20700.webp",
@@ -2130,6 +2193,15 @@
       "fuente": "https://www.mercadolibre.com.mx/mini-gelatina-frutales-sabores-surtidos-50-piezas-24siete/p/MLM37278357",
       "autor": "Ficha comercial de Mercado Libre México",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20795": {
+      "nombre": "Mirinda 2 litros retornable",
+      "archivo": "img/catalogo/20795.webp",
+      "fuente": "https://www.walmart.com.ni/pepsi-bebida-gaseosa-mirinda-2000ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
