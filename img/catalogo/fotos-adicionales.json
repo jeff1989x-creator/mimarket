@@ -441,6 +441,15 @@
       "licenciaUrl": "",
       "referencia": true
     },
+    "16686": {
+      "nombre": "Biberón Tritan 4 oz",
+      "archivo": "img/catalogo/16686.webp",
+      "fuente": "https://www.evenflofeeding.com.mx/Productos/Biberones-y-Mamilas/Esencial/Biberon-Acuario-120ml--4oz",
+      "autor": "Evenflo Feeding",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "16725": {
       "nombre": "Bolsa plástica 2 libras",
       "archivo": "img/catalogo/16725.webp",
@@ -600,6 +609,15 @@
       "fuente": "https://www.launion.com.ni/consome-res-maggi-12x10-gr/p",
       "autor": "La Unión Nicaragua",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17240": {
+      "nombre": "Consomé de camarón 10 g (sobre)",
+      "archivo": "img/catalogo/17240.webp",
+      "fuente": "https://www.nestleprofessional-latam.com/cr/maggi/sazonador-de-camaron-sobre-10g",
+      "autor": "Nestlé Professional",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -1620,6 +1638,15 @@
       "licenciaUrl": "https://www.pexels.com/license/",
       "referencia": true
     },
+    "19873": {
+      "nombre": "Jabón Zixx grande",
+      "archivo": "img/catalogo/19873.webp",
+      "fuente": "https://distribuidorajiron.com.ni/es/jabon-de-ropa/5907-jabon-zixx-rosado-440-gr-3-pack.html",
+      "autor": "Distribuidora Jirón",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "19891": {
       "nombre": "Kola Shaler",
       "archivo": "img/catalogo/19891.webp",
@@ -1953,6 +1980,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "20514": {
+      "nombre": "Lima de metal Lola",
+      "archivo": "img/catalogo/20514.webp",
+      "fuente": "https://aretechn.com/producto/lima-de-unas-lola/",
+      "autor": "ARETEC Honduras",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "20642": {
       "nombre": "Maní picante Pro 80 g",
       "archivo": "img/catalogo/20642.webp",
@@ -2238,6 +2274,15 @@
       "fuente": "https://prices.nedostavka.net/es/product/7501036623735",
       "autor": "Prices NedosTavka",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21319": {
+      "nombre": "Paleta Suave (40 unidades)",
+      "archivo": "img/catalogo/21319.webp",
+      "fuente": "https://www.ladespensadedonjuan.com.sv/paleta-de-caramelo-venus-suave-sabor-a-frutas-320-g-5/p",
+      "autor": "La Despensa de Don Juan",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -2871,6 +2916,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "22274": {
+      "nombre": "Queso jalapeño Papachente",
+      "archivo": "img/catalogo/22274.webp",
+      "fuente": "https://repositorio.ucc.edu.ni/1165/1/Propuesta%20Manual%20Pol%C3%ADticas%20Contables%20NIIF%20Pymes%20Cooproleche%20R.L.pdf#page=42",
+      "autor": "Cooperativa Cooproleche R. L.",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "22293": {
       "nombre": "Rajas de jalapeño La Costeña 220 g",
       "archivo": "img/catalogo/22293.webp",
@@ -3075,6 +3129,15 @@
       "fuente": "https://www.walmart.com.ni/seltzer-spark-naked-350ml-lata/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "22672": {
+      "nombre": "Seltzer Triple Berry 350 ml",
+      "archivo": "img/catalogo/22672.webp",
+      "fuente": "https://www.ccn.com.ni/informacion-producto?producto=SPARK",
+      "autor": "Compañía Cervecera de Nicaragua",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -3789,6 +3852,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24829": {
+      "nombre": "Aceite Ambar 180 ml",
+      "archivo": "img/catalogo/24829.webp",
+      "fuente": "https://www.elreal.com.ni/product-category/marca/ambar/",
+      "autor": "Aceitera El Real",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24833": {
       "nombre": "Torta de res de la casa 454 g",
       "archivo": "img/catalogo/24833.webp",
@@ -3870,6 +3942,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24928": {
+      "nombre": "Salsa Kerns sachet",
+      "archivo": "img/catalogo/24928.webp",
+      "fuente": "https://foodservice502.com.gt/products/miel-en-sachet-14-grm-cajas-de-250-grm-copia",
+      "autor": "Food Service 502",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24936": {
       "nombre": "Zambos ceviche familiar",
       "archivo": "img/catalogo/24936.webp",
@@ -3897,6 +3978,15 @@
       "licenciaUrl": "",
       "referencia": true
     },
+    "24957": {
+      "nombre": "Victoria Selección Maestro 350 ml",
+      "archivo": "img/catalogo/24957.webp",
+      "fuente": "https://lacolonia.com.ni/producto/1640054",
+      "autor": "Supermercados La Colonia",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24962": {
       "nombre": "Yoplait Top Doble Cero natural 165 g",
       "archivo": "img/catalogo/24962.webp",
@@ -3905,6 +3995,24 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
+    },
+    "24965": {
+      "nombre": "Sponch navideño 90 g",
+      "archivo": "img/catalogo/24965.webp",
+      "fuente": "https://findyourprices.com/p/galleta-marisela-sponch-edicion-navidena-90gr",
+      "autor": "Supermercados La Colonia Honduras, imagen publicada por Find Your Prices",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24995": {
+      "nombre": "Café Agapito Díaz (bolsita 25 g)",
+      "archivo": "img/catalogo/24995.webp",
+      "fuente": "https://www.vivanicaragua.com.ni/2026/07/08/virales/jr-lanza-nuevo-proyecto/",
+      "autor": "Viva Nicaragua Canal 13",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
     },
     "25028": {
       "nombre": "Galletas Del Carmen navideña cocoa con maní",
