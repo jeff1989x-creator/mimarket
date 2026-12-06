@@ -441,6 +441,15 @@
       "licenciaUrl": "",
       "referencia": true
     },
+    "16465": {
+      "nombre": "Bio Aloe uva 360 ml",
+      "archivo": "img/catalogo/16465.webp",
+      "fuente": "https://www.ajedelivery.ni/p/bio-aloe-vera-natural-360-ml-6-pack-517499",
+      "autor": "AJE Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "16486": {
       "nombre": "Cfrut naranja 1 L",
       "archivo": "img/catalogo/16486.webp",
@@ -986,6 +995,15 @@
       "archivo": "img/catalogo/18095.webp",
       "fuente": "https://www.walmart.com.ni/empanizador-maya-bolsa-50gr/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18136": {
+      "nombre": "Fabuloso Bicarbonato 450 ml",
+      "archivo": "img/catalogo/18136.webp",
+      "fuente": "https://online.fliphtml5.com/jhldu/ffnb/#p=47",
+      "autor": "Distribuidora Águila Golden / Colgate-Palmolive",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1553,6 +1571,15 @@
       "archivo": "img/catalogo/19156.webp",
       "fuente": "https://dulceriasroma.com/producto/galleta-pindi-vainilla-paquete-de-12-unidades-de-17-g-vainilla--roma-815",
       "autor": "Dulcerías Roma",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19157": {
+      "nombre": "Galleta Pindi vainilla (unidad)",
+      "archivo": "img/catalogo/19157.webp",
+      "fuente": "https://tiendaenlinea.supermercadoelexito.hn/shop/8448-4-sorbete-pindi-variedad-12u-37034",
+      "autor": "Supermercado El Éxito",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -2285,6 +2312,15 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
+    },
+    "20758": {
+      "nombre": "Paleta Eskimo chocolate con maní",
+      "archivo": "img/catalogo/20758.webp",
+      "fuente": "https://online.fliphtml5.com/tmisl/iito/#p=2",
+      "autor": "Eskimo / Distribuidora Jirón",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
     },
     "20795": {
       "nombre": "Mirinda 2 litros retornable",
