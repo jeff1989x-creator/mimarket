@@ -144,6 +144,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "15625": {
+      "nombre": "Acetaminofén 500 mg (tableta)",
+      "archivo": "img/catalogo/15625.webp",
+      "fuente": "https://www.walmart.com.ni/s-acetaminofen-500-mg-cx100-tab/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "15727": {
       "nombre": "Ablandador McCormick 6 g (sobre)",
       "archivo": "img/catalogo/15727.webp",
@@ -342,6 +351,15 @@
       "licenciaUrl": "",
       "referencia": true
     },
+    "16725": {
+      "nombre": "Bolsa plástica 2 libras",
+      "archivo": "img/catalogo/16725.webp",
+      "fuente": "https://basicosexpress.com/producto/138-bolsa-ciento-2lb",
+      "autor": "Básicos Express",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "16756": {
       "nombre": "Bolsas gabacha medianas (100)",
       "archivo": "img/catalogo/16756.webp",
@@ -450,6 +468,33 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "17239": {
+      "nombre": "Consomé de costilla 10 g (sobre)",
+      "archivo": "img/catalogo/17239.webp",
+      "fuente": "https://www.launion.com.ni/consome-res-maggi-12x10-gr/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17241": {
+      "nombre": "Consomé de pollo 10 g (sobre)",
+      "archivo": "img/catalogo/17241.webp",
+      "fuente": "https://www.lacolonia.com/consome-maggi-pollo-10-gr-ref088169407427/p",
+      "autor": "Supermercados La Colonia Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17247": {
+      "nombre": "Consomé de res 10 g (sobre)",
+      "archivo": "img/catalogo/17247.webp",
+      "fuente": "https://super-del-corral.myshopify.com/products/maggi-sazonador-res-10-grs",
+      "autor": "Super del Corral",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "17269": {
       "nombre": "Cremora Coffee Mate 311 g",
       "archivo": "img/catalogo/17269.webp",
@@ -491,6 +536,15 @@
       "archivo": "img/catalogo/17419.webp",
       "fuente": "https://www.supermarket23.es/es/producto/332892",
       "autor": "Supermarket23",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17422": {
+      "nombre": "Chocolate Sprinter",
+      "archivo": "img/catalogo/17422.webp",
+      "fuente": "https://midicompany.com.iq/storage/2020/09/Sprinter.jpg",
+      "autor": "Midi Company",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -593,6 +647,15 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
+    },
+    "17830": {
+      "nombre": "Crema criolla",
+      "archivo": "img/catalogo/17830.webp",
+      "fuente": "https://www.market2224.com/products/crema-centroamericana",
+      "autor": "Market 2224",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
     },
     "17832": {
       "nombre": "Crema de hongos Maggi 65 g",
@@ -797,6 +860,15 @@
       "archivo": "img/catalogo/18342.webp",
       "fuente": "https://www.launion.com.ni/desinfectante-multiusos-fabuloso-manzana-1g/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18376": {
+      "nombre": "Dolofin (tableta)",
+      "archivo": "img/catalogo/18376.webp",
+      "fuente": "https://www.walmart.com.ni/s-dolofin-adulto-karnel-100-tableta/p",
+      "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1814,6 +1886,51 @@
       "archivo": "img/catalogo/21449.webp",
       "fuente": "https://www.axalotiene.com/panal-huggies-act-sec-etapa-2-paquete-x-25-unds-7702425199262/p",
       "autor": "AXA Colombia",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21454": {
+      "nombre": "Pañales Jueguito talla 2 (CH)",
+      "archivo": "img/catalogo/21454.webp",
+      "fuente": "https://www.lacolonia.com/panal-bebe-jueguitos-pequeno-56-un-ref013117029062/p",
+      "autor": "Supermercados La Colonia Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21457": {
+      "nombre": "Pañales Jueguito recién nacido",
+      "archivo": "img/catalogo/21457.webp",
+      "fuente": "https://www.lacolonia.com/panal-bebe-jueguitos-recien-nacidos-60-un-ref013117029055/p",
+      "autor": "Supermercados La Colonia Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21458": {
+      "nombre": "Pañales Jueguito talla 5 (XG)",
+      "archivo": "img/catalogo/21458.webp",
+      "fuente": "https://medco.online.com.ni/Product/Detail/4050456",
+      "autor": "Medco Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21459": {
+      "nombre": "Pañales Jueguito talla 6 (XXG)",
+      "archivo": "img/catalogo/21459.webp",
+      "fuente": "https://supercarnes.com/panal-jueguitos-talla-6-xxg-013117040449",
+      "autor": "Super Carnes",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21460": {
+      "nombre": "Pañales Jueguito talla 7 (XXG)",
+      "archivo": "img/catalogo/21460.webp",
+      "fuente": "https://www.lacolonia.com/panal-bebe-jueguitos-sistema-reforzado-talla-7-xxg-35-un/p",
+      "autor": "Supermercados La Colonia Honduras",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -2979,6 +3096,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24715": {
+      "nombre": "Jalapeño chile limón Max",
+      "archivo": "img/catalogo/24715.webp",
+      "fuente": "https://www.productosdiana.com/productos/jalapenos-chilimon-max",
+      "autor": "Productos Diana",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24730": {
       "nombre": "Galleta Merendina Gatico (paquete)",
       "archivo": "img/catalogo/24730.webp",
@@ -3029,6 +3155,15 @@
       "archivo": "img/catalogo/24801.webp",
       "fuente": "https://www.walmart.com.ni/paleta-gallito-tapita-85-g-ni7631-2-7/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24804": {
+      "nombre": "Chocolate Sprinter",
+      "archivo": "img/catalogo/24804.webp",
+      "fuente": "https://www.anibiskuvi.com.tr/assets/dosyalar/Katalog.pdf#page=30",
+      "autor": "ANI Bisküvi",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -3137,6 +3272,15 @@
       "archivo": "img/catalogo/24962.webp",
       "fuente": "https://www.paiz.com.gt/yogurt-topping-adulto-natural-165-g-2/p",
       "autor": "Paiz Guatemala",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "25028": {
+      "nombre": "Galletas Del Carmen navideña cocoa con maní",
+      "archivo": "img/catalogo/25028.webp",
+      "fuente": "https://www.walmart.com.ni/galletas-magia-blanca-del-carmen-navidad-cocoa-mani-264-g-ni106/p",
+      "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
