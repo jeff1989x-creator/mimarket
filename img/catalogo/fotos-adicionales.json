@@ -1,5 +1,14 @@
 {
   "fotos": {
+    "15435": {
+      "nombre": "Botellón Fuente Pura (envase vacío)",
+      "archivo": "img/catalogo/15435.webp",
+      "fuente": "https://www.walmart.com.ni/agua-fuente-pura-bidon-5gal/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "15467": {
       "nombre": "Ajo listo con perejil Don Julio 240 g",
       "archivo": "img/catalogo/15467.webp",
@@ -71,6 +80,15 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
+    },
+    "15495": {
+      "nombre": "Barra masticable Colombina (unidad)",
+      "archivo": "img/catalogo/15495.webp",
+      "fuente": "https://www.mercadolibre.com.co/bon-bon-bum-masticable-chewy-40-u/up/MCOU2427552232",
+      "autor": "Anunciante de Mercado Libre Colombia",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
     },
     "15496": {
       "nombre": "Shampoo Head & Shoulders 2 en 1, 90 ml",
@@ -459,6 +477,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "16856": {
+      "nombre": "Bubbaloo (unidad)",
+      "archivo": "img/catalogo/16856.webp",
+      "fuente": "https://www.sams.com.mx/ip/goma-de-mascar-bubbaloo-surtido-vitrolero-200-pzas/980033703",
+      "autor": "Sam’s Club México",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "16901": {
       "nombre": "Café instantáneo 1820 (vaso) 50 g",
       "archivo": "img/catalogo/16901.webp",
@@ -602,6 +629,15 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
+    },
+    "17281": {
+      "nombre": "Chiclín (unidad)",
+      "archivo": "img/catalogo/17281.webp",
+      "fuente": "https://distribuidorajiron.com.ni/es/inicio/7639-caramelo-chiclin-menta-bolsa-de-100-unidades.html",
+      "autor": "Distribuidora Jirón",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
     },
     "17297": {
       "nombre": "Chocolate con almendras Hershey's 43 g",
@@ -1233,6 +1269,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19056": {
+      "nombre": "Ibuprofeno 400 mg gel (cápsula)",
+      "archivo": "img/catalogo/19056.webp",
+      "fuente": "https://www.fischelenlinea.com/detalle-producto/IBUWIN-LIQUID-GELS-400MG-X-50-3435787",
+      "autor": "Farmacias Fischel",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
+    },
+    "19059": {
+      "nombre": "Ibuprofeno 600 mg gel (cápsula)",
+      "archivo": "img/catalogo/19059.webp",
+      "fuente": "https://ramirezexports.com/products/ibuwin-600-ibuprofeno",
+      "autor": "Ramirez Health and Beauty",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "19061": {
       "nombre": "Ibuprofeno 800 mg (tableta)",
       "archivo": "img/catalogo/19061.webp",
@@ -1764,6 +1818,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "20026": {
+      "nombre": "Jamón especial 227 g",
+      "archivo": "img/catalogo/20026.webp",
+      "fuente": "https://lacolonia.com.ni/producto/1540562",
+      "autor": "Supermercados La Colonia",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "20028": {
       "nombre": "Jamón de pavo ahumado 250 g",
       "archivo": "img/catalogo/20028.webp",
@@ -1979,6 +2042,15 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
+    },
+    "20821": {
+      "nombre": "Pañal Huggies Active Sec (unidad)",
+      "archivo": "img/catalogo/20821.webp",
+      "fuente": "https://aseopormayor.cl/tienda/cuidado-bebe/panales/panales-huggies-active-sec-g-66-unidades-x-2un/",
+      "autor": "Huggies, imagen publicada por Aseo por Mayor",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
     },
     "20841": {
       "nombre": "Leche Nestógeno 3 350 g",
@@ -2555,6 +2627,15 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
+    },
+    "21814": {
+      "nombre": "Rosquillas mixtas Valdez",
+      "archivo": "img/catalogo/21814.webp",
+      "fuente": "https://lacolonia.com.ni/producto/4130056",
+      "autor": "Supermercados La Colonia",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
     },
     "21825": {
       "nombre": "Ron Plata de Jamaica 750 ml",
@@ -3141,6 +3222,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "23390": {
+      "nombre": "Tumix (unidad)",
+      "archivo": "img/catalogo/23390.webp",
+      "fuente": "https://www.uniongt.com/product-page/goma-de-mascar-tumix-surtido-2x110x30-1-4g-1-1",
+      "autor": "Unión, S. A.",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "23413": {
       "nombre": "Tampico citrus punch ½ L",
       "archivo": "img/catalogo/23413.webp",
@@ -3453,6 +3543,15 @@
       "fuente": "https://www.walmart.com.ni/crema-dental-colgate-doble-frescura-150ml/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24576": {
+      "nombre": "Chocolate Panda (regalo)",
+      "archivo": "img/catalogo/24576.webp",
+      "fuente": "https://pinateriaelrio.com/catalogo/productos.php?id_categoria=3",
+      "autor": "Piñatería El Río",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
