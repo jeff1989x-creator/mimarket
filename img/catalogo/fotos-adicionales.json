@@ -216,6 +216,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "16380": {
+      "nombre": "Caramelo Choco Maní 100 g",
+      "archivo": "img/catalogo/16380.webp",
+      "fuente": "https://www.maxidespensa.com.gt/dulce-colombina-mini-choco-mani-100-g-6/p",
+      "autor": "Maxi Despensa Guatemala",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "16402": {
       "nombre": "Caramelos rellenos surtidos (120 unidades)",
       "archivo": "img/catalogo/16402.webp",
@@ -360,6 +369,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "16938": {
+      "nombre": "Cajeta de leche Yoplait 100 g",
+      "archivo": "img/catalogo/16938.webp",
+      "fuente": "https://www.walmart.com.ni/dulce-de-leche-yoplait-100-g-8/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "17155": {
       "nombre": "Chícharos La Costeña 220 g",
       "archivo": "img/catalogo/17155.webp",
@@ -410,6 +428,15 @@
       "archivo": "img/catalogo/17413.webp",
       "fuente": "https://www.launion.com.ni/chocolates-ferrero-rocher-t3-37-5-g/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17419": {
+      "nombre": "Chocolate Jouven avellana 50 g",
+      "archivo": "img/catalogo/17419.webp",
+      "fuente": "https://www.supermarket23.es/es/producto/332892",
+      "autor": "Supermarket23",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -473,6 +500,15 @@
       "archivo": "img/catalogo/17465.webp",
       "fuente": "https://www.walmart.com.ni/deditos-de-pollo-empanizado-tiptop-340-g-4/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17485": {
+      "nombre": "Chicharrones limón y sal 60 g",
+      "archivo": "img/catalogo/17485.webp",
+      "fuente": "https://www.launion.com.ni/kitty-chicharon-60gr/p",
+      "autor": "La Unión Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -900,11 +936,110 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19074": {
+      "nombre": "Galleta Bridge fresa (paquete)",
+      "archivo": "img/catalogo/19074.webp",
+      "fuente": "https://nuevo.sirena.do/bridge-galletas-wafer-fresa-300-g-1827552/p",
+      "autor": "Sirena",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19075": {
+      "nombre": "Galleta Bridge naranja (paquete)",
+      "archivo": "img/catalogo/19075.webp",
+      "fuente": "https://nuevo.sirena.do/bridge-galletas-wafer-naranja-300-g-1827554/p",
+      "autor": "Sirena",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19077": {
+      "nombre": "Galleta Bridge vainilla (paquete)",
+      "archivo": "img/catalogo/19077.webp",
+      "fuente": "https://www.sirena.do/bridge-galletas-wafer-vainilla-300-g-1827553/p",
+      "autor": "Sirena",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19091": {
+      "nombre": "Galleta Chiky (tubo)",
+      "archivo": "img/catalogo/19091.webp",
+      "fuente": "https://www.paiz.com.gt/galleta-pozuelo-chiky-chocolate-153-g-8/p",
+      "autor": "Paiz Guatemala",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19136": {
+      "nombre": "Galleta María (tubo) 135 g",
+      "archivo": "img/catalogo/19136.webp",
+      "fuente": "https://www.maxidespensa.com.gt/galleta-marinela-dulce-maria-tubo-135gr/p",
+      "autor": "Maxi Despensa Guatemala",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19158": {
       "nombre": "Galleta Príncipe limón 85 g",
       "archivo": "img/catalogo/19158.webp",
       "fuente": "https://www.launion.com.ni/galleta-principe-limon-marinela-85gr/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19163": {
+      "nombre": "Galleta Renata chocolate 115 g",
+      "archivo": "img/catalogo/19163.webp",
+      "fuente": "https://www.arenaatacado.com.br/Biscoito-Wafer-Renata-Chocolate-115g-407950.html",
+      "autor": "Arena Atacado",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19171": {
+      "nombre": "Galleta Soda Pozuelo (paquete)",
+      "archivo": "img/catalogo/19171.webp",
+      "fuente": "https://automercado.cr/p/galleta-soda-pozuelo-paquete-176-g/id/a2ff54a4-8a98-4eee-9681-e12bf8b27884",
+      "autor": "Auto Mercado Costa Rica",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19185": {
+      "nombre": "Galletas Del Carmen avena con chocolate",
+      "archivo": "img/catalogo/19185.webp",
+      "fuente": "https://www.superxtra.com/galletas-de-avena-del-carmen-con-chocolate-264-g-10602369-785381016566/p",
+      "autor": "Super Xtra Panamá",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19186": {
+      "nombre": "Galletas Del Carmen mantequilla de maní",
+      "archivo": "img/catalogo/19186.webp",
+      "fuente": "https://www.superxtra.com/galletas-de-avena-del-carmen-mantequilla-de-mani-264-g-10602367-785381016573/p",
+      "autor": "Super Xtra Panamá",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19187": {
+      "nombre": "Galletas Del Carmen manzana",
+      "archivo": "img/catalogo/19187.webp",
+      "fuente": "https://www.superxtra.com/galletas-de-avena-del-carmen-con-manzana-canela-264-g-10602368-785381016559/p",
+      "autor": "Super Xtra Panamá",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19188": {
+      "nombre": "Galletas Del Carmen pasas",
+      "archivo": "img/catalogo/19188.webp",
+      "fuente": "https://www.superxtra.com/galletas-de-avena-del-carmen-con-pasas-264-g-10602370-785381016580/p",
+      "autor": "Super Xtra Panamá",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1255,6 +1390,15 @@
       "nombre": "Leche Nutri Lety en polvo 420 g",
       "archivo": "img/catalogo/20476.webp",
       "fuente": "https://www.launion.com.ni/nutri-lety",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20642": {
+      "nombre": "Maní picante Pro 80 g",
+      "archivo": "img/catalogo/20642.webp",
+      "fuente": "https://www.launion.com.ni/mani-pro-con-chile-bolsa-80-gr/p",
       "autor": "La Unión Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
@@ -1899,6 +2043,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "22225": {
+      "nombre": "Galleta Príncipe vainilla 85 g",
+      "archivo": "img/catalogo/22225.webp",
+      "fuente": "https://arrocha.com/products/principe-vainilla-choco-85g",
+      "autor": "Farmacias Arrocha",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "22228": {
       "nombre": "Pringles Crema y Cebolla 40 g",
       "archivo": "img/catalogo/22228.webp",
@@ -2178,6 +2331,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "23331": {
+      "nombre": "Taquerito queso fusión 34 g",
+      "archivo": "img/catalogo/23331.webp",
+      "fuente": "https://www.superarias.com/taqueritos-queso-fusion-34g/",
+      "autor": "Supermercado Arias",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "23332": {
       "nombre": "Torti Chip 150 g",
       "archivo": "img/catalogo/23332.webp",
@@ -2246,6 +2408,15 @@
       "archivo": "img/catalogo/23486.webp",
       "fuente": "https://www.walmart.com.ni/bebida-en-polvo-tang-sabor-pina-guayaba-13-g/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "23507": {
+      "nombre": "Tutto chocolate blanco",
+      "archivo": "img/catalogo/23507.webp",
+      "fuente": "https://www.launion.com.ni/chocolate-tutto-jet-choys-cookie-cream-44-5-g/p",
+      "autor": "La Unión Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -2417,6 +2588,15 @@
       "archivo": "img/catalogo/24407.webp",
       "fuente": "https://www.super99.com/20094915-suavitel-manzn-850ml",
       "autor": "Super 99",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24460": {
+      "nombre": "Galleta Crema chocolate (paquete)",
+      "archivo": "img/catalogo/24460.webp",
+      "fuente": "https://www.walmart.com.ni/galletas-pozuelo-cremas-estrella-chocolate-265g/p",
+      "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
