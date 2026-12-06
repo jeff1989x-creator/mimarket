@@ -81,6 +81,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "15546": {
+      "nombre": "Desodorante Lady Speed Stick 10 g",
+      "archivo": "img/catalogo/15546.webp",
+      "fuente": "https://megamarket.tiendada.com/product/PR-4E2A8262",
+      "autor": "Megamarket",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "15565": {
       "nombre": "Rexona aerosol Powder Dry 150 ml",
       "archivo": "img/catalogo/15565.webp",
@@ -108,6 +117,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "15727": {
+      "nombre": "Ablandador McCormick 6 g (sobre)",
+      "archivo": "img/catalogo/15727.webp",
+      "fuente": "https://www.pasionporelsabor.com/es-ni/productos/mccormick/hierbas-especias-y-sazonadores",
+      "autor": "McCormick",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "15910": {
       "nombre": "Dove aerosol Clear Tone 150 ml",
       "archivo": "img/catalogo/15910.webp",
@@ -122,6 +140,15 @@
       "archivo": "img/catalogo/15912.webp",
       "fuente": "https://www.walmart.com.ni/desodorante-dove-spray-dermo-aclarante-150ml/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16202": {
+      "nombre": "Avena Quaker 350 g",
+      "archivo": "img/catalogo/16202.webp",
+      "fuente": "https://www.lacolonia.com/avena-hojuelas-quaker-mosh-nutremas-350gr/p",
+      "autor": "La Colonia Honduras",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -194,6 +221,24 @@
       "archivo": "img/catalogo/16911.webp",
       "fuente": "https://www.super99.com/20103028-cafe-1820-puro-24-200g",
       "autor": "Super 99",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16912": {
+      "nombre": "Café molido 1820 400 g",
+      "archivo": "img/catalogo/16912.webp",
+      "fuente": "https://www.launion.com.ni/ni-cafe-molido-1820-arabica-400gr/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16930": {
+      "nombre": "Café Selecto 400 g",
+      "archivo": "img/catalogo/16930.webp",
+      "fuente": "https://www.walmart.com.ni/cafe-selecto-molido-superior-400-g/p",
+      "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -450,6 +495,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "18273": {
+      "nombre": "Detergente Espumil 1 kg",
+      "archivo": "img/catalogo/18273.webp",
+      "fuente": "https://www.walmart.com.ni/detergente-en-polvo-espumil-explosion-frescura-1000gr-4/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "18339": {
       "nombre": "Fabuloso Lavanda 900 ml",
       "archivo": "img/catalogo/18339.webp",
@@ -509,6 +563,15 @@
       "archivo": "img/catalogo/18514.webp",
       "fuente": "https://www.walmart.com.ni/desodorante-dove-original-en-barra-45-g/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18538": {
+      "nombre": "Detergente Blancanieves 100 g",
+      "archivo": "img/catalogo/18538.webp",
+      "fuente": "https://www.tiendalacorona.com/compra/blanca-nieves-detergente-en-polvo-caja-con-100-bolsas-de-100-g-84",
+      "autor": "Tienda La Corona",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -729,6 +792,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19862": {
+      "nombre": "Manzanilla (porción de C$ 20)",
+      "archivo": "img/catalogo/19862.webp",
+      "fuente": "https://www.pexels.com/photo/photo-of-dried-chamomile-flowers-6103501/",
+      "autor": "Eva Bronzini",
+      "licencia": "Licencia Pexels",
+      "licenciaUrl": "https://www.pexels.com/license/",
+      "referencia": true
+    },
     "19936": {
       "nombre": "Leche NAN 1 900 g",
       "archivo": "img/catalogo/19936.webp",
@@ -860,6 +932,15 @@
       "archivo": "img/catalogo/20028.webp",
       "fuente": "https://www.launion.com.ni/jamon-cinta-azul-de-pavo-ahumado-250-g-1/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20072": {
+      "nombre": "Jabón de baño Palmolive avena y azúcar 100 g",
+      "archivo": "img/catalogo/20072.webp",
+      "fuente": "https://www.superxtra.com/jabon-de-aseo-corporal-en-barra-palmolive-100-gr-avena-azucar/p",
+      "autor": "Super Xtra Panamá",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1305,6 +1386,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21743": {
+      "nombre": "Pasta dental Colgate Kids 50 ml",
+      "archivo": "img/catalogo/21743.webp",
+      "fuente": "https://www.launion.com.ni/pasta-dental-colgate-ninos-tandy-50g-4/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "21807": {
       "nombre": "Queso amarillo Premier 180 g",
       "archivo": "img/catalogo/21807.webp",
@@ -1350,6 +1440,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21903": {
+      "nombre": "Pasta dental Colgate Máxima Protección 100 ml",
+      "archivo": "img/catalogo/21903.webp",
+      "fuente": "https://distribuidoralacruz.com/producto/colgate-maxima-proteccion-100-ml/",
+      "autor": "Distribuidora La Cruz",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "21905": {
       "nombre": "Pasta dental Colgate Total 12 50 ml",
       "archivo": "img/catalogo/21905.webp",
@@ -1391,6 +1490,15 @@
       "archivo": "img/catalogo/21918.webp",
       "fuente": "https://distribuidorajiron.com.ni/es/pasta-dental/2824-pasta-dental-colgate-doble-frescura-50-ml.html",
       "autor": "Distribuidora Jirón",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21919": {
+      "nombre": "Pasta dental Doble Frescura 75 ml",
+      "archivo": "img/catalogo/21919.webp",
+      "fuente": "https://www.maxipali.co.cr/crema-dental-colgate-doble-frescura-75ml-4/p",
+      "autor": "Maxi Palí Costa Rica",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1728,11 +1836,38 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "23484": {
+      "nombre": "Tang durazno 13 g",
+      "archivo": "img/catalogo/23484.webp",
+      "fuente": "https://www.launion.com.ni/bebida-en-polvo-tang-te-de-durazno-13gr/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "23486": {
+      "nombre": "Tang guayaba 13 g",
+      "archivo": "img/catalogo/23486.webp",
+      "fuente": "https://www.walmart.com.ni/bebida-en-polvo-tang-sabor-pina-guayaba-13-g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "23870": {
       "nombre": "Toalla de cocina Nevax Practimas",
       "archivo": "img/catalogo/23870.webp",
       "fuente": "https://automercado.cr/p/toalla-de-cocina-reutilizable-practicas-100h-nevax-paquete-226-g/id/6a3ab1a8-eae9-488c-9574-ae232eae6c74",
       "autor": "Auto Mercado Costa Rica",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "23873": {
+      "nombre": "Toalla sanitaria Fiore con alas",
+      "archivo": "img/catalogo/23873.webp",
+      "fuente": "https://www.lacolonia.com/toalla-sanitaria-fiore-anatomica-alas-8-un-ref013117017823/p",
+      "autor": "La Colonia Honduras",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1904,6 +2039,15 @@
       "archivo": "img/catalogo/24606.webp",
       "fuente": "https://www.paiz.com.gt/desodorante-men-speed-stick-carbon-absorb-50-g-8-8-3-7-8-5/p",
       "autor": "Paiz Guatemala",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24622": {
+      "nombre": "Detergente en barra Espumil cítrico 450 g",
+      "archivo": "img/catalogo/24622.webp",
+      "fuente": "https://247bits.com/product/espumil-bar-450g/",
+      "autor": "PaliMex Distributors",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
