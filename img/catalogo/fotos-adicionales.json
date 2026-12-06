@@ -135,6 +135,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "15619": {
+      "nombre": "Barra de chocolate Rodrigo",
+      "archivo": "img/catalogo/15619.webp",
+      "fuente": "https://almaceneselrey.com/chocolate-ani-rodrigo-0006177.html",
+      "autor": "Almacenes El Rey",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "15727": {
       "nombre": "Ablandador McCormick 6 g (sobre)",
       "archivo": "img/catalogo/15727.webp",
@@ -206,6 +215,15 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
+    },
+    "16304": {
+      "nombre": "Número inflable de 16\"",
+      "archivo": "img/catalogo/16304.webp",
+      "fuente": "https://www.sanjorgeparty.com/products/globo-de-numero-16-plata",
+      "autor": "San Jorge Party",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
     },
     "16346": {
       "nombre": "Café Presto stick caja 80 unidades",
@@ -314,6 +332,33 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
+    },
+    "16563": {
+      "nombre": "Bolsas para helado 3½ x 8",
+      "archivo": "img/catalogo/16563.webp",
+      "fuente": "https://distribuidorajiron.com.ni/es/bolsa-balanza/6054-bolsa-para-helado.html",
+      "autor": "Distribuidora Jirón",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
+    },
+    "16756": {
+      "nombre": "Bolsas gabacha medianas (100)",
+      "archivo": "img/catalogo/16756.webp",
+      "fuente": "https://distribuidorajiron.com.ni/es/bolsa-balanza/6037-bolsa-gabacha-mediana.html",
+      "autor": "Distribuidora Jirón",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
+    },
+    "16757": {
+      "nombre": "Bolsas gabacha mini",
+      "archivo": "img/catalogo/16757.webp",
+      "fuente": "https://distribuidorajiron.com.ni/es/bolsa-balanza/6797-bolsa-gabacha-mini-7-x-14-100-uni.html",
+      "autor": "Distribuidora Jirón",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
     },
     "16902": {
       "nombre": "Café instantáneo 1820 vaso 250 g",
@@ -963,6 +1008,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19071": {
+      "nombre": "Galleta Best con maní (unidad)",
+      "archivo": "img/catalogo/19071.webp",
+      "fuente": "https://www.superarias.com/galleta-best-rellena-de-mani-20g/",
+      "autor": "Supermercado Arias",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19074": {
       "nombre": "Galleta Bridge fresa (paquete)",
       "archivo": "img/catalogo/19074.webp",
@@ -1017,6 +1071,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19159": {
+      "nombre": "Galleta Recreo (paquete)",
+      "archivo": "img/catalogo/19159.webp",
+      "fuente": "https://www.walmart.com.ni/galletas-pozuelo-recreo-vainilla-384g/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19160": {
+      "nombre": "Galleta Recreo (tubo)",
+      "archivo": "img/catalogo/19160.webp",
+      "fuente": "https://www.lacolonia.com/galletas-pozuelo-recreo-sabor-vainilla-155-gr-ref086581005382/p",
+      "autor": "Supermercados La Colonia Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19163": {
       "nombre": "Galleta Renata chocolate 115 g",
       "archivo": "img/catalogo/19163.webp",
@@ -1031,6 +1103,15 @@
       "archivo": "img/catalogo/19171.webp",
       "fuente": "https://automercado.cr/p/galleta-soda-pozuelo-paquete-176-g/id/a2ff54a4-8a98-4eee-9681-e12bf8b27884",
       "autor": "Auto Mercado Costa Rica",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19176": {
+      "nombre": "Galleta tipo vainilla (unidad)",
+      "archivo": "img/catalogo/19176.webp",
+      "fuente": "https://shop.cordialsausa.com/products/pozuelo-tipo-cookies-bag-10-6-oz",
+      "autor": "Cordialsa USA",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1148,6 +1229,15 @@
       "archivo": "img/catalogo/19795.webp",
       "fuente": "https://www.walmart.co.cr/gall-chiky-10s-c-2s-fresa-560-g-8162-6-0/p",
       "autor": "Walmart Costa Rica",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19800": {
+      "nombre": "Galleta wafer vainilla (24 unidades)",
+      "archivo": "img/catalogo/19800.webp",
+      "fuente": "https://superlacasita.com.gt/comprar/galleta-wafer-vainilla-colombina/",
+      "autor": "Super La Casita",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1529,6 +1619,15 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": true
+    },
+    "20916": {
+      "nombre": "Miller Lite botella",
+      "archivo": "img/catalogo/20916.webp",
+      "fuente": "https://www.walmart.com.ni/miller-lite-botella-330ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
     },
     "20977": {
       "nombre": "Maruchan pollo (bolsa, nuevo)",
@@ -1958,6 +2057,15 @@
       "archivo": "img/catalogo/21807.webp",
       "fuente": "https://www.walmart.com.ni/queso-procesado-premier-180-g-6/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21825": {
+      "nombre": "Ron Plata de Jamaica 750 ml",
+      "archivo": "img/catalogo/21825.webp",
+      "fuente": "https://distribuidoracln.com/product/plata-rosa-de-jamaica-750ml/",
+      "autor": "Distribuidora Compañía Licorera de Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -2520,6 +2628,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "23595": {
+      "nombre": "Victoria Clásica botella",
+      "archivo": "img/catalogo/23595.webp",
+      "fuente": "https://www.walmart.com.ni/cerveza-victoria-clasic-botella-350ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "23870": {
       "nombre": "Toalla de cocina Nevax Practimas",
       "archivo": "img/catalogo/23870.webp",
@@ -2700,6 +2817,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24462": {
+      "nombre": "Galleta Chiky vainilla (unidad)",
+      "archivo": "img/catalogo/24462.webp",
+      "fuente": "https://saborlatinousa.com/products/galletas-chiky-vainilla-item",
+      "autor": "Sabor Latino Online",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24529": {
       "nombre": "Rexona Clinical Classic 46 g",
       "archivo": "img/catalogo/24529.webp",
@@ -2849,6 +2975,15 @@
       "archivo": "img/catalogo/24712.webp",
       "fuente": "https://www.launion.com.ni/tortrix-chilero-170gr/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24730": {
+      "nombre": "Galleta Merendina Gatico (paquete)",
+      "archivo": "img/catalogo/24730.webp",
+      "fuente": "https://www.superarias.com/merendina-gatito-guayaba-marca-pozuelo-240g/",
+      "autor": "Supermercado Arias",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
