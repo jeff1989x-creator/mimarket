@@ -198,6 +198,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "16367": {
+      "nombre": "Bon o Bon de leche 450 g",
+      "archivo": "img/catalogo/16367.webp",
+      "fuente": "https://www.metro.pe/bombones-con-relleno-de-crema-de-mani-bon-o-bon-450g/p",
+      "autor": "Metro Perú",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "16402": {
       "nombre": "Caramelos rellenos surtidos (120 unidades)",
       "archivo": "img/catalogo/16402.webp",
@@ -239,6 +248,33 @@
       "archivo": "img/catalogo/16488.webp",
       "fuente": "https://www.walmart.com.ni/jugo-cifrut-citrus-punch-360ml/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16535": {
+      "nombre": "Bianchi chocolate blanco con maní 40 g",
+      "archivo": "img/catalogo/16535.webp",
+      "fuente": "https://colombia.oxxodomicilios.com/product-details/barra-bianchi-mani-y-chocolate-blanco-x40g/01JGCPKR9APD36DP4N7RACCRJ6",
+      "autor": "OXXO Colombia",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16536": {
+      "nombre": "Bianchi chocolate con maní 25 g",
+      "archivo": "img/catalogo/16536.webp",
+      "fuente": "https://www.rappi.com.co/p/chocolate-bianchi-crunchy-caramelo--5185146",
+      "autor": "Rappi Colombia",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16537": {
+      "nombre": "Bianchi doble chocolate 36 g",
+      "archivo": "img/catalogo/16537.webp",
+      "fuente": "https://www.jumbocolombia.com/chocolate-bianchi-barra-malteada-chocolate-x36g/p",
+      "autor": "Jumbo Colombia",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -315,6 +351,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "17297": {
+      "nombre": "Chocolate con almendras Hershey's 43 g",
+      "archivo": "img/catalogo/17297.webp",
+      "fuente": "https://bodegamiamiga.com/producto/hersheys-milk-almonds-chocolate-41-gr-2/",
+      "autor": "Bodega Mi Amiga",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "17356": {
       "nombre": "Del Valle Fresh 3 L",
       "archivo": "img/catalogo/17356.webp",
@@ -329,6 +374,15 @@
       "archivo": "img/catalogo/17413.webp",
       "fuente": "https://www.launion.com.ni/chocolates-ferrero-rocher-t3-37-5-g/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17426": {
+      "nombre": "Choys Maní Bang 50 g",
+      "archivo": "img/catalogo/17426.webp",
+      "fuente": "https://www.efastonline.com/product/1020869",
+      "autor": "E-Fast",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -783,6 +837,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19190": {
+      "nombre": "Galletas Salmas 18 g",
+      "archivo": "img/catalogo/19190.webp",
+      "fuente": "https://www.sams.com.mx/ip/galletas-de-maiz-horneadas-salmas-sanissimo-36-pzas-de-18-g/000671523",
+      "autor": "Sam’s Club México",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19191": {
       "nombre": "Gerber pera vaso",
       "archivo": "img/catalogo/19191.webp",
@@ -1161,6 +1224,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "20851": {
+      "nombre": "Nucita barra chocolate y fresa",
+      "archivo": "img/catalogo/20851.webp",
+      "fuente": "https://www.superarias.com/chocolate-nucita-barra-fresa-y-vainilla-44-5g/",
+      "autor": "Supermercado Arias Costa Rica",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "20886": {
       "nombre": "Medallones de pollo Kimby 200 g",
       "archivo": "img/catalogo/20886.webp",
@@ -1368,11 +1440,29 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21575": {
+      "nombre": "Pringles B&B 40 g",
+      "archivo": "img/catalogo/21575.webp",
+      "fuente": "https://app.tuzonamarket.com/carabobo/productos/038000183737",
+      "autor": "Tu Zona Market",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "21577": {
       "nombre": "Pringles Original 40 g",
       "archivo": "img/catalogo/21577.webp",
       "fuente": "https://www.sladke-potreby.cz/pringles-original-12-x-40-g/",
       "autor": "Sladké Potřeby",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21578": {
+      "nombre": "Quesito familiar 125 g",
+      "archivo": "img/catalogo/21578.webp",
+      "fuente": "https://www.launion.com.ni/boquitas-diana-quesitos-maiz-queso-125g/p",
+      "autor": "La Unión Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1944,6 +2034,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "23255": {
+      "nombre": "Taco chile Yummies 18 g",
+      "archivo": "img/catalogo/23255.webp",
+      "fuente": "https://www.snacksyummies.com/es/productos/?brand=taco",
+      "autor": "Snacks Yummies",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "23330": {
+      "nombre": "Taquerito chile toreado 34 g",
+      "archivo": "img/catalogo/23330.webp",
+      "fuente": "https://www.maxidespensa.com.sv/taqueritos-sabor-chiletoreado-34-g-6/p",
+      "autor": "Maxi Despensa El Salvador",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "23332": {
       "nombre": "Torti Chip 150 g",
       "archivo": "img/catalogo/23332.webp",
@@ -1958,6 +2066,15 @@
       "archivo": "img/catalogo/23336.webp",
       "fuente": "https://www.walmart.com.gt/tortrix-bbq-150gr-7/p",
       "autor": "Walmart Guatemala",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "23337": {
+      "nombre": "Tortrix chile 35 g",
+      "archivo": "img/catalogo/23337.webp",
+      "fuente": "https://prices.nedostavka.net/es/product/721282203834",
+      "autor": "Nedostavka",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -2048,6 +2165,24 @@
       "archivo": "img/catalogo/24182.webp",
       "fuente": "https://zuarse.es/catalogo/?pagina=2",
       "autor": "Zuarse",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24185": {
+      "nombre": "Zambos ceviche Yummies 21 g",
+      "archivo": "img/catalogo/24185.webp",
+      "fuente": "https://tienda.treinta.co/taponverde/producto/5f27f98a-d588-541f-b97c-3ca52a2caf94",
+      "autor": "Tapón Verde",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24186": {
+      "nombre": "Zambos picositos 21 g",
+      "archivo": "img/catalogo/24186.webp",
+      "fuente": "https://naranjomarket.com/tienda/abarrotes/snacks-golosinas/zambos-picositas-21g/",
+      "autor": "Naranjo Market",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -2408,6 +2543,15 @@
       "archivo": "img/catalogo/24922.webp",
       "fuente": "https://www.launion.com.ni/desinf-fabuloso-mar-fresco-900ml/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24936": {
+      "nombre": "Zambos ceviche familiar",
+      "archivo": "img/catalogo/24936.webp",
+      "fuente": "https://tiendaenlinea.supermercadoelexito.hn/shop/750894610822-zambos-sabor-ceviche-familiar-6867",
+      "autor": "Supermercado El Éxito Honduras",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
