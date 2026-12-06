@@ -1764,6 +1764,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19432": {
+      "nombre": "Gelatina De La Familia fresa 450 g",
+      "archivo": "img/catalogo/19432.webp",
+      "fuente": "https://www.atslatam.net/fichas/delafamilia.pdf#page=3",
+      "autor": "Sabores Cosco (De La Familia)",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19434": {
+      "nombre": "Gelatina De La Familia tutti frutti 450 g",
+      "archivo": "img/catalogo/19434.webp",
+      "fuente": "https://www.launion.com.ni/gelatina-tutti-dlf400g-ni5284-2-4/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19443": {
       "nombre": "Gelatina Nieve (paquete)",
       "archivo": "img/catalogo/19443.webp",
@@ -3938,6 +3956,15 @@
       "archivo": "img/catalogo/24576.webp",
       "fuente": "https://pinateriaelrio.com/catalogo/productos.php?id_categoria=3",
       "autor": "Piñatería El Río",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24580": {
+      "nombre": "Detergente Irex floral 125 g",
+      "archivo": "img/catalogo/24580.webp",
+      "fuente": "https://dromeinter.com/wp-content/uploads/2026/02/catalogo-productos-enero-2026-dromeinter.pdf#page=34",
+      "autor": "Dromeinter",
       "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
