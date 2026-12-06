@@ -369,6 +369,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "16350": {
+      "nombre": "Café stick 1820 tradicional 80 unidades",
+      "archivo": "img/catalogo/16350.webp",
+      "fuente": "https://world.openfoodfacts.org/product/0663146800745",
+      "autor": "pulpeexpress / Open Food Facts",
+      "licencia": "CC BY-SA 3.0 (recorte y ajuste a WebP)",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": false
+    },
     "16367": {
       "nombre": "Bon o Bon de leche 450 g",
       "archivo": "img/catalogo/16367.webp",
@@ -630,6 +639,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "17083": {
+      "nombre": "Cepillo dental con pasta",
+      "archivo": "img/catalogo/17083.webp",
+      "fuente": "https://world.openfoodfacts.org/product/0099176480518",
+      "autor": "pulpeexpress / Open Food Facts",
+      "licencia": "CC BY-SA 3.0 (recorte y ajuste a WebP)",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": false
+    },
     "17155": {
       "nombre": "Chícharos La Costeña 220 g",
       "archivo": "img/catalogo/17155.webp",
@@ -855,6 +873,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "17524": {
+      "nombre": "Chobix queso 11 g",
+      "archivo": "img/catalogo/17524.webp",
+      "fuente": "https://world.openfoodfacts.org/product/7406007091844",
+      "autor": "pulpeexpress / Open Food Facts",
+      "licencia": "CC BY-SA 3.0 (recorte y ajuste a WebP)",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": false
+    },
     "17550": {
       "nombre": "Chocomelher 300 g",
       "archivo": "img/catalogo/17550.webp",
@@ -862,6 +889,15 @@
       "autor": "Supermercados La Colonia Honduras",
       "licencia": "",
       "licenciaUrl": "",
+      "referencia": false
+    },
+    "17575": {
+      "nombre": "Cigarro Pall Mall tropical (10)",
+      "archivo": "img/catalogo/17575.webp",
+      "fuente": "https://world.openfoodfacts.org/product/7421000598312",
+      "autor": "pulpeexpress / Open Food Facts",
+      "licencia": "CC BY-SA 3.0 (recorte y ajuste a WebP)",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "referencia": false
     },
     "17695": {
@@ -1303,6 +1339,15 @@
       "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
+      "referencia": false
+    },
+    "18949": {
+      "nombre": "Gustitos mega churro con chile 26 g",
+      "archivo": "img/catalogo/18949.webp",
+      "fuente": "https://world.openfoodfacts.org/product/0660756015996",
+      "autor": "pulpeexpress / Open Food Facts",
+      "licencia": "CC BY-SA 3.0 (recorte y ajuste a WebP)",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "referencia": false
     },
     "18951": {
@@ -2034,6 +2079,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "20197": {
+      "nombre": "Joyita Fina 360 ml (pacha)",
+      "archivo": "img/catalogo/20197.webp",
+      "fuente": "https://world.openfoodfacts.org/product/0026964881516",
+      "autor": "pulpeexpress / Open Food Facts",
+      "licencia": "CC BY-SA 3.0 (recorte y ajuste a WebP)",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": false
+    },
     "20218": {
       "nombre": "Jugo Kerns Manzana lata",
       "archivo": "img/catalogo/20218.webp",
@@ -2104,6 +2158,15 @@
       "autor": "ARETEC Honduras",
       "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
+      "referencia": false
+    },
+    "20638": {
+      "nombre": "Maní limón Pro 18 g",
+      "archivo": "img/catalogo/20638.webp",
+      "fuente": "https://world.openfoodfacts.org/product/7441005711813",
+      "autor": "kiliweb / Open Food Facts",
+      "licencia": "CC BY-SA 3.0 (recorte y ajuste a WebP)",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "referencia": false
     },
     "20642": {
@@ -2633,6 +2696,15 @@
       "archivo": "img/catalogo/21578.webp",
       "fuente": "https://www.launion.com.ni/boquitas-diana-quesitos-maiz-queso-125g/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21580": {
+      "nombre": "Quesitos Max 35 g",
+      "archivo": "img/catalogo/21580.webp",
+      "fuente": "https://www.productosdiana.com/productos/max-quesitos",
+      "autor": "Productos Diana",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -3519,6 +3591,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "23950": {
+      "nombre": "Torti Chips chile 16 g",
+      "archivo": "img/catalogo/23950.webp",
+      "fuente": "https://world.openfoodfacts.org/product/7410031311960",
+      "autor": "pulpeexpress / Open Food Facts",
+      "licencia": "CC BY-SA 3.0 (recorte y ajuste a WebP)",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": false
+    },
+    "23953": {
+      "nombre": "Tortillas tostadas Bimbo 180 g",
+      "archivo": "img/catalogo/23953.webp",
+      "fuente": "https://world.openfoodfacts.org/product/7441029500196",
+      "autor": "pulpeexpress / Open Food Facts",
+      "licencia": "CC BY-SA 3.0 (recorte y ajuste a WebP)",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": false
+    },
     "24139": {
       "nombre": "Vinagre de manzana Goya 16 oz",
       "archivo": "img/catalogo/24139.webp",
@@ -3780,6 +3870,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24608": {
+      "nombre": "Galleta Mía arándanos 48 g",
+      "archivo": "img/catalogo/24608.webp",
+      "fuente": "https://world.openfoodfacts.org/product/7441029526868",
+      "autor": "pulpeexpress / Open Food Facts",
+      "licencia": "CC BY-SA 3.0 (recorte y ajuste a WebP)",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": false
+    },
     "24622": {
       "nombre": "Detergente en barra Espumil cítrico 450 g",
       "archivo": "img/catalogo/24622.webp",
@@ -3922,6 +4021,15 @@
       "autor": "Supermercado Arias",
       "licencia": "",
       "licenciaUrl": "",
+      "referencia": false
+    },
+    "24731": {
+      "nombre": "Palomitas Pops chile Yummies 30 g",
+      "archivo": "img/catalogo/24731.webp",
+      "fuente": "https://world.openfoodfacts.org/product/0750894612406",
+      "autor": "pulpeexpress / Open Food Facts",
+      "licencia": "CC BY-SA 3.0 (recorte y ajuste a WebP)",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "referencia": false
     },
     "24760": {
