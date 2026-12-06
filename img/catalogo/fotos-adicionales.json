@@ -162,6 +162,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "16123": {
+      "nombre": "Arroz Faisán 2 kg",
+      "archivo": "img/catalogo/16123.webp",
+      "fuente": "https://www.walmart.com.ni/arroz-el-faisan-96-4-2-kg/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "16202": {
       "nombre": "Avena Quaker 350 g",
       "archivo": "img/catalogo/16202.webp",
@@ -211,6 +220,15 @@
       "nombre": "Caramelos rellenos surtidos (120 unidades)",
       "archivo": "img/catalogo/16402.webp",
       "fuente": "https://www.walmart.com.ni/caramelo-colombina-rellen-surtido-360gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16418": {
+      "nombre": "Canelones Roma 250 g",
+      "archivo": "img/catalogo/16418.webp",
+      "fuente": "https://www.walmart.com.ni/canelon-roma-250-g-ni176/p",
       "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
@@ -288,6 +306,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "16904": {
+      "nombre": "Café instantáneo 1820 vaso 150 g",
+      "archivo": "img/catalogo/16904.webp",
+      "fuente": "https://www.walmart.com.ni/cafe-1820-instant-bote-150-gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "16911": {
       "nombre": "Café molido 1820 200 g",
       "archivo": "img/catalogo/16911.webp",
@@ -302,6 +329,15 @@
       "archivo": "img/catalogo/16912.webp",
       "fuente": "https://www.launion.com.ni/ni-cafe-molido-1820-arabica-400gr/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16921": {
+      "nombre": "Café Presto (sobrecito)",
+      "archivo": "img/catalogo/16921.webp",
+      "fuente": "https://labodeguitalatina.com/products/cafe-presto-sobre",
+      "autor": "La Bodeguita Latina",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -441,6 +477,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "17550": {
+      "nombre": "Chocomelher 300 g",
+      "archivo": "img/catalogo/17550.webp",
+      "fuente": "https://www.lacolonia.com/cobertura-de-chocolate-chocomelher-clasico-300-gr/p",
+      "autor": "Supermercados La Colonia Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "17695": {
       "nombre": "Colcafé cappuccino vainilla 18 g",
       "archivo": "img/catalogo/17695.webp",
@@ -491,6 +536,15 @@
       "archivo": "img/catalogo/18085.webp",
       "fuente": "https://www.launion.com.ni/detodito-fiesta-snax-105gr/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18095": {
+      "nombre": "Empanizador Sol Maya 50 g",
+      "archivo": "img/catalogo/18095.webp",
+      "fuente": "https://www.walmart.com.ni/empanizador-maya-bolsa-50gr/p",
+      "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -716,6 +770,24 @@
       "archivo": "img/catalogo/18639.webp",
       "fuente": "https://www.walmart.com.ni/dulce-leche-nestle-la-lechera-lata-360gr/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18651": {
+      "nombre": "Colorante para ropa El Caballito azul",
+      "archivo": "img/catalogo/18651.webp",
+      "fuente": "https://distribuidorajiron.com.ni/es/tinte-de-ropa/2555-tinte-de-ropa-el-caballito-azul-profundo.html",
+      "autor": "Distribuidora Jirón",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18652": {
+      "nombre": "Colorante para ropa El Caballito negro",
+      "archivo": "img/catalogo/18652.webp",
+      "fuente": "https://distribuidorajiron.com.ni/es/tinte-de-ropa/2557-tinte-de-ropa-el-caballito-negro-elegante.html",
+      "autor": "Distribuidora Jirón",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1206,6 +1278,33 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "20707": {
+      "nombre": "Mostaza McCormick 180 g",
+      "archivo": "img/catalogo/20707.webp",
+      "fuente": "https://www.lacolonia.com/mostaza-mccormick-180-gr/p",
+      "autor": "Supermercados La Colonia Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20712": {
+      "nombre": "Nescafé Cappuccino (caja)",
+      "archivo": "img/catalogo/20712.webp",
+      "fuente": "https://www.walmart.com.ni/cappuccino-nescafe-original-caja-6-sobres-120-g-ni36/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20713": {
+      "nombre": "Nescafé Mokaccino (caja)",
+      "archivo": "img/catalogo/20713.webp",
+      "fuente": "https://www.walmart.com.ni/mokaccino-nescafe-caja-6-sobres-de-150-g-ni110/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "20796": {
       "nombre": "Mirinda 500 ml",
       "archivo": "img/catalogo/20796.webp",
@@ -1256,6 +1355,24 @@
       "archivo": "img/catalogo/20977.webp",
       "fuente": "https://www.walmart.com.ni/sopa-maruchan-instantanea-ramen-pollo-85gr/p",
       "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21010": {
+      "nombre": "Maseca 410 g",
+      "archivo": "img/catalogo/21010.webp",
+      "fuente": "https://www.walmart.com.ni/harina-de-maiz-maseca-410gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21100": {
+      "nombre": "Mi Café 25 g",
+      "archivo": "img/catalogo/21100.webp",
+      "fuente": "https://prices.nedostavka.net/es/product/7432002303200",
+      "autor": "Prices NedosTavka",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -2025,6 +2142,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "22755": {
+      "nombre": "Salsa picante Don Julio 240 ml",
+      "archivo": "img/catalogo/22755.webp",
+      "fuente": "https://www.walmart.com.hn/salsa-don-julio-picante-240gr/p",
+      "autor": "Walmart Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "23159": {
       "nombre": "Splash V8 fresa y mora 473 ml",
       "archivo": "img/catalogo/23159.webp",
@@ -2300,6 +2426,15 @@
       "archivo": "img/catalogo/24529.webp",
       "fuente": "https://www.supermaxi.com/producto/desodorante-en-barra-para-dama-antitranspirante-clinical-expert-rexona-46-g-1580318",
       "autor": "Supermaxi Ecuador",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24539": {
+      "nombre": "Consomé de pollo Favora 325 g",
+      "archivo": "img/catalogo/24539.webp",
+      "fuente": "https://tiendaenlinea.supermercadoelexito.hn/shop/759094020356-consome-de-pollo-favora-325-g-29692",
+      "autor": "Supermercado El Éxito",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
