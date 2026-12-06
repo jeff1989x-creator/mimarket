@@ -81,6 +81,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "15531": {
+      "nombre": "Adrenalina pequeña",
+      "archivo": "img/catalogo/15531.webp",
+      "fuente": "https://go-upc.com/search?q=7401005907753",
+      "autor": "Go-UPC",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "15546": {
       "nombre": "Desodorante Lady Speed Stick 10 g",
       "archivo": "img/catalogo/15546.webp",
@@ -144,6 +153,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "15944": {
+      "nombre": "Agua Brisa bolsa 500 ml",
+      "archivo": "img/catalogo/15944.webp",
+      "fuente": "https://distribuidorajiron.com.ni/es/agua-purificada/326-agua-purificada-brisa-bolsa-500-ml-30-pack.html",
+      "autor": "Distribuidora Jirón",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "16202": {
       "nombre": "Avena Quaker 350 g",
       "archivo": "img/catalogo/16202.webp",
@@ -203,6 +221,24 @@
       "archivo": "img/catalogo/16423.webp",
       "fuente": "https://www.launion.com.ni/pasta-milano-caracolitos-200gr-ni/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16486": {
+      "nombre": "Cfrut naranja 1 L",
+      "archivo": "img/catalogo/16486.webp",
+      "fuente": "https://www.walmart.com.ni/jugo-cifrut-citrus-punch-1000ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "16488": {
+      "nombre": "Cfrut naranja 360 ml",
+      "archivo": "img/catalogo/16488.webp",
+      "fuente": "https://www.walmart.com.ni/jugo-cifrut-citrus-punch-360ml/p",
+      "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -275,6 +311,15 @@
       "archivo": "img/catalogo/17269.webp",
       "fuente": "https://www.launion.com.ni/cremora-coffe-mate-original-311-g/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17356": {
+      "nombre": "Del Valle Fresh 3 L",
+      "archivo": "img/catalogo/17356.webp",
+      "fuente": "https://www.walmart.com.ni/jugo-del-valle-fresh-naranja-3-l-ni133/p",
+      "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -392,6 +437,24 @@
       "archivo": "img/catalogo/18085.webp",
       "fuente": "https://www.launion.com.ni/detodito-fiesta-snax-105gr/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18204": {
+      "nombre": "Deporade uva 360 ml",
+      "archivo": "img/catalogo/18204.webp",
+      "fuente": "https://www.walmart.com.hn/bebida-sporade-uva-360-ml/p",
+      "autor": "Walmart Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18225": {
+      "nombre": "Fanta 2 L (retornable)",
+      "archivo": "img/catalogo/18225.webp",
+      "fuente": "https://www.superarias.com/fanta-naranja-2l-envase-retornable/",
+      "autor": "Supermercado Arias Costa Rica",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -756,6 +819,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19320": {
+      "nombre": "Fresca toronja 355 ml",
+      "archivo": "img/catalogo/19320.webp",
+      "fuente": "https://www.masxmenos.cr/gaseosa-fresca-pet-355ml/p",
+      "autor": "Más x Menos Costa Rica",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19389": {
       "nombre": "Gatorade Naranja 500 ml",
       "archivo": "img/catalogo/19389.webp",
@@ -792,6 +864,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19823": {
+      "nombre": "Leche Vidamás chocolate bolsa 200 ml",
+      "archivo": "img/catalogo/19823.webp",
+      "fuente": "https://www.walmart.com.ni/bebida-lactea-eskimo-vidamas-sabor-a-chocolate-200ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "19842": {
+      "nombre": "Leche condensada doypack 320 g",
+      "archivo": "img/catalogo/19842.webp",
+      "fuente": "https://www.walmart.com.ni/leche-condensada-doypack-320gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19862": {
       "nombre": "Manzanilla (porción de C$ 20)",
       "archivo": "img/catalogo/19862.webp",
@@ -800,6 +890,15 @@
       "licencia": "Licencia Pexels",
       "licenciaUrl": "https://www.pexels.com/license/",
       "referencia": true
+    },
+    "19929": {
+      "nombre": "Leche Eskimo descremada 1 L",
+      "archivo": "img/catalogo/19929.webp",
+      "fuente": "https://www.launion.com.ni/eskimo-leche-uht-descremada-0-porc-1lt/p",
+      "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
     },
     "19936": {
       "nombre": "Leche NAN 1 900 g",
@@ -918,6 +1017,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19987": {
+      "nombre": "Leche de almendra Silk con chocolate 946 ml",
+      "archivo": "img/catalogo/19987.webp",
+      "fuente": "https://www.walmart.com.ni/leche-silk-de-almendras-chocolate-946ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "19988": {
       "nombre": "Mantequilla La Perfecta 100 g",
       "archivo": "img/catalogo/19988.webp",
@@ -968,6 +1076,15 @@
       "archivo": "img/catalogo/20087.webp",
       "fuente": "https://farmaciaspasteur.com.co/products/jabon-protex-limpieza-profunda-barra-110-g?variant=51804132442358",
       "autor": "Farmacias Pasteur Colombia",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20218": {
+      "nombre": "Jugo Kerns Manzana lata",
+      "archivo": "img/catalogo/20218.webp",
+      "fuente": "https://compreloadomicilio.com/gt/producto/abarrotes-y-viveres/bandeja-jugo-kerns-manzana-lata-24-uni-41036",
+      "autor": "Cómprelo a Domicilio Guatemala",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -1260,6 +1377,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21613": {
+      "nombre": "Queso criollo (libra)",
+      "archivo": "img/catalogo/21613.webp",
+      "fuente": "https://elyerromenu.com/b/leon-express/product/queso-criollo-artesanal",
+      "autor": "León Express",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "21639": {
       "nombre": "Pepsi 1 litro",
       "archivo": "img/catalogo/21639.webp",
@@ -1539,6 +1665,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "22173": {
+      "nombre": "Ponche de frutas Eskimo 1.89 L",
+      "archivo": "img/catalogo/22173.webp",
+      "fuente": "https://www.lacolonia.com.ni/Product/Detail/1551070/bebida-fruit-punch-12-gln-215046-und-eskimo",
+      "autor": "La Colonia Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "22220": {
       "nombre": "Galleta Príncipe chocolate 85 g",
       "archivo": "img/catalogo/22220.webp",
@@ -1800,6 +1935,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "23159": {
+      "nombre": "Splash V8 fresa y mora 473 ml",
+      "archivo": "img/catalogo/23159.webp",
+      "fuente": "https://www.lacolonia.com/bebida-jugo-v8-splash-berry-blend-473-ml/p",
+      "autor": "La Colonia Honduras",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "23332": {
       "nombre": "Torti Chip 150 g",
       "archivo": "img/catalogo/23332.webp",
@@ -1832,6 +1976,15 @@
       "archivo": "img/catalogo/23359.webp",
       "fuente": "https://lacolonia.com.ni/producto/1300727",
       "autor": "La Colonia Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "23413": {
+      "nombre": "Tampico citrus punch ½ L",
+      "archivo": "img/catalogo/23413.webp",
+      "fuente": "https://tiendaenlinea.supermercadoelexito.hn/shop/7401000705026-jugo-de-naranja-tampico-citrus-9486",
+      "autor": "Supermercado El Éxito Honduras",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -2079,6 +2232,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24641": {
+      "nombre": "Helado tacita vainilla Dos Pinos",
+      "archivo": "img/catalogo/24641.webp",
+      "fuente": "https://www.maxidespensa.com.gt/helado-alaska-cajita-vainilla-60gr/p",
+      "autor": "Maxi Despensa Guatemala",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24642": {
       "nombre": "Helado tacita fresa Dos Pinos",
       "archivo": "img/catalogo/24642.webp",
@@ -2129,6 +2291,15 @@
       "archivo": "img/catalogo/24712.webp",
       "fuente": "https://www.launion.com.ni/tortrix-chilero-170gr/p",
       "autor": "La Unión Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24760": {
+      "nombre": "Helado fresa limón Dos Pinos 1/2 L",
+      "archivo": "img/catalogo/24760.webp",
+      "fuente": "https://www.masxmenos.cr/helado-dos-pinos-combinado-272-g-7/p",
+      "autor": "Más x Menos Costa Rica",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
@@ -2246,6 +2417,15 @@
       "archivo": "img/catalogo/24948.webp",
       "fuente": "https://badiaspices.com/product/hibiscus-tea-bags-25-bags/",
       "autor": "Badia Spices",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24962": {
+      "nombre": "Yoplait Top Doble Cero natural 165 g",
+      "archivo": "img/catalogo/24962.webp",
+      "fuente": "https://www.paiz.com.gt/yogurt-topping-adulto-natural-165-g-2/p",
+      "autor": "Paiz Guatemala",
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
