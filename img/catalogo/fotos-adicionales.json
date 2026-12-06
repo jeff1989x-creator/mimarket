@@ -90,6 +90,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "15499": {
+      "nombre": "Aceite chorreado (bidón)",
+      "archivo": "img/catalogo/15499.webp",
+      "fuente": "https://www.pexels.com/photo/clear-plastic-bottles-with-yellow-liquid-12284682/",
+      "autor": "Towfiqu barbhuiya",
+      "licencia": "Licencia de Pexels",
+      "licenciaUrl": "https://www.pexels.com/license/",
+      "referencia": true
+    },
     "15531": {
       "nombre": "Adrenalina pequeña",
       "archivo": "img/catalogo/15531.webp",
@@ -151,6 +160,15 @@
       "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
+      "referencia": false
+    },
+    "15647": {
+      "nombre": "Alka-Seltzer",
+      "archivo": "img/catalogo/15647.webp",
+      "fuente": "https://world.openfoodfacts.org/product/011418870444",
+      "autor": "pulpeexpress / Open Food Facts",
+      "licencia": "CC BY-SA 3.0",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "referencia": false
     },
     "15727": {
@@ -405,6 +423,15 @@
       "licenciaUrl": "",
       "referencia": true
     },
+    "16818": {
+      "nombre": "Botoneta negra (unidad)",
+      "archivo": "img/catalogo/16818.webp",
+      "fuente": "https://assets.zyrosite.com/YBg7WG7Rxef4kaz2/catalogo-queyma-wholesale-distributor-2026-aT2ylf7orp4jEYR2.pdf#page=20",
+      "autor": "Queyma Wholesale Distributor",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "16901": {
       "nombre": "Café instantáneo 1820 (vaso) 50 g",
       "archivo": "img/catalogo/16901.webp",
@@ -655,6 +682,15 @@
       "autor": "Walmart Nicaragua",
       "licencia": "",
       "licenciaUrl": "",
+      "referencia": false
+    },
+    "17484": {
+      "nombre": "Chicharrones limón y sal 20 g",
+      "archivo": "img/catalogo/17484.webp",
+      "fuente": "https://world.openfoodfacts.org/product/7441107100706",
+      "autor": "municorn-calorie-counter-app / Open Food Facts",
+      "licencia": "CC BY-SA 3.0",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "referencia": false
     },
     "17485": {
@@ -1422,6 +1458,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "19851": {
+      "nombre": "Limón castillo (unidad)",
+      "archivo": "img/catalogo/19851.webp",
+      "fuente": "https://www.pricesmart.com/es-ni/producto/limon-criollo-2-kg-4-4-lb-312407/312407",
+      "autor": "PriceSmart Nicaragua",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
+    },
     "19862": {
       "nombre": "Manzanilla (porción de C$ 20)",
       "archivo": "img/catalogo/19862.webp",
@@ -2034,6 +2079,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21367": {
+      "nombre": "Palomitas queso Yummies 30 g",
+      "archivo": "img/catalogo/21367.webp",
+      "fuente": "https://world.openfoodfacts.org/product/750894611645",
+      "autor": "foodless / Open Food Facts",
+      "licencia": "CC BY-SA 3.0",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": false
+    },
     "21410": {
       "nombre": "Pañales Huggies Active Sec talla 1 (P) · 25",
       "archivo": "img/catalogo/21410.webp",
@@ -2547,6 +2601,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "22213": {
+      "nombre": "Harina Prima 454 g",
+      "archivo": "img/catalogo/22213.webp",
+      "fuente": "https://world.openfoodfacts.org/product/7434001510009",
+      "autor": "pulpeexpress / Open Food Facts",
+      "licencia": "CC BY-SA 3.0",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": false
+    },
     "22220": {
       "nombre": "Galleta Príncipe chocolate 85 g",
       "archivo": "img/catalogo/22220.webp",
@@ -2744,6 +2807,15 @@
       "licencia": "",
       "licenciaUrl": "",
       "referencia": false
+    },
+    "22580": {
+      "nombre": "Sal fina (bolsa)",
+      "archivo": "img/catalogo/22580.webp",
+      "fuente": "https://shopee.com.my/GARAM-HALUS-TIMBANG-%28500G%29-i.494087295.11142007207",
+      "autor": "Ficha comercial de Shopee Malasia",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": true
     },
     "22595": {
       "nombre": "Sopa Maggi de pollo 27.5 g",
@@ -3006,6 +3078,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "23854": {
+      "nombre": "Tipitín cervecita",
+      "archivo": "img/catalogo/23854.webp",
+      "fuente": "https://rapiditolatinmarket.ca/products/paleta-tipitin-colombina-1und",
+      "autor": "Rapidito Latin Market",
+      "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "23870": {
       "nombre": "Toalla de cocina Nevax Practimas",
       "archivo": "img/catalogo/23870.webp",
@@ -3184,6 +3265,15 @@
       "autor": "Your Store",
       "licencia": "",
       "licenciaUrl": "",
+      "referencia": false
+    },
+    "24399": {
+      "nombre": "Nescafé cappuccino vainilla 25 g",
+      "archivo": "img/catalogo/24399.webp",
+      "fuente": "https://world.openfoodfacts.org/product/7501059292543",
+      "autor": "foodless / Open Food Facts",
+      "licencia": "CC BY-SA 3.0",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "referencia": false
     },
     "24400": {
