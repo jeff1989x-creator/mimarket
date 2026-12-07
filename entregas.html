@@ -60,6 +60,10 @@ button:disabled{opacity:.5}
   <div id="aviso" role="status"></div>
 
   <section id="app" hidden>
+    <div class="card" id="avisosCard"><b>🔔 Avisos de pedidos nuevos</b>
+      <div class="mut">La lista se revisa sola cada 30 segundos. Con los avisos activados, suena y vibra cuando entra un pedido. Dejá la app abierta.</div>
+      <div class="row"><button type="button" id="avisosB">🔔 Activar avisos</button><span id="avisosOn" hidden style="font-weight:800;color:var(--ok)">✅ Avisos activados</span></div>
+    </div>
     <div class="row"><button type="button" class="sec" id="recargar">🔄 Actualizar lista</button></div>
     <div id="lista"></div>
     <details class="card"><summary><b>Marcar por número de pedido</b></summary>
@@ -82,10 +86,16 @@ async function api(params){
   return j}
 function ver(){const dentro=!!ls.get('ent.pin');$('#entrar').hidden=dentro;$('#app').hidden=!dentro;$('#salir').hidden=!dentro;
   $('#sub').textContent=dentro&&ls.get('ent.quien')?`👤 ${ls.get('ent.quien')} · marcá cada pedido apenas lo entregués.`:'Para el personal: marcá cada pedido de la app cuando se entregue.';if(dentro)cargar()}
-async function cargar(){
-  const l=$('#lista');l.textContent='Cargando…';
-  try{const j=await api({accion:'pendientes'});l.textContent='';
-    if(!j.ok){aviso(j.msg,false);return}
+let vistos=null,firma='';
+async function cargar(silencio){
+  const l=$('#lista');if(!silencio)l.textContent='Cargando…';
+  try{const j=await api({accion:'pendientes'});
+    if(!j.ok){if(!silencio)l.textContent='';aviso(j.msg,false);return}
+    const ids=j.pedidos.map(p=>p.id),f=ids.join(',');
+    if(vistos===null)vistos=new Set(ids);
+    else{const nuevos=j.pedidos.filter(p=>!vistos.has(p.id));ids.forEach(i=>vistos.add(i));if(nuevos.length)avisarNuevo(nuevos)}
+    document.title=(ids.length?`(${ids.length}) `:'')+'Entregas MiMarket';
+    if(silencio&&f===firma)return;firma=f;l.textContent='';
     if(!j.pedidos.length){const p=document.createElement('p');p.className='card';p.textContent='✅ No hay pedidos pendientes.';l.append(p);return}
     for(const p of j.pedidos){const c=document.createElement('div');c.className='card ped';
       const min=p.hora?Math.round((Date.now()-p.hora)/60000):0;
@@ -96,7 +106,22 @@ async function cargar(){
       const row=document.createElement('div');row.className='row';
       [['✓ Entregado','Entregado','ok'],['✕ Cancelado','Cancelado','no']].forEach(([t,est,cl])=>{const b=document.createElement('button');b.type='button';b.className=cl;b.textContent=t;b.dataset.est=est;b.dataset.id=p.id;row.append(b)});
       c.append(h,s,pr,row);l.append(c)}
-  }catch(err){l.textContent='';aviso('No hay conexión con el registro. Revisá el internet e intentá otra vez.',false)}}
+  }catch(err){if(!silencio){l.textContent='';aviso('No hay conexión con el registro. Revisá el internet e intentá otra vez.',false)}}}
+/* Aviso de pedido nuevo: sonido, vibración y notificación */
+let ac=null;
+function pitido(){try{if(!ac)return;[0,.3,.6].forEach(t=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=t===.3?660:880;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.3,ac.currentTime+t);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+t+.25);o.start(ac.currentTime+t);o.stop(ac.currentTime+t+.27)})}catch(e){}}
+async function avisarNuevo(nuevos){
+  pitido();try{navigator.vibrate&&navigator.vibrate([300,150,300,150,300])}catch(e){}
+  const txt=nuevos.map(p=>`${p.id} · ${p.cliente||'Cliente'} · ${p.barrio||''} · ${cs(p.total)}`).join('\n');
+  aviso('🛒 Pedido nuevo: '+nuevos.map(p=>p.id+' ('+(p.barrio||'sin barrio')+')').join(', '),true);
+  try{if('Notification' in window&&Notification.permission==='granted'){const opts={body:txt,icon:'entregas-192.png',badge:'entregas-192.png',tag:'pedido-nuevo',renotify:true,vibrate:[300,150,300]};
+    const reg=navigator.serviceWorker&&await navigator.serviceWorker.getRegistration();if(reg)reg.showNotification('🛒 Pedido nuevo · MiMarket',opts);else new Notification('🛒 Pedido nuevo · MiMarket',opts)}}catch(e){}}
+function avisosOk(){const ok=('Notification' in window&&Notification.permission==='granted')&&ac;$('#avisosB').hidden=!!ok;$('#avisosOn').hidden=!ok}
+async function activarAvisos(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();await ac.resume()}catch(e){}
+  try{if('Notification' in window&&Notification.permission!=='granted')await Notification.requestPermission()}catch(e){}
+  pitido();avisosOk()}
+setInterval(()=>{if(!document.hidden&&ls.get('ent.pin'))cargar(true)},30000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&ls.get('ent.pin'))cargar(true)});
 let armado=null;
 document.addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b)return;
   if(b.id==='entrarB'){const p=$('#pin').value.trim();if(!p){aviso('Escribí tu clave.',false);return}
@@ -109,6 +134,7 @@ document.addEventListener('click',async ev=>{const b=ev.target.closest('button')
     finally{b.disabled=false}ver();return}
   if(b.id==='salir'){ls.set('ent.pin','');ls.set('ent.quien','');aviso('');ver();return}
   if(b.id==='recargar'){aviso('');cargar();return}
+  if(b.id==='avisosB'){activarAvisos();return}
   if(b.dataset.est){const id=b.dataset.manual?$('#num').value.trim():b.dataset.id;if(!id){aviso('Escribí el número del pedido.',false);return}
     if(b.dataset.est==='Cancelado'&&armado!==b){armado=b;const t=b.textContent;b.textContent='¿Seguro? Tocá otra vez';setTimeout(()=>{if(armado===b){armado=null;b.textContent=t}},4000);return}
     armado=null;document.querySelectorAll('button[data-est]').forEach(x=>x.disabled=true);
