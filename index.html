@@ -248,7 +248,7 @@ details.seg summary{cursor:pointer;font-weight:800;list-style:none}details.seg s
       </div>
       <div id="locW"></div>
       <div id="closed"></div><label for="hora">¿Cuándo lo quieres?</label><select id="hora"></select>
-      <label for="pago">Pago</label><select id="pago"><option>Efectivo</option><option>Transferencia</option></select><p class="note" id="trf" hidden style="margin:6px 0 0"></p>
+      <label for="pago">Pago</label><select id="pago"><option>Efectivo</option><option>Transferencia</option><option value="Crédito">Crédito (fiado)</option></select><p class="note" id="trf" hidden style="margin:6px 0 0"></p>
       <div id="cambioW"><label for="cambio">¿Con cuánto pagas? (para el cambio)</label><input id="cambio" inputmode="numeric" placeholder="Opcional"></div>
       <button type="button" class="lk" id="notaB">+ Agregar nota</button><div id="notaW" hidden><label for="nota">Nota</label><input id="nota" placeholder="Ej.: tocar el timbre, sin bolsa"></div>
     </form>
@@ -456,7 +456,8 @@ function extras(){const it=items(),t=tot(it);
   const have=new Set(it.map(i=>String(i.id)));const cand=[];for(const i of it)for(const id of (SUG[i.id]||[]))if(!have.has(String(id))&&!cand.includes(id))cand.push(id);
   const sp=cand.map(id=>P.find(p=>p.id===id)).filter(ok).slice(0,4);
   $('#sugg').innerHTML=sp.length?`<div class="sgb"><b>¿Te falta algo?</b>${sp.map(p=>`<div class="sgi"><span>${esc(p.n)}</span><span class="price">${prH(p)}</span><button type="button" data-inc="${p.id}" aria-label="Agregar ${esc(p.n)}">+</button></div>`).join('')}</div>`:'';
-  const pg=$('#pago').value==='Transferencia';$('#trf').hidden=!pg;$('#cambioW').hidden=pg;if(pg)$('#cambio').value='';$('#trf').textContent=BANCO?'Transfiere a: '+BANCO+'. Envía el comprobante por WhatsApp; despachamos al confirmarlo.':'Te enviaremos los datos para transferir por WhatsApp. Despachamos al recibir el comprobante.'}
+  const pv=$('#pago').value,pg=pv==='Transferencia',cr=pv==='Crédito';$('#trf').hidden=!(pg||cr);$('#cambioW').hidden=pg||cr;if(pg||cr)$('#cambio').value='';
+  $('#trf').textContent=cr?'💳 Crédito solo para clientes con crédito aprobado por Mi Market. Te confirmamos por WhatsApp antes de despachar; si no tenés crédito aprobado, te avisamos para pagar en efectivo o transferencia.':BANCO?'Transfiere a: '+BANCO+'. Envía el comprobante por WhatsApp; despachamos al confirmarlo.':'Te enviaremos los datos para transferir por WhatsApp. Despachamos al recibir el comprobante.'}
 const previousItems=()=>items(ls.get('mm.last',null)?.cart||{});
 function repeatBox(){const box=$('#rep');const previous=items().length?[]:previousItems();
   if(!previous.length){box.innerHTML='';return}
@@ -540,7 +541,7 @@ function msg(){const it=items(),t=tot(it);const L=['*Pedido MiMarket a domicilio
   for(const i of it){if(i.combo){const tt=Math.round(i.p*i.c*100)/100,f=i.p/i.full;let acc=0;L.push(`🎁 ${i.c} x ${i.n} (-${i.d}%): ${cs(tt)}`);
     i.parts.forEach((x,k)=>{const q=x.q*i.c;const ln=k===i.parts.length-1?Math.round((tt-acc)*100)/100:Math.round(x.p.p*q*f*100)/100;acc+=ln;L.push(`   ${q} x ${x.p.n} (combo) — ${cs(ln)} (#${x.p.id})`)});continue}
   L.push(`${i.c}${i.w?' lb':''} x ${i.n}${i.of&&i.c>=(i.of.n||1)?` (${i.of.loco?'precio loco':'oferta'} -${i.of.d}%)`:''} — ${cs(lt(i))} (#${i.id})`)}
-  L.push('',`Subtotal: ${cs(t.sub)}`,(t.env||!lanza()?`Envío: ${cs(t.env)}`:'Envío: GRATIS (promoción de diciembre por la app)'),(t.aprox?`*Total aproximado: ${cs(t.total)}*`:`*Total: ${cs(t.total)}*`),'',`Nombre: ${$('#nom').value.trim()}`,`Dirección: ${$('#dir').value.trim()} · ${zone}`,...($('#ref').value.trim()?[`Referencia: ${$('#ref').value.trim()}`]:[]),`Entrega: ${$('#hora').value}`,`Pago: ${$('#pago').value}`);if($('#pago').value==='Transferencia')L.push(BANCO?`(Transferir a: ${BANCO}. Envío el comprobante por aquí.)`:'(Por favor envíenme los datos para transferir.)');
+  L.push('',`Subtotal: ${cs(t.sub)}`,(t.env||!lanza()?`Envío: ${cs(t.env)}`:'Envío: GRATIS (promoción de diciembre por la app)'),(t.aprox?`*Total aproximado: ${cs(t.total)}*`:`*Total: ${cs(t.total)}*`),'',`Nombre: ${$('#nom').value.trim()}`,`Dirección: ${$('#dir').value.trim()} · ${zone}`,...($('#ref').value.trim()?[`Referencia: ${$('#ref').value.trim()}`]:[]),`Entrega: ${$('#hora').value}`,`Pago: ${$('#pago').value}`);if($('#pago').value==='Crédito')L.push('(A crédito/fiado: por favor confirmen si tengo crédito aprobado.)');if($('#pago').value==='Transferencia')L.push(BANCO?`(Transferir a: ${BANCO}. Envío el comprobante por aquí.)`:'(Por favor envíenme los datos para transferir.)');
   const c=Number($('#cambio').value);if(c)L.push(`Paga con: ${cs(c)}`);const n=$('#nota').value.trim();if(n)L.push(`Nota: ${n}`);if(t.aprox)L.push('','_Los productos por libra se pesan al despachar; el total final puede variar un poco._');L.push('',LOC?`📍 Mi ubicación: https://maps.google.com/?q=${LOC.lat},${LOC.lng}`:'📍 Ahora les comparto mi ubicación.');return L.join('\n')}
 function problem(){const it=items();if(!WA)return'El número de WhatsApp de la tienda aún no está configurado.';if(!it.length)return'Agrega al menos un producto.';
   if(tot(it).sub<MINIMO)return`El pedido mínimo es ${cs(MINIMO)}.`;
