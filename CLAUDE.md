@@ -1,0 +1,18 @@
+# Reglas de Pedidos MiMarket
+
+## REGLA: todo producto se agrega en LOS DOS lugares
+
+Cada vez que se agregue, quite o cambie un producto del catálogo (el arreglo `const P=[[...]].map(` en `index.html`), hay que hacer el mismo cambio en:
+
+1. **Esta app** (`index.html` de este repositorio, publicada en https://jeff1989x-creator.github.io/mimarket/). Es la que usan los clientes por el QR.
+2. **La Tienda MiMarket en Claude** (artifact slug `25e74589-39d2-4564-a9e2-b8bcd2601de8`, https://claude.ai/artifact/5gU7eTRm9jb2uto3iebJyM, pública: publicar con `shared_live: "public"` y `artifact_title: "Tienda MiMarket"`). La tarea de cada hora toma de ahí la lista de productos para revisar precios y existencias en Facil POS.
+3. **La hoja de precios** (Google Sheets `1BusGyzklO50FDFPaIYkF_3sDJnDK3XE_qgJVGC8zFS8`, pestaña `precios`, columnas id, precio, disponible): agregar una fila por producto nuevo para que funcione de inmediato (la tarea de cada hora la reescribe después).
+
+Al terminar, comprobar que los dos catálogos tienen los mismos ids. Si falta uno de los lugares, el producto no se actualiza solo (precio ni "No disponible").
+
+## Otras reglas
+
+- Formato de cada producto: `[id_pos, nombre_tienda, precio, seccion, icono, oculto, por_libra, nombre_pos]`.
+- Solo productos con existencia en Facil POS. No agregar medicamentos que necesitan receta (antibióticos, inyectables, presión, prednisona, Tramadol, Viagra) salvo que el dueño lo pida.
+- Después de cambiar `index.html`, cambiar la versión de `CACHE` en `sw.js` para que los teléfonos descarguen la versión nueva.
+- No quitar el registro de pedidos (`REG`, `regPedido`): es lo que alimenta el panel y la página de Entregas.
