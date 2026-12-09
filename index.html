@@ -432,13 +432,26 @@ const stem=w=>w.length>4&&w.endsWith('es')?w.slice(0,-2):w.length>3&&w.endsWith(
 const TAGS={'Verduras y frutas':'verdura fruta vegetal','Carnes':'carne embutido','Abarrotes':'abarrote grano basico despensa','Panadería':'pan panaderia','Bebidas':'bebida refresco gaseosa soda jugo fresco','Cervezas y licores':'cerveza birra licor trago chela','Helados y lácteos':'lacteo leche helado','Dulces y snacks':'dulce golosina confite caramelo chicle snack','Farmacia':'farmacia medicina medicamento pastilla dolor fiebre','Limpieza y aseo':'limpieza aseo higiene bano lavar ropa','Bebé y pañales':'bebe bebé pañal pañales panal panales pampers huggies jueguito tena adulto toallita','Hogar y mascotas':'hogar mascota perro gato','Otros':''};
 const EXTRA=[[/coca|fanta|big cola|fresca|ensa|raptor|cfrut|campestre/,'cola refresco gaseosa'],[/tona|victoria|miller|sol bot|heineken/,'cerveza'],[/pechuga|piernas|alita|menudo|pollo/,'pollo'],[/eskimo|paleta crema/,'helado'],[/acetamin|ibupro/,'dolor fiebre pastilla'],[/panal/,'bebe panal'],[/raptor|adrenalina/,'energizante'],[/\blt\b|lts|litro/,'litro']];
 for(const p of P){let t=norm(p.n+' '+p.pn+' '+p.s+' '+(TAGS[p.s]||''));for(const[r,x]of EXTRA)if(r.test(norm(p.n)))t+=' '+x;p.k=t.split(/[^a-z0-9%ñ]+/).filter(Boolean).map(stem);p.nn=norm(p.n)}
-function match(p,toks){return toks.every(q=>p.k.some(w=>w.startsWith(q))||p.nn.includes(q))}
+/* Búsqueda tolerante: sinónimos de la zona y errores de escritura (cuake → quaker, fideos → espagueti) */
+const SYN={fideo:'espagueti codito lengua',tallarin:'espagueti',cocacola:'coca',pepsicola:'pepsi',bigcola:'big',spaguetti:'espagueti',espaguetis:'espagueti',macarron:'codito',cuake:'quaker',cuaker:'quaker',kuaker:'quaker',gaseosa:'refresco cola',soda:'refresco cola',fresco:'refresco jugo',birra:'cerveza',chela:'cerveza',gallo:'pollo',jabon:'jabon detergente',lejia:'cloro',lavandina:'cloro',confite:'dulce caramelo',chicle:'chicle chiclet',chiclet:'chicle',papel:'papel higienico',confort:'papel higienico',toalla:'toalla',pampers:'panal',panal:'panal',pastilla:'pastilla tableta',medicina:'farmacia',gripe:'antigripal gripe tos',tos:'tos jarabe',diarrea:'suero antidiarreico',crema:'crema',mantequilla:'margarina mantequilla',maseca:'harina maiz',refresco:'refresco cola'};
+const ph=w=>w.replace(/h/g,'').replace(/qu/g,'k').replace(/c(?=[ei])/g,'s').replace(/[cq]/g,'k').replace(/z/g,'s').replace(/v/g,'b').replace(/ll/g,'y').replace(/(.)\1+/g,'$1');
+let VOC=null;
+function vocab(){if(VOC)return VOC;VOC=new Map();for(const p of P)for(const w of p.k)if(w.length>2&&!VOC.has(w))VOC.set(w,ph(w));return VOC}
+function lev(a,b,max){if(Math.abs(a.length-b.length)>max)return max+1;let pr=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const cu=[i];let mn=i;for(let j=1;j<=b.length;j++){cu[j]=Math.min(pr[j]+1,cu[j-1]+1,pr[j-1]+(a[i-1]===b[j-1]?0:1));mn=Math.min(mn,cu[j])}if(mn>max)return max+1;pr=cu}return pr[b.length]}
+const ALT=new Map();
+function alts(q){if(ALT.has(q))return ALT.get(q);let a=[q,...(SYN[q]||SYN[stem(q)]||'').split(' ').filter(Boolean).map(stem)];
+  const hay=x=>P.some(p=>p.k.some(w=>w.startsWith(x)));
+  if(q.length>=4&&!a.some(hay)){const pq=ph(q),max=pq.length>=7?2:1,f=[];
+    for(const[w,pw]of vocab()){if(pw.startsWith(pq)||lev(pq,pw.slice(0,pq.length+1),max)<=max||lev(pq,pw,max)<=max)f.push(w);if(f.length>12)break}
+    a=[...a,...f]}
+  ALT.set(q,a);return a}
+function match(p,toks){return toks.every(q=>alts(q).some(x=>p.k.some(w=>w.startsWith(x))||p.nn.includes(x)))}
 function hl(name,toks){const nn=norm(name);const marks=[];for(const t of toks){const i=nn.indexOf(t);if(i>=0)marks.push([i,i+t.length])}
   if(!marks.length)return esc(name);marks.sort((a,b)=>a[0]-b[0]);let out='',pos=0;for(const[a,b]of marks){if(a<pos)continue;out+=esc(name.slice(pos,a))+'<mark>'+esc(name.slice(a,b))+'</mark>';pos=b}return out+esc(name.slice(pos))}
 const POP=['Huevos','Arroz','Pollo','Toña','Coca Cola','Agua','Pan','Leche','Tomate','Azúcar'];
 function list(){const raw=$('#q').value.trim();const words=norm(raw).split(/\s+/).filter(Boolean);const toks=words.map(stem);$('#qx').hidden=!raw;
   let l=(!toks.length&&sec==='Combos')?[...C]:P.filter(p=>toks.length?match(p,toks):(sec==='Todo'||(sec==='Favoritos'?fav.includes(p.id):sec==='Ofertas'?!!p.of:p.s===sec)));
-  if(toks.length){const sc=p=>{const nw=p.nn.split(/[^a-z0-9%ñ]+/).map(stem);return toks.reduce((a,q)=>a+(nw.some(w=>w.startsWith(q))?3:p.nn.includes(q)?1:0),0)};l=l.map(p=>[sc(p),p]).sort((a,b)=>b[0]-a[0]).map(x=>x[1])}
+  if(toks.length){const sc=p=>{const nw=p.nn.split(/[^a-z0-9%ñ]+/).map(stem);return toks.reduce((a,q)=>a+(nw.some(w=>w.startsWith(q))?3:p.nn.includes(q)?1:alts(q).some(x=>nw.some(w=>w.startsWith(x)))?2:0),0)};l=l.map(p=>[sc(p),p]).sort((a,b)=>b[0]-a[0]).map(x=>x[1])}
   const home=!toks.length&&sec==='Todo';$('#chips').hidden=home;
   $('#tiles').innerHTML=home?`<div class="dhd"><h3>Secciones</h3></div><div class="tiles">${SECS.filter(x=>SECN(x)).map(x=>`<button type="button" class="tile" data-sec="${esc(x)}"><span>${SICON[x]}</span>${esc(x)}<small>${SECN(x)}</small></button>`).join('')}</div>`:'';
   if(home){$('#info').innerHTML='';$('#list').innerHTML='';dest();return}
@@ -449,7 +462,7 @@ function list(){const raw=$('#q').value.trim();const words=norm(raw).split(/\s+/
   dest();
   const results=$('#list');
   if(l.length){
-    results.innerHTML=l.map(p=>productRow(p,toks)).join('');
+    const htoks=[...new Set(toks.flatMap(alts))];results.innerHTML=l.map(p=>productRow(p,htoks)).join('');
     return;
   }
   const alternatives=window.MiMarketAlternativas?.busqueda(raw,P,{esc,prH,cart,pq})||'';
