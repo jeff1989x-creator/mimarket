@@ -432,6 +432,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "16424": {
+      "nombre": "Caracolitos Roma 200 g",
+      "archivo": "img/catalogo/16424.webp",
+      "fuente": "https://www.walmart.com.ni/pasta-roma-caracolito-200-g-ni-0/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "16425": {
       "nombre": "Carne molida de soya",
       "archivo": "img/catalogo/16425.webp",
@@ -657,6 +666,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "17009": {
+      "nombre": "Capuccino 1820 20 g",
+      "archivo": "img/catalogo/17009.webp",
+      "fuente": "https://www.walmart.co.cr/cafe-1820-instantaneo-capuccino-20gr/p",
+      "autor": "Walmart Costa Rica",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "17083": {
       "nombre": "Cepillo dental con pasta",
       "archivo": "img/catalogo/17083.webp",
@@ -753,6 +771,15 @@
       "fuente": "https://bodegamiamiga.com/producto/hersheys-milk-almonds-chocolate-41-gr-2/",
       "autor": "Bodega Mi Amiga",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "17339": {
+      "nombre": "Coca-Cola lata 354 ml",
+      "archivo": "img/catalogo/17339.webp",
+      "fuente": "https://www.walmart.com.ni/refresco-coca-cola-gaseosa-original-lata-355ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -1071,12 +1098,30 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "18223": {
+      "nombre": "Fanta naranja lata 354 ml",
+      "archivo": "img/catalogo/18223.webp",
+      "fuente": "https://www.walmart.com.ni/refresco-gaseosa-fanta-naranja-lata-354ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "18225": {
       "nombre": "Fanta 2 L (retornable)",
       "archivo": "img/catalogo/18225.webp",
       "fuente": "https://www.superarias.com/fanta-naranja-2l-envase-retornable/",
       "autor": "Supermercado Arias Costa Rica",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18226": {
+      "nombre": "Fanta roja 2 L",
+      "archivo": "img/catalogo/18226.webp",
+      "fuente": "https://compreloadomicilio.com/ni/producto/refrescos/fanta-roja--2-litros-86352",
+      "autor": "MIMAR-KET en Cómprelo a Domicilio",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -1410,6 +1455,24 @@
       "fuente": "https://www.walmart.com.hn/salsita-heinz-hongos-90gr-1/p",
       "autor": "Walmart Honduras",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18987": {
+      "nombre": "Fresca toronja lata 354 ml",
+      "archivo": "img/catalogo/18987.webp",
+      "fuente": "https://www.walmart.com.ni/gaseosa-fresca-lata-355ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "18988": {
+      "nombre": "Fresca toronja medio litro",
+      "archivo": "img/catalogo/18988.webp",
+      "fuente": "https://compreloadomicilio.com/ni/producto/refrescos/fresca-toronja-medio-litro-desechable-86357",
+      "autor": "MIMAR-KET en Cómprelo a Domicilio",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -2394,6 +2457,24 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "20802": {
+      "nombre": "Monster Energy mango 473 ml",
+      "archivo": "img/catalogo/20802.webp",
+      "fuente": "https://www.walmart.com.ni/bebida-energetica-monster-sabor-mango-loco-lata-473-ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "20815": {
+      "nombre": "Néctar de mango La Perfecta 900 ml",
+      "archivo": "img/catalogo/20815.webp",
+      "fuente": "https://www.walmart.com.ni/jugo-la-perfecta-de-nectar-premium-mango-900-ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "20821": {
       "nombre": "Pañal Huggies Active Sec (unidad)",
       "archivo": "img/catalogo/20821.webp",
@@ -2862,6 +2943,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "21640": {
+      "nombre": "Pepsi 1.5 L",
+      "archivo": "img/catalogo/21640.webp",
+      "fuente": "https://www.walmart.com.ni/pepsi-bebida-carbonatada-1500ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "21642": {
       "nombre": "Pepsi 12 oz desechable",
       "archivo": "img/catalogo/21642.webp",
@@ -2886,6 +2976,15 @@
       "fuente": "https://www.launion.com.ni/refresco-gaseosa-pepsi-reg-lata-335-ml/p",
       "autor": "La Unión Nicaragua",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21674": {
+      "nombre": "Revive uva 600 ml",
+      "archivo": "img/catalogo/21674.webp",
+      "fuente": "https://www.walmart.com.gt/bebida-hidratante-revive-uva-600ml/p",
+      "autor": "Walmart Guatemala",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -2985,6 +3084,15 @@
       "fuente": "https://www.rexona.com/mx/products/desodorantes-antitranspirantes-mujer.html",
       "autor": "Unilever / Rexona",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "21737": {
+      "nombre": "Protector solar facial Nivea con color medio 50 ml",
+      "archivo": "img/catalogo/21737.webp",
+      "fuente": "https://www.falabella.com.co/falabella-co/product/129041633/Protector-Solar-NiveaSun-Control-Brillo-TonoMedio-FPS50-50ml",
+      "autor": "Falabella Colombia",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -3384,6 +3492,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "22570": {
+      "nombre": "Sprite lata 354 ml",
+      "archivo": "img/catalogo/22570.webp",
+      "fuente": "https://www.ladespensadedonjuan.com.sv/bebida-gaseosa-sprite-refrescante-lata-354-ml-s586/p",
+      "autor": "La Despensa de Don Juan El Salvador",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "22580": {
       "nombre": "Sal fina (bolsa)",
       "archivo": "img/catalogo/22580.webp",
@@ -3627,12 +3744,30 @@
       "licenciaUrl": "",
       "referencia": true
     },
+    "23412": {
+      "nombre": "Tampico Sport 300 ml",
+      "archivo": "img/catalogo/23412.webp",
+      "fuente": "https://www.walmart.com.ni/citrus-punch-tampico-tapa-sport-300ml/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "23413": {
       "nombre": "Tampico citrus punch ½ L",
       "archivo": "img/catalogo/23413.webp",
       "fuente": "https://tiendaenlinea.supermercadoelexito.hn/shop/7401000705026-jugo-de-naranja-tampico-citrus-9486",
       "autor": "Supermercado El Éxito Honduras",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "23422": {
+      "nombre": "Volt Fantasy 300 ml",
+      "archivo": "img/catalogo/23422.webp",
+      "fuente": "https://www.ajedelivery.ni/p/volt-fantasy-pet-no-retornable-300-ml-12-manga-523713",
+      "autor": "AJE Nicaragua",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -3660,6 +3795,15 @@
       "fuente": "https://www.launion.com.ni/chocolate-tutto-jet-choys-cookie-cream-44-5-g/p",
       "autor": "La Unión Nicaragua",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "23557": {
+      "nombre": "Vick VapoRub 50 g",
+      "archivo": "img/catalogo/23557.webp",
+      "fuente": "https://www.walmart.com.ni/unguento-vick-vaporub-50gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -3816,6 +3960,60 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24219": {
+      "nombre": "Refresco en polvo Zuko fresa 20 g",
+      "archivo": "img/catalogo/24219.webp",
+      "fuente": "https://www.walmart.com.ni/bebida-zuko-en-polvo-fresa-20gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24224": {
+      "nombre": "Refresco en polvo Zuko cebada",
+      "archivo": "img/catalogo/24224.webp",
+      "fuente": "https://www.walmart.com.ni/zuko-bebida-en-polvo-cebada-13-gr-4/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24228": {
+      "nombre": "Refresco en polvo Zuko jamaica",
+      "archivo": "img/catalogo/24228.webp",
+      "fuente": "https://www.walmart.com.ni/bebida-en-polvo-zuko-jamaica-13-g-ni316-2-8/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24230": {
+      "nombre": "Refresco en polvo Zuko mango",
+      "archivo": "img/catalogo/24230.webp",
+      "fuente": "https://www.walmart.com.ni/bebida-en-polvo-zuko-mango-13-g-ni8794-2-4/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24237": {
+      "nombre": "Refresco en polvo Zuko naranja y fresa",
+      "archivo": "img/catalogo/24237.webp",
+      "fuente": "https://www.walmart.com.ni/bebida-en-polvo-zuko-naranja-fresa-20gr/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24238": {
+      "nombre": "Refresco en polvo Zuko piña",
+      "archivo": "img/catalogo/24238.webp",
+      "fuente": "https://www.walmart.com.ni/bebida-en-polvo-zuko-pina-13-g-ni8139-2-8/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24271": {
       "nombre": "Yogurt Lala Aloe manzana verde 200 g",
       "archivo": "img/catalogo/24271.webp",
@@ -3942,6 +4140,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24530": {
+      "nombre": "Jugo de naranja La Perfecta con pulpa 473 ml",
+      "archivo": "img/catalogo/24530.webp",
+      "fuente": "https://www.walmart.com.ni/jugo-la-perfecta-naran-pulp-bote-473ml-5/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24539": {
       "nombre": "Consomé de pollo Favora 325 g",
       "archivo": "img/catalogo/24539.webp",
@@ -3966,6 +4173,15 @@
       "fuente": "https://www.superselectos.com/products-landing/SEGUNDO75?productId=110379",
       "autor": "Súper Selectos",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24562": {
+      "nombre": "Ajo en polvo Badia 2 oz",
+      "archivo": "img/catalogo/24562.webp",
+      "fuente": "https://lacolonia.com.ni/producto/1070703",
+      "autor": "La Colonia Nicaragua",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -4194,6 +4410,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24789": {
+      "nombre": "Limpiavidrios Mr. Músculo 650 ml",
+      "archivo": "img/catalogo/24789.webp",
+      "fuente": "https://www.walmart.com.ni/limpiador-mr-musculo-para-vidrio-650ml-ni6912-2-4/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24794": {
       "nombre": "Suavitel Aroma de Sol 800 ml",
       "archivo": "img/catalogo/24794.webp",
@@ -4248,6 +4473,15 @@
       "licenciaUrl": "",
       "referencia": false
     },
+    "24830": {
+      "nombre": "Agua de coco con pulpa Goya 11.8 oz",
+      "archivo": "img/catalogo/24830.webp",
+      "fuente": "https://www.walmart.com/ip/36325142",
+      "autor": "Walmart Estados Unidos",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
     "24833": {
       "nombre": "Torta de res de la casa 454 g",
       "archivo": "img/catalogo/24833.webp",
@@ -4272,6 +4506,15 @@
       "fuente": "https://www.launion.com.ni/chorizo-con-queso-cheddar-s-rafael-300gr/p",
       "autor": "La Unión Nicaragua",
       "licencia": "",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24861": {
+      "nombre": "Agua Cielo 250 ml",
+      "archivo": "img/catalogo/24861.webp",
+      "fuente": "https://www.ajedelivery.ni/p/aje-cielo-agua-pet-no-retornable-250-ml-24-523689",
+      "autor": "AJE Nicaragua",
+      "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
     },
@@ -4343,6 +4586,15 @@
       "archivo": "img/catalogo/24928.webp",
       "fuente": "https://foodservice502.com.gt/products/miel-en-sachet-14-grm-cajas-de-250-grm-copia",
       "autor": "Food Service 502",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "24931": {
+      "nombre": "Dilyte blueberry 650 ml",
+      "archivo": "img/catalogo/24931.webp",
+      "fuente": "https://www.farmaciauniversal.com/dilyte-bebida-hidratante-sabor-blueberry-frasco-650-ml/p",
+      "autor": "Farmacia Universal",
       "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": false
@@ -4427,6 +4679,24 @@
       "licencia": "No indicada por la fuente",
       "licenciaUrl": "",
       "referencia": true
+    },
+    "25019": {
+      "nombre": "Refresco en polvo Zuko manzana",
+      "archivo": "img/catalogo/25019.webp",
+      "fuente": "https://www.walmart.com.ni/bebida-en-polvo-zuko-manzana-13-g-ni2718-2-8/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
+    },
+    "25021": {
+      "nombre": "Refresco en polvo Zuko té frío limón",
+      "archivo": "img/catalogo/25021.webp",
+      "fuente": "https://www.walmart.com.ni/bebida-en-polvo-zuko-te-limon-13-g-ni5907-2-4/p",
+      "autor": "Walmart Nicaragua",
+      "licencia": "No indicada por la fuente",
+      "licenciaUrl": "",
+      "referencia": false
     },
     "25028": {
       "nombre": "Galletas Del Carmen navideña cocoa con maní",
