@@ -65,6 +65,8 @@ main{max-width:1240px;margin:0 auto;padding:22px max(5vw,16px) 110px;display:gri
 .delivery-check .check-wa[hidden]{display:none}
 #slip .delivery-check{margin:12px 0}
 .unavailable-cart{margin:0 0 8px}
+.pide{margin:12px 0;padding:14px;border:2px dashed var(--line);border-radius:14px;text-align:left}.pide b{display:block;font-size:1.05em}.pide .note{margin:4px 0 10px}.pideF{display:flex;gap:8px}.pideF input{flex:1;min-width:0}.pideF button{white-space:nowrap;font-weight:800}
+.lines .pdn{display:block;color:var(--soft);font-weight:600;font-size:.85em}
 .unavailable-cart .rm{margin-left:6px}
 .rm{flex:none;min-width:36px;min-height:36px;padding:0;border-radius:10px;background:light-dark(#fde2dc,#4a1d16);color:var(--r);font-size:15px}
 .vac{width:100%;margin-top:12px;background:transparent;color:var(--r);box-shadow:inset 0 0 0 2px var(--r)}
@@ -415,6 +417,10 @@ function initCoverage(){
 let LOC=ls.get('mm.loc',null),locMsg='';
 let cart=ls.get('mm.cart',{}),sec='Todo',vacArm=false,vacT=0,fav=ls.get('mm.fav',[]).filter(id=>P.some(p=>p.id===id)),editDat=false;
 let waPending=ls.get('mm.waPending',false);
+let PIDE=(ls.get('mm.pide',[])||[]).filter(x=>typeof x==='string'&&x.trim());
+function pideBox(raw){return `<div class="pide"><b>🙋 ¿No lo encuentras? Pídelo igual</b><p class="note">Escribe el producto y la cantidad. Lo agregamos a tu pedido y te confirmamos por WhatsApp si lo hay y su precio.</p><div class="pideF"><input id="pideTxt" maxlength="80" value="${esc(raw||'')}" placeholder="Ej.: 2 aguacates" aria-label="Producto que quieres pedir"><button type="button" id="pideB">Agregar</button></div></div>`}
+function pideAdd(){const i=$('#pideTxt');const t=(i?.value||'').trim().replace(/\s+/g,' ').slice(0,80);if(t.length<2){i?.focus();return}if(!PIDE.some(x=>x.toLowerCase()===t.toLowerCase()))PIDE.push(t);ls.set('mm.pide',PIDE);$('#q').value='';saveCart();toast('✅ Agregado a tu pedido: '+t+' (por confirmar)');}
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target&&e.target.id==='pideTxt'){e.preventDefault();pideAdd()}});
 P.sort((a,b)=>SECS.indexOf(a.s)-SECS.indexOf(b.s)||a.n.localeCompare(b.n));
 const items=(order=cart)=>Object.entries(order).map(([id,c])=>{const p=getP(id);return ok(p)&&c>0?{...p,c}:null}).filter(Boolean);
 const tot=it=>{const sub=Math.round(it.reduce((a,i)=>a+lt(i),0)*100)/100;const env=it.length&&!(GRATIS&&sub>=GRATIS)&&!lanza()?ENVIO:0;return{sub,env,total:sub+env,aprox:it.some(i=>i.w)}};
@@ -462,12 +468,12 @@ function list(){const raw=$('#q').value.trim();const words=norm(raw).split(/\s+/
   dest();
   const results=$('#list');
   if(l.length){
-    const htoks=[...new Set(toks.flatMap(alts))];results.innerHTML=l.map(p=>productRow(p,htoks)).join('');
+    const htoks=[...new Set(toks.flatMap(alts))];results.innerHTML=l.map(p=>productRow(p,htoks)).join('')+(toks.length&&!l.some(p=>!p.o)?pideBox(raw):'');
     return;
   }
   const alternatives=window.MiMarketAlternativas?.busqueda(raw,P,{esc,prH,cart,pq})||'';
   const searches=POP.slice(0,6).map(w=>`<button type="button" data-try="${esc(w)}">${esc(w)}</button>`).join('');
-  results.innerHTML=`<div class="empty">No encontramos “${esc(raw)}”.${alternatives?'':`<br>Probá con otra palabra o elegí una búsqueda:<div class="sug" style="justify-content:center">${searches}</div>`}</div>${alternatives}`;
+  results.innerHTML=`<div class="empty">No encontramos “${esc(raw)}”.${alternatives?'':`<br>Probá con otra palabra o elegí una búsqueda:<div class="sug" style="justify-content:center">${searches}</div>`}</div>${pideBox(raw)}${alternatives}`;
 }
 function stockOptions(product){
   return window.MiMarketAlternativas?.producto(product,P,{esc,prH,cart,pq})||'';
@@ -563,23 +569,25 @@ function slip(){
   summary.innerHTML=`<div><span>Subtotal</span><b>${cs(t.sub)}</b></div>
     <div><span>Envío</span><b>${ships?cs(t.env):'Por confirmar'}</b></div>
     <div><span>${t.aprox?'Total aprox.':'Total'}</span><b>${ships?cs(t.total):'Por confirmar'}</b></div>`;
-  const lines=it.length?`<div class="lines">${it.map(cartLine).join('')}</div>`:'';
+  const pide=PIDE.map((t,k)=>`<div class="ln"><span class="lt">🙋 ${esc(t)}<small class="pdn">Por confirmar: te avisamos si lo hay y el precio</small></span><div class="step"><button type="button" class="rm m" data-rmp="${k}" aria-label="Quitar ${esc(t)} del pedido">✕</button></div><span class="price line-amount">Por confirmar</span></div>`).join('');
+  const lines=it.length||PIDE.length?`<div class="lines">${it.map(cartLine).join('')}${pide}</div>`:'';
   const weight=t.aprox?'<p class="note">Pesamos los productos por libra al despachar y confirmamos el total por WhatsApp.</p>':'';
-  const clear=it.length||gone.length?`<button type="button" class="vac" id="vac">${vacArm?'¿Seguro? Toca otra vez para vaciar':'Vaciar pedido'}</button>`:'';
+  const clear=it.length||gone.length||PIDE.length?`<button type="button" class="vac" id="vac">${vacArm?'¿Seguro? Toca otra vez para vaciar':'Vaciar pedido'}</button>`:'';
   $('#lines').innerHTML=unavailable+lines+weight+clear||'<div class="empty">Agregá productos con el botón +</div>';
   $('#waPending').hidden=!waPending||!it.length;
-  $('#bar').classList.toggle('on',!!(it.length||gone.length));
-  $('#barTxt').textContent=it.length?`${it.length} ${it.length===1?'producto':'productos'} · ${ships?cs(t.total):'Subtotal '+cs(t.sub)}`:'Revisá tu pedido';
+  $('#bar').classList.toggle('on',!!(it.length||gone.length||PIDE.length));
+  $('#barTxt').textContent=it.length?`${it.length} ${it.length===1?'producto':'productos'}${PIDE.length?` + ${PIDE.length} por confirmar`:''} · ${ships?cs(t.total):'Subtotal '+cs(t.sub)}`:PIDE.length?`${PIDE.length} por confirmar`:'Revisá tu pedido';
   link();extras();repeatBox();
 }
 function msg(){const it=items(),t=tot(it);const L=['*Pedido MiMarket a domicilio*',`Pedido #${pid()}`,...(rifa()?[`🎟️ Boleto para la rifa de la canasta básica (23 de dic.): *${pid()}*`]:[]),''];
   for(const i of it){if(i.combo){const tt=Math.round(i.p*i.c*100)/100,f=i.p/i.full;let acc=0;L.push(`🎁 ${i.c} x ${i.n} (-${i.d}%): ${cs(tt)}`);
     i.parts.forEach((x,k)=>{const q=x.q*i.c;const ln=k===i.parts.length-1?Math.round((tt-acc)*100)/100:Math.round(x.p.p*q*f*100)/100;acc+=ln;L.push(`   ${q} x ${x.p.n} (combo) — ${cs(ln)} (#${x.p.id})`)});continue}
   L.push(`${i.c}${i.w?' lb':''} x ${i.n}${i.of&&i.c>=(i.of.n||1)?` (${i.of.loco?'precio loco':'oferta'} -${i.of.d}%)`:''} — ${cs(lt(i))} (#${i.id})`)}
+  if(PIDE.length)L.push('','*🙋 Productos a consultar (no están en la app):*',...PIDE.map(x=>`• ${x}`),'_Por favor confirmen si los hay y su precio._');
   L.push('',`Subtotal: ${cs(t.sub)}`,(t.env||!lanza()?`Envío: ${cs(t.env)}`:'Envío: GRATIS (promoción de diciembre por la app)'),(t.aprox?`*Total aproximado: ${cs(t.total)}*`:`*Total: ${cs(t.total)}*`),'',`Nombre: ${$('#nom').value.trim()}`,`Dirección: ${$('#dir').value.trim()} · ${zone}`,...($('#ref').value.trim()?[`Referencia: ${$('#ref').value.trim()}`]:[]),`Entrega: ${$('#hora').value}`,`Pago: ${$('#pago').value}`);if($('#pago').value==='Crédito')L.push('(A crédito/fiado: por favor confirmen si tengo crédito aprobado.)');if($('#pago').value==='Transferencia')L.push(BANCO?`(Transferir a: ${BANCO}. Envío el comprobante por aquí.)`:'(Por favor envíenme los datos para transferir.)');
   const c=Number($('#cambio').value);if(c)L.push(`Paga con: ${cs(c)}`);const n=$('#nota').value.trim();if(n)L.push(`Nota: ${n}`);if(t.aprox)L.push('','_Los productos por libra se pesan al despachar; el total final puede variar un poco._');L.push('',LOC?`📍 Mi ubicación: https://maps.google.com/?q=${LOC.lat},${LOC.lng}`:'📍 Ahora les comparto mi ubicación.');return L.join('\n')}
-function problem(){const it=items();if(!WA)return'El número de WhatsApp de la tienda aún no está configurado.';if(!it.length)return'Agrega al menos un producto.';
-  if(tot(it).sub<MINIMO)return`El pedido mínimo es ${cs(MINIMO)}.`;
+function problem(){const it=items();if(!WA)return'El número de WhatsApp de la tienda aún no está configurado.';if(!it.length&&!PIDE.length)return'Agrega al menos un producto.';
+  if(!PIDE.length&&tot(it).sub<MINIMO)return`El pedido mínimo es ${cs(MINIMO)}.`;
   if(zone===OTRA_ZONA)return'Consultá cobertura por WhatsApp antes de enviar el pedido.';
   if(!zoneKnown())return'Elegí tu barrio de entrega.';
   if(!$('#nom').value.trim())return'Escribe tu nombre.';if(!$('#dir').value.trim())return'Escribe tu dirección.';return''}
@@ -597,7 +605,9 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   if(b.id==='confNo'){conf(false);return}
   if(b.id==='repBtn'){cart=Object.fromEntries(previousItems().map(({id,c})=>[id,c]));saveCart();openSlip(true);return}
   if(d.rm){delete cart[d.rm];saveCart(b);return}
-  if(b.id==='vac'){if(!vacArm){vacArm=true;slip();clearTimeout(vacT);vacT=setTimeout(()=>{vacArm=false;slip()},4000);return}vacArm=false;clearTimeout(vacT);cart={};saveCart();return}
+  if(b.id==='pideB'){pideAdd();return}
+  if(d.rmp!==undefined){PIDE.splice(Number(d.rmp),1);ls.set('mm.pide',PIDE);saveCart();return}
+  if(b.id==='vac'){if(!vacArm){vacArm=true;slip();clearTimeout(vacT);vacT=setTimeout(()=>{vacArm=false;slip()},4000);return}vacArm=false;clearTimeout(vacT);cart={};PIDE=[];ls.set('mm.pide',PIDE);saveCart();return}
   if(d.rail){const r=$(`#dest .rail[data-k="${d.r}"]`);if(r)r.scrollBy({left:Number(d.rail)*Math.max(170,r.clientWidth*0.8),behavior:'smooth'});return}
   if(d.sec){sec=d.sec;$('#q').value='';chips();list();const y=$('main').offsetTop-4;if(scrollY>y)scrollTo({top:y})}
   else if(d.try){$('#q').value=d.try;sec='Todo';chips();list();return}
@@ -637,12 +647,12 @@ function reg(d){if(!REG)return;d.dev=DEV;const b=JSON.stringify(d);
   try{if(navigator.sendBeacon&&navigator.sendBeacon(REG,new Blob([b],{type:'text/plain'})))return}catch(e){}
   try{fetch(REG,{method:'POST',mode:'no-cors',body:b,keepalive:true}).catch(()=>{})}catch(e){}}
 function regPedido(){const it=items(),t=tot(it);
-  const firma=JSON.stringify([it.map(i=>[i.id,i.c]),$('#nom').value.trim(),$('#dir').value.trim(),$('#pago').value,t.total]);
+  const firma=JSON.stringify([it.map(i=>[i.id,i.c]),PIDE,$('#nom').value.trim(),$('#dir').value.trim(),$('#pago').value,t.total]);
   if(ls.get('mm.pidReg',null)===pid()){if(ls.get('mm.pidSig',null)===firma)return;PID=null;ls.set('mm.pid',null)}
   const id=pid();ls.set('mm.pidReg',id);ls.set('mm.pidSig',firma);
   reg({tipo:'pedido',id,nom:$('#nom').value.trim(),tel:($('#tel')||{value:''}).value.trim(),dir:$('#dir').value.trim(),ref:$('#ref').value.trim(),barrio:zone||'',
     ubi:LOC?`https://maps.google.com/?q=${LOC.lat},${LOC.lng}`:'',pago:$('#pago').value,nota:$('#nota').value.trim(),sub:t.sub,env:t.env,tot:t.total,
-    items:it.map(i=>({id:i.id,n:i.n,s:i.s||'',c:i.c,p:i.p,lt:Math.round(lt(i)*100)/100}))})}
+    pide:PIDE.slice(),items:[...it.map(i=>({id:i.id,n:i.n,s:i.s||'',c:i.c,p:i.p,lt:Math.round(lt(i)*100)/100})),...PIDE.map(x=>({id:'consulta',n:'🙋 POR CONFIRMAR: '+x,s:'Por confirmar',c:1,p:0,lt:0}))]})}
 const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 (()=>{const h=HOY();if(ls.get('mm.vday',null)!==h){ls.set('mm.vday',h);reg({tipo:'visita',ev:new URLSearchParams(location.search).get('o')==='qr'?'abrió (QR)':'abrió',inst:standalone(),pant:innerWidth+'x'+innerHeight})}})();
 addEventListener('appinstalled',()=>reg({tipo:'visita',ev:'instaló',inst:true,pant:innerWidth+'x'+innerHeight}));
@@ -685,7 +695,7 @@ $('#waOtra').addEventListener('click',e=>{if(!items().length){e.preventDefault()
 let ultimoLink='';
 function terminar(){if(!waPending)return;rifaBoleto(PID);PID=null;ls.set('mm.pid',null);
   const it=items();if(it.length)ls.set('mm.last',{cart:Object.fromEntries(it.map(({id,c})=>[id,c])),at:Date.now()});
-  cart={};editDat=false;vacArm=false;clearTimeout(vacT);saveCart();datos();setWaPending(false);openSlip(false);
+  cart={};PIDE=[];ls.set('mm.pide',PIDE);editDat=false;vacArm=false;clearTimeout(vacT);saveCart();datos();setWaPending(false);openSlip(false);
   sec='Todo';$('#q').value='';chips();list();scrollTo({top:0});
   $('#exAgain').hidden=true;ovr('#exito',true)}
 function rifaBoleto(id){const e=$('#exRifa');if(!e)return;e.hidden=!(rifa()&&id);e.textContent=`🎟️ Tu boleto para la rifa del 23 de dic.: ${id||''}. Participa si el pedido se entrega.`}
@@ -707,7 +717,7 @@ function ovr(id,on){const o=$(id);if(on){if(o.hidden)lastF=document.activeElemen
 function guia(on){ovr('#guia',on)}
 function conf(on){if(on){const it=items(),t=tot(it),pg=$('#pago').value,c=Number($('#cambio').value),r=$('#ref').value.trim();
     const row=(a,b,cl='')=>`<div class="${cl}"><span>${a}</span><span>${b}</span></div>`;
-    $('#confRs').innerHTML=row('Productos',`${it.length} ${it.length===1?'producto':'productos'}`)+row('Subtotal',cs(t.sub))+row('Envío',t.env||!lanza()?cs(t.env):'Gratis 🎉')
+    $('#confRs').innerHTML=row('Productos',`${it.length} ${it.length===1?'producto':'productos'}`)+(PIDE.length?row('Por confirmar',PIDE.map(esc).join('<br>')):'')+row('Subtotal',cs(t.sub))+row('Envío',t.env||!lanza()?cs(t.env):'Gratis 🎉')
       +row('Entregar a',`${esc($('#nom').value.trim())}<br>${esc($('#dir').value.trim())}<br>${esc(zone)}${r?`<br>Ref.: ${esc(r)}`:''}`)+row('Ubicación',LOC?'✅ Incluida en el mensaje':'Se la mandas por WhatsApp')+row('Cuándo',esc($('#hora').value))
       +row('Pago',esc(pg)+(c?` (paga con ${cs(c)})`:'')+(pg==='Transferencia'&&BANCO?`<br><small>${esc(BANCO)}</small>`:''))+row(t.aprox?'Total aprox.':'Total',cs(t.total),'big');
     $('#confGo').href=orderLink()}
