@@ -35,6 +35,8 @@ button:disabled{opacity:.5}
 .msg.ok{background:#e3f3e8;color:var(--ok)}.msg.no{background:#fbe5e3;color:var(--bad)}
 .marca{background:#0a0a0a;border-radius:16px;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.marca img{height:64px;width:auto;display:block}.marca span{color:#ffa000;font-weight:900;font-size:20px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.motivoF{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;justify-content:center;z-index:50;padding:12px}
+.motivoC{width:100%;max-width:460px;display:flex;flex-direction:column;gap:8px;margin:0}.motivoC button{width:100%}
 </style>
 </head>
 <body>
@@ -136,12 +138,21 @@ document.addEventListener('click',async ev=>{const b=ev.target.closest('button')
   if(b.id==='recargar'){aviso('');cargar();return}
   if(b.id==='avisosB'){activarAvisos();return}
   if(b.dataset.est){const id=b.dataset.manual?$('#num').value.trim():b.dataset.id;if(!id){aviso('Escribí el número del pedido.',false);return}
-    if(b.dataset.est==='Cancelado'&&armado!==b){armado=b;const t=b.textContent;b.textContent='¿Seguro? Tocá otra vez';setTimeout(()=>{if(armado===b){armado=null;b.textContent=t}},4000);return}
+    let motivo='';
+    if(b.dataset.est==='Cancelado'){motivo=await pedirMotivo(id);if(!motivo)return}
     armado=null;document.querySelectorAll('button[data-est]').forEach(x=>x.disabled=true);
-    try{const j=await api({accion:'marcar',id,estado:b.dataset.est});aviso(j.msg,j.ok);if(j.ok){$('#num').value='';}cargar()}
+    try{const j=await api({accion:'marcar',id,estado:b.dataset.est,motivo});aviso(j.msg,j.ok);if(j.ok){$('#num').value='';}cargar()}
     catch(err){aviso('No se pudo guardar. Revisá el internet e intentá otra vez.',false)}
     finally{document.querySelectorAll('button[data-est]').forEach(x=>x.disabled=false)}}
 });
+/* Motivo de cancelación: aparece al tocar Cancelado; elegir el motivo confirma */
+function pedirMotivo(id){return new Promise(res=>{const f=document.createElement('div');f.className='motivoF';
+  const c=document.createElement('div');c.className='card motivoC';const h=document.createElement('b');h.textContent='¿Por qué se cancela el pedido '+id+'?';c.append(h);
+  const fin=v=>{f.remove();res(v)};
+  ['No contestó','No tenía dinero','Dirección equivocada','No había el producto','El cliente ya no lo quiso','Otro'].forEach(m=>{const x=document.createElement('button');x.type='button';x.className='no';x.textContent=m;
+    x.addEventListener('click',()=>{if(m==='Otro'){const t=(prompt('Escribí el motivo')||'').trim();if(!t)return;fin('Otro: '+t.slice(0,80))}else fin(m)});c.append(x)});
+  const v=document.createElement('button');v.type='button';v.className='sec';v.textContent='← Volver (no cancelar)';v.addEventListener('click',()=>fin(''));c.append(v);
+  f.addEventListener('click',e=>{if(e.target===f)fin('')});f.append(c);document.body.append(f)})}
 ver();
 /* Instalar como app */
 const enApp=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
