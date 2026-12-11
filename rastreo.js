@@ -29,7 +29,13 @@
 .trk .tB{display:flex;gap:8px;flex-wrap:wrap}
 .trk .tB a,.trk .tB button{flex:1 1 130px;min-height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:800;text-decoration:none;font-size:14px;padding:0 10px}
 .trk .tB a{background:var(--o);color:#111}
-.trk .tB button{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}`;
+.trk .tB button{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+.trk .tC{margin:10px 0 0;padding:10px;border-radius:12px;background:light-dark(#fdeceb,#3a1f1f)}
+.trk .tC label{display:block;font-weight:800;margin:0 0 6px}
+.trk .tC select{width:100%;min-height:44px;margin:0 0 8px}
+.trk [hidden]{display:none!important}
+.trk .tC a{display:flex;align-items:center;justify-content:center;text-align:center;padding:4px 10px;min-height:44px;border-radius:12px;background:var(--r);color:#fff;font-weight:800;text-decoration:none}
+.trk .tX{display:block;margin:8px auto 0;background:transparent;color:var(--r);font-weight:800;text-decoration:underline;min-height:40px;box-shadow:none}`;
   document.head.appendChild(css);
 
   const box = document.createElement('section');
@@ -37,7 +43,7 @@
   const ancla = document.querySelector('#rep');
   if (ancla) ancla.before(box); else return;
 
-  let est = {}, timer = null, ultima = 0;
+  let est = {}, timer = null, ultima = 0, formAbierto = false;
 
   // Pedido activo: el más reciente de las últimas 36 h que el cliente no ocultó
   function activo() {
@@ -77,6 +83,7 @@
   }
 
   function pintar() {
+    if (formAbierto) { clearTimeout(timer); timer = setTimeout(actualizar, 60000); return; } // no cerrar el formulario mientras lo llenan
     const p = activo();
     if (!p) { box.hidden = true; box.innerHTML = ''; return; }
     const d = est[p.id];
@@ -94,7 +101,29 @@
       <div class="tL"><span>Recibido</span><span>En camino</span><span>Entregado</span></div>`}
       ${hist.length ? `<p class="tH">${esc(hist.join(' · '))}</p>` : ''}
       ${!d && !can ? '<p class="tH">Te avisamos por WhatsApp cuando cambie.</p>' : ''}
-      <div class="tB"><a href="${esc(wa)}" target="_blank" rel="noopener">💬 Preguntar por WhatsApp</a><button type="button" id="trkOcultar">${fin || can ? 'Listo, ocultar' : 'Ocultar'}</button></div>`;
+      <div class="tB"><a href="${esc(wa)}" target="_blank" rel="noopener">💬 Preguntar por WhatsApp</a><button type="button" id="trkOcultar">${fin || can ? 'Listo, ocultar' : 'Ocultar'}</button></div>
+      ${fin || can ? '' : p.pidioCancelar ? '<p class="tH" style="margin-top:10px">❌ Pediste cancelar este pedido. Te confirmamos por WhatsApp.</p>' : '<button type="button" class="tX" id="trkCancelar">Cancelar mi pedido</button><div class="tC" id="trkCForm" hidden></div>'}`;
+    const bc = box.querySelector('#trkCancelar');
+    if (bc) bc.addEventListener('click', () => {
+      const f = box.querySelector('#trkCForm'); bc.hidden = true; f.hidden = false; formAbierto = true;
+      const enCamino = k >= PASOS.indexOf('En camino');
+      f.innerHTML = `${enCamino ? '<p class="tH" style="margin:0 0 8px">🛵 Tu pedido ya va en camino: avisanos ya para ver si se puede cancelar.</p>' : ''}
+        <label for="trkMot">¿Por qué lo cancelás?</label>
+        <select id="trkMot"><option>Me equivoqué de productos</option><option>Ya no lo necesito</option><option>Está tardando mucho</option><option>Lo voy a pedir de nuevo</option><option>Otro motivo</option></select>
+        <a id="trkCEnviar" href="#" target="_blank" rel="noopener">❌ Enviar cancelación por WhatsApp</a>
+        <button type="button" class="tX" id="trkCNo">No, mantener mi pedido</button>`;
+      const env = f.querySelector('#trkCEnviar');
+      const armar = () => { env.href = (window.MiMarketCore && window.MiMarketCore.whatsapp) ? window.MiMarketCore.whatsapp(`❌ Quiero CANCELAR mi pedido ${p.id}.\nMotivo: ${f.querySelector('#trkMot').value}`) : '#'; };
+      armar(); f.querySelector('#trkMot').addEventListener('change', armar);
+      env.addEventListener('click', () => {
+        armar();
+        const mis = ls.get('mm.mis', []) || []; const m = mis.find(x => x.id === p.id); if (m) m.pidioCancelar = true; ls.set('mm.mis', mis);
+        try { window.MiMarketCore && window.MiMarketCore.embudo('pidió cancelar su pedido'); } catch (e) {}
+        formAbierto = false; setTimeout(pintar, 300);
+      });
+      f.querySelector('#trkCNo').addEventListener('click', () => { f.hidden = true; bc.hidden = false; formAbierto = false; });
+      f.querySelector('#trkMot').focus();
+    });
     box.querySelector('#trkOcultar').addEventListener('click', () => {
       const mis = ls.get('mm.mis', []) || [];
       const m = mis.find(x => x.id === p.id); if (m) m.oculto = true; ls.set('mm.mis', mis); pintar();
