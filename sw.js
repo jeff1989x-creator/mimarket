@@ -1,6 +1,6 @@
 // Pedidos MiMarket valida el catálogo al abrir y guarda una copia para cuando se pierde la conexión.
-const CACHE = 'mimarket-202612111320';
-const BASE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './destacados.css', './destacados.js', './alternativas.css', './alternativas.js', './lista.js', './rastreo.js', './img/catalogo/fotos.json'];
+const CACHE = 'mimarket-202612111330';
+const BASE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './destacados.css', './destacados.js', './alternativas.css', './alternativas.js', './lista.js', './rastreo.js', './img/catalogo/fotos.json', './entregas.html', './entregas.webmanifest'];
 
 self.addEventListener('install', event => {
   const files = BASE.map(file => new Request(new URL(file, self.registration.scope), { cache: 'reload' }));
@@ -34,6 +34,8 @@ self.addEventListener('fetch', event => {
     const cache = await caches.open(CACHE);
     const cached = await cache.match(request);
     if (cached || !navigation) return cached || Response.error();
+    // Entregas nunca debe abrir la tienda de clientes: sin señal, muestra su propia copia
+    if (new URL(request.url).pathname.includes('entregas')) return (await cache.match('./entregas.html')) || Response.error();
     return (await cache.match('./')) || (await cache.match('./index.html')) || Response.error();
   }));
 });
