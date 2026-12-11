@@ -88,7 +88,7 @@
   /* ---------- Pantalla ---------- */
   const css = document.createElement('style');
   css.textContent = `
-.acc{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.acc{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
 .acc button,.acc a{flex:1 1 140px;min-height:48px;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:14px;font-weight:800;text-decoration:none;font-size:15px;padding:0 12px}
 .acc .l1{background:var(--o);color:#111}
 .acc .l2{background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
@@ -249,7 +249,8 @@
   const acc = document.createElement('div');
   acc.className = 'acc'; acc.id = 'accesos';
   acc.innerHTML = `<button type="button" class="l1" id="accLista">📝 Mandar mi lista</button><a class="l2" id="accWa" href="#" target="_blank" rel="noopener">💬 Pedir por WhatsApp</a>`;
-  const ancla = document.querySelector('#rep');
+  // Debajo del buscador: primero buscar, después las otras formas de pedir
+  const ancla = document.querySelector('.sbox') || document.querySelector('#rep');
   if (ancla) ancla.after(acc);
   acc.querySelector('#accLista').addEventListener('click', () => abrir(''));
   acc.querySelector('#accWa').addEventListener('click', e => {
