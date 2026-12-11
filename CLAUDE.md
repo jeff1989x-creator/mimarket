@@ -16,3 +16,12 @@ Al terminar, comprobar que los dos catálogos tienen los mismos ids. Si falta un
 - Solo productos con existencia en Facil POS. No agregar medicamentos que necesitan receta (antibióticos, inyectables, presión, prednisona, Tramadol, Viagra) salvo que el dueño lo pida.
 - Después de cambiar `index.html`, cambiar la versión de `CACHE` en `sw.js` para que los teléfonos descarguen la versión nueva.
 - No quitar el registro de pedidos (`REG`, `regPedido`): es lo que alimenta el panel y la página de Entregas.
+
+## Versión 2.0 (11 dic. 2026)
+
+- Buscador: `buscar()` en `index.html` (palabras vacías, tamaños «3 litros = 3 L», sinónimos por prefijo, resultados parecidos). La lista de resultados y la lista inteligente usan la misma función.
+- Lista de compras inteligente: `lista.js` (escribir o dictar la lista, foto por WhatsApp). Usa `window.MiMarketCore`; no inventa productos: lo que no encuentra va «por confirmar».
+- Embudo: la función `embudo()` anota cada paso una vez por visita en la pestaña Visitas con Tipo «paso: …» (no cambia el conteo de visitantes del panel).
+- La app busca versión nueva leyendo `sw.js`, no la página entera: siempre cambiar `CACHE` al publicar.
+- `actualizar.py` está desactualizado frente a `index.html`: no usarlo sin revisarlo.
+- Volver atrás: la rama `respaldo-antes-v2` tiene la versión anterior (ver RESTAURAR.md).

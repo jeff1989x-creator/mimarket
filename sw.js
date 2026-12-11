@@ -1,6 +1,6 @@
 // Pedidos MiMarket valida el catálogo al abrir y guarda una copia para cuando se pierde la conexión.
-const CACHE = 'mimarket-202612110925';
-const BASE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './destacados.css', './destacados.js', './alternativas.css', './alternativas.js', './img/catalogo/fotos.json'];
+const CACHE = 'mimarket-202612111022';
+const BASE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './destacados.css', './destacados.js', './alternativas.css', './alternativas.js', './lista.js', './img/catalogo/fotos.json'];
 
 self.addEventListener('install', event => {
   const files = BASE.map(file => new Request(new URL(file, self.registration.scope), { cache: 'reload' }));
