@@ -79,8 +79,6 @@ button:disabled{opacity:.5}
 </main>
 <script>
 const REG='https://script.google.com/macros/s/AKfycbx1zCv8SVvGgzkpECDTfpvR2e93NxctDYnV7Jwh6imP9mYOAfEcHq25n0G_sr8lBWCNug/exec';
-/* Avance «Salgo con el pedido»: proyecto Apps Script aparte (Avance MiMarket). Vacío = botón escondido. */
-const AVANCE='';
 const $=s=>document.querySelector(s);
 const ls={get:k=>{try{return localStorage.getItem(k)||''}catch(e){return ''}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
 const cs=n=>'C$ '+Number(n||0).toLocaleString('es-NI',{maximumFractionDigits:2});
@@ -110,8 +108,9 @@ async function cargar(silencio){
       const e=document.createElement('span');e.textContent=min<60?`hace ${min} min`:`hace ${Math.floor(min/60)} h ${min%60} min`;if(min>45)e.className='tarde';s.append(e);
       const pr=document.createElement('div');pr.className='prod';pr.textContent=p.productos;
       const row=document.createElement('div');row.className='row';
-      if(AVANCE){const sb=document.createElement('button');sb.type='button';sb.className='sal';sb.dataset.salgo=p.id;
-        const ya=ls.get('ent.salio.'+p.id);sb.textContent=ya?'🛵 En camino ✓':'🛵 Salgo con el pedido';sb.disabled=!!ya;row.append(sb)}
+      /* Avance que ve el cliente: el mismo registro marca «En camino» sin cambiar el estado del pedido */
+      {const sb=document.createElement('button');sb.type='button';sb.className='sal';sb.dataset.salgo=p.id;
+        const ya=p.avance==='En camino';sb.textContent=ya?'🛵 En camino ✓':'🛵 Salgo con el pedido';sb.disabled=ya;row.append(sb)}
       [['✓ Entregado','Entregado','ok'],['✕ Cancelado','Cancelado','no']].forEach(([t,est,cl])=>{const b=document.createElement('button');b.type='button';b.className=cl;b.textContent=t;b.dataset.est=est;b.dataset.id=p.id;row.append(b)});
       c.append(h,s,pr,row);l.append(c)}
   }catch(err){if(!silencio){l.textContent='';aviso('No hay conexión con el registro. Revisá el internet e intentá otra vez.',false)}}}
@@ -144,9 +143,8 @@ document.addEventListener('click',async ev=>{const b=ev.target.closest('button')
   if(b.id==='recargar'){aviso('');cargar();return}
   if(b.id==='avisosB'){activarAvisos();return}
   if(b.dataset.salgo){const id=b.dataset.salgo;b.disabled=true;const t=b.textContent;b.textContent='Avisando…';
-    try{const u=new URL(AVANCE);Object.entries({accion:'avance',estado:'En camino',id,pin:ls.get('ent.pin')}).forEach(([k,v])=>u.searchParams.set(k,v));
-      const j=await (await fetch(u,{redirect:'follow'})).json();aviso(j.msg,j.ok);
-      if(j.ok){ls.set('ent.salio.'+id,'1');b.textContent='🛵 En camino ✓'}else{b.textContent=t;b.disabled=false}}
+    try{const j=await api({accion:'avance',estado:'En camino',id});aviso(j.msg,j.ok);
+      if(j.ok){b.textContent='🛵 En camino ✓'}else{b.textContent=t;b.disabled=false}}
     catch(err){aviso('No se pudo avisar. Revisá el internet e intentá otra vez.',false);b.textContent=t;b.disabled=false}
     return}
   if(b.dataset.est){const id=b.dataset.manual?$('#num').value.trim():b.dataset.id;if(!id){aviso('Escribí el número del pedido.',false);return}
