@@ -319,6 +319,7 @@ details.seg summary{cursor:pointer;font-weight:800;list-style:none}details.seg s
 </div></div>
 <script src="alternativas.js"></script>
 <script src="lista.js" defer></script>
+<script src="rastreo.js" defer></script>
 <script>
 {
 const WA='50588627054';
@@ -690,7 +691,10 @@ function regPedido(){const it=items(),t=tot(it);
   const id=pid();ls.set('mm.pidReg',id);ls.set('mm.pidSig',firma);
   reg({tipo:'pedido',id,nom:$('#nom').value.trim(),tel:($('#tel')||{value:''}).value.trim(),dir:$('#dir').value.trim(),ref:$('#ref').value.trim(),barrio:zone||'',
     ubi:LOC?`https://maps.google.com/?q=${LOC.lat},${LOC.lng}`:'',pago:$('#pago').value,nota:$('#nota').value.trim(),sub:t.sub,env:t.env,tot:t.total,
-    pide:PIDE.slice(),items:[...it.map(i=>({id:i.id,n:i.n,s:i.s||'',c:i.c,p:i.p,lt:Math.round(lt(i)*100)/100})),...PIDE.map(x=>({id:'consulta',n:'🙋 POR CONFIRMAR: '+x,s:'Por confirmar',c:1,p:0,lt:0}))]})}
+    pide:PIDE.slice(),items:[...it.map(i=>({id:i.id,n:i.n,s:i.s||'',c:i.c,p:i.p,lt:Math.round(lt(i)*100)/100})),...PIDE.map(x=>({id:'consulta',n:'🙋 POR CONFIRMAR: '+x,s:'Por confirmar',c:1,p:0,lt:0}))]});
+  /* Rastreo: el teléfono recuerda solo el número de sus pedidos */
+  const mis=(ls.get('mm.mis',[])||[]).filter(x=>x&&x.id&&x.id!==id&&Date.now()-x.at<14*864e5);mis.push({id,at:Date.now(),total:t.total});ls.set('mm.mis',mis.slice(-5));
+  try{dispatchEvent(new Event('mm:pedido'))}catch(e){}}
 const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 /* Embudo de compra: cada paso se anota una sola vez por visita, sin datos personales */
 function embudo(ev){try{const k='mm.emb.'+ev;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}
