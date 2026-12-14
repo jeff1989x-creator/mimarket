@@ -26,3 +26,10 @@ Al terminar, comprobar que los dos catálogos tienen los mismos ids. Si falta un
 - `actualizar.py` está desactualizado frente a `index.html`: no usarlo sin revisarlo.
 - Volver atrás: la rama `respaldo-antes-v2` tiene la versión anterior (ver RESTAURAR.md).
 - Rastreo del cliente: `rastreo.js`. El teléfono guarda sus números de pedido (`mm.mis`); el estado sale de la pestaña pública `seguimiento` de la hoja de precios (fórmula IMPORTRANGE de la hoja privada: solo pedido, fecha, estado, seguimiento e historial, sin datos personales). El avance (Confirmado, En preparación, Listo, En camino) se guarda en las columnas W (Seguimiento) y X (Historial de estados) de la hoja de pedidos; la columna R (Estado) sigue siendo solo Entregado/Cancelado. Se marca desde el panel o desde Entregas con «🛵 Salgo con el pedido», que usa la acción `avance` del mismo Apps Script del registro (versión 5 de la implementación, mismo enlace /exec). No hay un Apps Script aparte.
+
+## Mantenimiento 14 dic. 2026
+- Al abrir «¿Todo bien con tu pedido?» la app vuelve a leer la hoja de precios (si la última lectura tiene más de 1 min) y muestra «⚠️ Cambiaron precios de tu pedido» si un producto del carrito cambió de precio o se agotó. El botón espera hasta 8 s mientras revisa.
+- «Sí, enviar» ignora un segundo toque durante 5 s. El servidor debe rechazar números de pedido repetidos: `apps-script/Guardia.gs` (se instala a mano en el Apps Script de la hoja privada; instrucciones dentro del archivo).
+- Teléfono: sigue opcional, se recuerda como nombre y dirección; si se escribe se valida (`telNI`) y se guarda +505XXXXXXXX.
+- Respaldo de la versión anterior: rama `respaldo-antes-2026-12-14`.
+- Hoja privada: pestaña «Inconsistencias» (fórmula sobre «Inventario», productos en 0 o negativos) y columna Y «Conciliación» de Pedidos (MM-MDPTQ4 fila 46 = duplicado técnico).
