@@ -197,6 +197,7 @@ details.seg summary{cursor:pointer;font-weight:800;list-style:none}details.seg s
 .cats::-webkit-scrollbar{display:none}
 .cats button{flex:0 0 86px;scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;min-height:86px;padding:9px 4px;background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 2px var(--line);border-radius:14px;font-size:12px;font-weight:800;line-height:1.1;text-align:center}
 .cats button span{font-size:28px;line-height:1}
+.send.wait{opacity:.55;pointer-events:none}.send.wait::after{content:' · revisando precios…';font-weight:600}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#111111">
@@ -265,7 +266,7 @@ details.seg summary{cursor:pointer;font-weight:800;list-style:none}details.seg s
       <label for="nom">Nombre</label><input id="nom" autocomplete="name">
       <label for="dir">Dirección</label><textarea id="dir" rows="2" placeholder="Ej.: De la iglesia 2 c. al lago, casa verde"></textarea>
       <label for="ref">Punto de referencia</label><input id="ref" placeholder="Opcional. Ej.: portón negro, frente al parque">
-      <label for="tel">Teléfono</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="Opcional. Ej.: 8888 8888">
+      <label for="tel">Teléfono</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="Para avisarte de tu entrega. Ej.: 8888 8888">
       <p class="note" style="margin:6px 0 0">🔒 Guardamos tus datos solo para atender tus pedidos.</p>
       <p class="mini">Guardamos tus datos solo en este teléfono para tu próximo pedido.</p>
       </div>
@@ -463,7 +464,7 @@ const tamanos=t=>t.replace(/½/g,'0.5').replace(/(\d),(\d)/g,'$1.$2').replace(UN
 for(const p of P){let t=norm(p.n+' '+p.pn+' '+p.s+' '+(TAGS[p.s]||''));for(const[r,x]of EXTRA)if(r.test(norm(p.n)))t+=' '+x;p.k=t.split(/[^a-z0-9%ñ]+/).filter(Boolean).map(stem);
   p.sz=(tamanos(norm(p.n+' '+p.pn)).match(/\b\d+(?:\.\d+)?(?:ml|kg|lb|oz|l|g)\b/g)||[]);p.nn=norm(p.n)}
 /* Búsqueda tolerante: sinónimos de la zona y errores de escritura (cuake → quaker, fideos → espagueti) */
-const SYN={fideo:'espagueti codito lengua',tallarin:'espagueti',cocacola:'coca',pepsicola:'pepsi',bigcola:'big',spaguetti:'espagueti',espaguetis:'espagueti',macarron:'codito',cuake:'quaker',cuaker:'quaker',kuaker:'quaker',gaseosa:'refresco cola',soda:'refresco cola',fresco:'refresco jugo',birra:'cerveza',chela:'cerveza',gallo:'pollo',jabon:'jabon detergente',lejia:'cloro',lavandina:'cloro',confite:'dulce caramelo',chicle:'chicle chiclet',chiclet:'chicle',papel:'papel higienico',confort:'papel higienico',toalla:'toalla',pampers:'panal',panal:'panal',pastilla:'pastilla tableta',medicina:'farmacia',gripe:'antigripal gripe tos',tos:'tos jarabe',diarrea:'suero antidiarreico',crema:'crema',mantequilla:'margarina mantequilla',maseca:'harina maiz',refresco:'refresco cola',consume:'consome',consomme:'consome',caldo:'consome',sazonador:'consome',guineo:'banano',chancho:'cerdo',puerco:'cerdo',gallina:'pollo',candela:'veladora',cerillo:'fosforo',cerilla:'fosforo',champu:'shampoo',champoo:'shampoo',chanpu:'shampoo',energetica:'energizante',energetico:'energizante',suero:'suero',cigarrillo:'cigarro',puro:'cigarro',guaro:'ron aguardiente licor',cususa:'aguardiente',trago:'ron licor',dentifrico:'pasta dental',diente:'dental',cepillo:'cepillo',rasuradora:'afeitar gillette',navaja:'afeitar',toallita:'toallita',tampon:'toalla sanitaria',kotex:'kotex toalla sanitaria',femenina:'toalla sanitaria',polvo:'detergente polvo',suavizante:'suavizante',basura:'basura',bolsa:'bolsa',hielo:'hielo',tortilla:'tortilla masa',pinol:'pinol pinolillo',cafe:'cafe',azucar:'azucar',huevo:'huevo',leche:'leche',agua:'agua',yogur:'yogurt',yogurth:'yogurt',queque:'queque pastel',sandwich:'pan sandwich',bimbo:'bimbo',mayonesa:'mayonesa',salsa:'salsa',ketchup:'ketchup salsa tomate',catsup:'ketchup'}
+const SYN={kep:'ketchup',kepc:'ketchup',kepchup:'ketchup',kechup:'ketchup',ketchu:'ketchup',catsup:'ketchup',kesup:'ketchup',fideo:'espagueti codito lengua',tallarin:'espagueti',cocacola:'coca',pepsicola:'pepsi',bigcola:'big',spaguetti:'espagueti',espaguetis:'espagueti',macarron:'codito',cuake:'quaker',cuaker:'quaker',kuaker:'quaker',gaseosa:'refresco cola',soda:'refresco cola',fresco:'refresco jugo',birra:'cerveza',chela:'cerveza',gallo:'pollo',jabon:'jabon detergente',lejia:'cloro',lavandina:'cloro',confite:'dulce caramelo',chicle:'chicle chiclet',chiclet:'chicle',papel:'papel higienico',confort:'papel higienico',toalla:'toalla',pampers:'panal',panal:'panal',pastilla:'pastilla tableta',medicina:'farmacia',gripe:'antigripal gripe tos',tos:'tos jarabe',diarrea:'suero antidiarreico',crema:'crema',mantequilla:'margarina mantequilla',maseca:'harina maiz',refresco:'refresco cola',consume:'consome',consomme:'consome',caldo:'consome',sazonador:'consome',guineo:'banano',chancho:'cerdo',puerco:'cerdo',gallina:'pollo',candela:'veladora',cerillo:'fosforo',cerilla:'fosforo',champu:'shampoo',champoo:'shampoo',chanpu:'shampoo',energetica:'energizante',energetico:'energizante',suero:'suero',cigarrillo:'cigarro',puro:'cigarro',guaro:'ron aguardiente licor',cususa:'aguardiente',trago:'ron licor',dentifrico:'pasta dental',diente:'dental',cepillo:'cepillo',rasuradora:'afeitar gillette',navaja:'afeitar',toallita:'toallita',tampon:'toalla sanitaria',kotex:'kotex toalla sanitaria',femenina:'toalla sanitaria',polvo:'detergente polvo',suavizante:'suavizante',basura:'basura',bolsa:'bolsa',hielo:'hielo',tortilla:'tortilla masa',pinol:'pinol pinolillo',cafe:'cafe',azucar:'azucar',huevo:'huevo',leche:'leche',agua:'agua',yogur:'yogurt',yogurth:'yogurt',queque:'queque pastel',sandwich:'pan sandwich',bimbo:'bimbo',mayonesa:'mayonesa',salsa:'salsa',ketchup:'ketchup salsa tomate',catsup:'ketchup'}
 /* Palabras que no describen el producto: «una libra de crema» busca «crema» */
 const STOP=new Set('de del la las el los lo y e o u con para por en al a mi me un una uno unos unas quiero necesito ocupo dame deme regaleme mandeme manden tiene tienen hay favor porfa porfavor busco quisiera kiero'.split(' '));
 /* Envases y unidades: ayudan a ordenar pero no son obligatorios */
@@ -494,6 +495,7 @@ const DESTS=new Set(DEST);
 function puntaje(p,hard,soft){const nw=p.nn.split(/[^a-z0-9%ñ]+/).map(stem);
   let s=hard.reduce((a,q)=>a+(nw.some(w=>w.startsWith(q))?3:p.nn.includes(q)?1:alts(q).some(x=>nw.some(w=>w.startsWith(x)))?2:0),0);
   for(const q of soft){if(p.sz.includes(q))s+=4;else if(/^\d/.test(q)){const n=q.match(/^[\d.]+/)[0];if(nw.includes(n))s+=2}else if(nw.some(w=>w.startsWith(q)))s+=1}
+  if(hard.length>1&&alts(hard[0]).some(x=>nw.some(w=>w.startsWith(x))))s+=1.5;
   if(DESTS.has(p.id))s+=0.5;if(fav.includes(p.id))s+=0.3;return s}
 /* buscar(texto): exacto = todas las palabras del producto coinciden; si no, los más parecidos */
 function buscar(raw,pool=P){const {hard,soft}=qtoks(raw);if(!hard.length&&!soft.length)return {exacto:true,l:[],hard,soft};
@@ -645,7 +647,10 @@ function problem(){const it=items();if(!WA)return'El número de WhatsApp de la t
   if(!PIDE.length&&tot(it).sub<MINIMO)return`El pedido mínimo es ${cs(MINIMO)}.`;
   if(zone===OTRA_ZONA)return'Consultá cobertura por WhatsApp antes de enviar el pedido.';
   if(!zoneKnown())return'Elegí tu barrio de entrega.';
-  if(!$('#nom').value.trim())return'Escribe tu nombre.';if(!$('#dir').value.trim())return'Escribe tu dirección.';return''}
+  if(!$('#nom').value.trim())return'Escribe tu nombre.';if(!$('#dir').value.trim())return'Escribe tu dirección.';
+  if(telNI($('#tel').value)===false)return'Revisá tu teléfono: son 8 números, por ejemplo 8888 8888.';return''}
+/* Teléfono de Nicaragua: 8 dígitos que empiezan con 2, 5, 7 u 8 (acepta +505). Vacío = null (es opcional) */
+function telNI(v){const d=String(v||'').replace(/\D/g,'').replace(/^505(?=\d{8}$)/,'');if(!d)return null;return /^[2578]\d{7}$/.test(d)?'+505'+d:false}
 const orderLink=()=>'https://wa.me/'+WA+'?text='+encodeURIComponent(msg());
 function link(){const pr=problem(),a=$('#send');a.setAttribute('aria-disabled',pr?'true':'false');a.href=pr?'#':orderLink()}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
@@ -709,7 +714,7 @@ function regPedido(){const it=items(),t=tot(it);
   const yaReg=ls.get('mm.pidReg',null)||REG_ID,yaSig=ls.get('mm.pidSig',null)||REG_SIG;
   if(yaReg===pid()){if(yaSig===firma)return;PID=null;ls.set('mm.pid',null)}
   const id=pid();ls.set('mm.pidReg',id);ls.set('mm.pidSig',firma);REG_ID=id;REG_SIG=firma;
-  reg({tipo:'pedido',id,nom:$('#nom').value.trim(),tel:($('#tel')||{value:''}).value.trim(),dir:$('#dir').value.trim(),ref:$('#ref').value.trim(),barrio:zone||'',
+  reg({tipo:'pedido',id,nom:$('#nom').value.trim(),tel:telNI($('#tel').value)||($('#tel')||{value:''}).value.trim(),dir:$('#dir').value.trim(),ref:$('#ref').value.trim(),barrio:zone||'',
     ubi:LOC?`https://maps.google.com/?q=${LOC.lat},${LOC.lng}`:'',pago:$('#pago').value,nota:$('#nota').value.trim(),sub:t.sub,env:t.env,tot:t.total,
     pide:PIDE.slice(),items:[...it.map(i=>({id:i.id,n:i.n,s:i.s||'',c:i.c,p:i.p,lt:Math.round(lt(i)*100)/100})),...PIDE.map(x=>({id:'consulta',n:'🙋 POR CONFIRMAR: '+x,s:'Por confirmar',c:1,p:0,lt:0}))]});
   /* Rastreo: el teléfono recuerda solo el número de sus pedidos */
@@ -738,7 +743,10 @@ $('#sugEnv').addEventListener('click',e=>{const txt=$('#sugTxt').value.trim();
   if(txt.length<3){e.preventDefault();$('#sugMsg').textContent='Escribe tu mensaje primero.';$('#sugTxt').focus();return}
   e.currentTarget.href=sugLink();reg({tipo:'sugerencia',clase:sugTipo(),texto:txt,nom:$('#nom').value.trim()});
   setTimeout(()=>{$('#sugTxt').value='';ovr('#sug',false);toast('¡Gracias! Recibimos tu mensaje 💛')},400)});
+let ultimoGo=0;
 $('#confGo').addEventListener('click',e=>{
+  if(Date.now()-ultimoGo<5000){e.preventDefault();return}
+  if(precioPend){e.preventDefault();return}
   if(problem()){
     e.preventDefault();
     conf(false);
@@ -750,7 +758,7 @@ $('#confGo').addEventListener('click',e=>{
     conf(true);
     return;
   }
-  ultimoLink=orderLink();
+  ultimoGo=Date.now();ultimoLink=orderLink();
   regPedido();
   setWaPending(true);
   conf(false);
@@ -761,7 +769,7 @@ $('#waSi').addEventListener('click',()=>{reg({tipo:'estado',id:pid(),estado:'Env
 $('#waNo').addEventListener('click',()=>{ovr('#waAb',false);setWaPending(false)});
 $('#waOtra').addEventListener('click',e=>{if(!items().length){e.preventDefault()}});
 let ultimoLink='';
-function terminar(){if(!waPending)return;rifaBoleto(PID);PID=null;ls.set('mm.pid',null);
+function terminar(){if(!waPending)return;AVISO=[];rifaBoleto(PID);PID=null;ls.set('mm.pid',null);
   const it=items();if(it.length)ls.set('mm.last',{cart:Object.fromEntries(it.map(({id,c})=>[id,c])),at:Date.now()});
   cart={};PIDE=[];ls.set('mm.pide',PIDE);editDat=false;vacArm=false;clearTimeout(vacT);saveCart();datos();setWaPending(false);openSlip(false);
   sec='Todo';$('#q').value='';chips();list();scrollTo({top:0});
@@ -785,11 +793,12 @@ $('#waDone').addEventListener('click',()=>{
 let lastF=null;
 function ovr(id,on){const o=$(id);if(on){if(o.hidden)lastF=document.activeElement;o.hidden=false;setTimeout(()=>{if(!o.hidden)o.querySelector('a,button').focus()},50)}else if(!o.hidden){o.hidden=true;lastF?.focus?.()}}
 function guia(on){ovr('#guia',on)}
-function conf(on){if(on){embudo('inició confirmación');const it=items(),t=tot(it),pg=$('#pago').value,c=Number($('#cambio').value),r=$('#ref').value.trim();
+function conf(on){if(on&&$('#conf').hidden&&!hojaBusy&&Date.now()-HOJA_AT>60000&&navigator.onLine!==false){precioPend=true;$('#confGo').classList.add('wait');setTimeout(revisarHoja,0);setTimeout(()=>{if(precioPend){precioPend=false;$('#confGo').classList.remove('wait')}},8000)}
+  if(on){embudo('inició confirmación');const it=items(),t=tot(it),pg=$('#pago').value,c=Number($('#cambio').value),r=$('#ref').value.trim();
     const row=(a,b,cl='')=>`<div class="${cl}"><span>${a}</span><span>${b}</span></div>`;
-    $('#confRs').innerHTML=row('Productos',`${it.length} ${it.length===1?'producto':'productos'}`)+(PIDE.length?row('Por confirmar',PIDE.map(esc).join('<br>')):'')+row('Subtotal',cs(t.sub))+row('Envío',t.env||!lanza()?cs(t.env):'Gratis 🎉')
+    $('#confRs').innerHTML=(AVISO.length?`<div class="msg" role="alert"><b>⚠️ Cambiaron precios de tu pedido</b><br>${AVISO.map(esc).join('<br>')}<br><small>El total ya está actualizado.</small></div>`:'')+row('Productos',`${it.length} ${it.length===1?'producto':'productos'}`)+(PIDE.length?row('Por confirmar',PIDE.map(esc).join('<br>')):'')+row('Subtotal',cs(t.sub))+row('Envío',t.env||!lanza()?cs(t.env):'Gratis 🎉')
       +row('Entregar a',`${esc($('#nom').value.trim())}<br>${esc($('#dir').value.trim())}<br>${esc(zone)}${r?`<br>Ref.: ${esc(r)}`:''}`)+row('Ubicación',LOC?'✅ Incluida en el mensaje':'Se la mandas por WhatsApp')+row('Cuándo',esc($('#hora').value))
-      +row('Pago',esc(pg)+(c?` (paga con ${cs(c)})`:'')+(pg==='Transferencia'&&BANCO?`<br><small>${esc(BANCO)}</small>`:''))+row(t.aprox?'Total aprox.':'Total',cs(t.total),'big');
+      +row('Pago',esc(pg)+(c?` (paga con ${cs(c)})`:'')+(pg==='Transferencia'&&BANCO?`<br><small>${esc(BANCO)}</small>`:''))+row(t.aprox?'Total aprox.':'Total',cs(t.total),'big')+(HOJA_AT?`<p class="mini" style="text-align:center">Precios revisados a las ${new Date(HOJA_AT).toLocaleTimeString('es-NI',{hour:'numeric',minute:'2-digit'})}</p>`:'');
     $('#confGo').href=orderLink()}
   ovr('#conf',on)}
 addEventListener('keydown',e=>{if(e.key==='Escape'){conf(false);ovr('#sug',false);if(!$('#guia').hidden){guia(false);ls.set('mm.guia',1)}}});
@@ -800,10 +809,10 @@ if(SR){const m=$('#mic');m.hidden=false;let rec=null;m.addEventListener('click',
     rec.onresult=e=>{const t=e.results[0][0].transcript.replace(/[.,¿?¡!]/g,'').trim();$('#q').value=t;sec='Todo';chips();list()};
     rec.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed'){m.hidden=true}};
     rec.onend=()=>{rec=null;m.classList.remove('on');$('#q').placeholder=PH};rec.start()}catch(err){rec=null;m.hidden=true}})}
-for(const k of['nom','dir','ref'])$('#'+k).value=ls.get('mm.'+k,'');
+for(const k of['nom','dir','ref','tel'])$('#'+k).value=ls.get('mm.'+k,'');
 $('#seg').innerHTML=`Mi Market nunca te pedirá claves, códigos de verificación ni datos de tarjeta. ${BANCO?`Solo recibimos transferencias a <b>${esc(BANCO)}</b>. `:''}Nuestro único WhatsApp es <b>+${WA.slice(0,3)} ${WA.slice(3,7)} ${WA.slice(7)}</b>.`;
 $('#pago').addEventListener('change',()=>{extras();link()});$('#hora').addEventListener('change',link);
-$('#f').addEventListener('input',()=>{for(const k of['nom','dir','ref'])ls.set('mm.'+k,$('#'+k).value);if(waPending)setWaPending(false);$('#err').innerHTML='';link()});
+$('#f').addEventListener('input',()=>{for(const k of['nom','dir','ref','tel'])ls.set('mm.'+k,$('#'+k).value);if(waPending)setWaPending(false);$('#err').innerHTML='';link()});
 $('#q').addEventListener('input',()=>{if(sec!=='Todo'&&$('#q').value.trim()){sec='Todo';chips()}list()});
 $('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('#q').blur()}});
 addEventListener('scroll',()=>{$('#top').hidden=scrollY<900},{passive:true});
@@ -823,15 +832,19 @@ async function revisar(){if(chk||document.hidden||!/^https?:/.test(location.prot
   }catch(e){}finally{chk=false}}
 /* Precios y disponibilidad desde la hoja de Google (la actualiza la revisión de cada hora contra Facil POS) */
 const HOJA='https://docs.google.com/spreadsheets/d/1BusGyzklO50FDFPaIYkF_3sDJnDK3XE_qgJVGC8zFS8/gviz/tq?tqx=out:csv&sheet=precios';
-let hojaBusy=false;
+let hojaBusy=false,HOJA_AT=ls.get('mm.hojaAt',0),AVISO=[],precioPend=false;
 async function revisarHoja(){if(hojaBusy||document.hidden)return;hojaBusy=true;
   try{const r=await fetch(HOJA+'&_='+Date.now(),{cache:'no-store'});if(!r.ok)return;const t=await r.text();
     const filas=t.trim().split('\n').slice(1).map(l=>l.trim().replace(/^"|"$/g,'').split('","'));if(filas.length<100)return;
     let cambios=0;
     for(const [id,pr,d] of filas){const p=P.find(x=>x.id===Number(id));const precio=Math.round(Number(String(pr).replace(',','.'))*100)/100;if(!p||!(precio>0))continue;
-      const o=d.trim()==='0';if(p.p!==precio||!!p.o!==o){p.p=precio;p.o=o;aplicaOf(p);cambios++}}
+      const o=d.trim()==='0';if(p.p!==precio||!!p.o!==o){const antes=p.of?p.of:p.p;
+        if(cart[p.id]&&HOJA_AT){if(o&&!p.o)AVISO.push(`${p.n}: se agotó`);else if(p.p!==precio)AVISO.push(`${p.n}: antes ${cs(p.p)}, ahora ${cs(precio)}`)}
+        p.p=precio;p.o=o;aplicaOf(p);cambios++}}
+    HOJA_AT=Date.now();ls.set('mm.hojaAt',HOJA_AT);
+    if(AVISO.length&&!$('#conf').hidden)conf(true);
     if(cambios){cRefresh();chips();list();slip();toast('🔄 Precios y disponibilidad actualizados')}
-  }catch(e){}finally{hojaBusy=false}}
+  }catch(e){}finally{hojaBusy=false;if(precioPend){precioPend=false;$('#confGo').classList.remove('wait');if(!$('#conf').hidden)conf(true)}}}
 setInterval(revisarHoja,180000);setTimeout(revisarHoja,1500);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)revisarHoja()});addEventListener('online',revisarHoja);
 setInterval(revisar,180000);setTimeout(revisar,4000);
