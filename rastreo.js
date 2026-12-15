@@ -86,7 +86,7 @@
     if (formAbierto) { clearTimeout(timer); timer = setTimeout(actualizar, 60000); return; } // no cerrar el formulario mientras lo llenan
     const p = activo();
     if (!p) { box.hidden = true; box.innerHTML = ''; return; }
-    const d = est[p.id] || p.seguimiento;
+    const d = est[p.id] || p.seguimiento || (p.recibido ? { estado: 'Recibido' } : null);
     const ahora = paso(d), k = PASOS.indexOf(ahora);
     if (ahora === 'Entregado' && d && d.final && Date.now() - p.at > 6 * 3600e3) { box.hidden = true; return; }
     const can = ahora === 'Cancelado', fin = ahora === 'Entregado';
@@ -150,6 +150,7 @@
     pintar();
   }
 
+  window.addEventListener('mm:acuse', pintar);
   window.addEventListener('online', () => { ultima = 0; actualizar(); });
   window.addEventListener('mm:pedido', () => { ultima = 0; actualizar(); });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) actualizar(); });

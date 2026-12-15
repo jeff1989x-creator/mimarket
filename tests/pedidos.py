@@ -38,6 +38,15 @@ with sync_playwright() as w:
     p.add_init_script(
         "window.logs=[];navigator.sendBeacon=(url,b)=>{b.text().then(t=>logs.push(JSON.parse(t)));return true}"
     )
+    p.add_init_script("""{
+      const original=window.fetch;
+      window.fetch=async (url,opt)=>{
+        if(opt?.method!=='POST')return original(url,opt);
+        const d=JSON.parse(opt.body);
+        logs.push(d);
+        return Response.json({id:d.id,acuse:3,guardia:'pendiente',ok:false});
+      };
+    }""")
     p.goto("http://localhost/mimarket/")
 
     def test(code):
@@ -107,3 +116,27 @@ with sync_playwright() as w:
     assert "En camino" in p.locator("#rastreo .tE").text_content()
     assert not errores, errores
     print("OK: sin conexión, consultas, reenvío, correcciones, seguimiento y recarga")
+    test("""()=>{window.intentos=[];
+      window.fetch=async(url,opts)=>{
+        if(!opts?.body)throw Error('Simulación sin conexión');
+        const d=JSON.parse(opts.body);
+        intentos.push(d.id);
+        if(d.id==='MM-CORTE')throw Error('Sin respuesta');
+        return Response.json({acuse:3,id:d.id,ok:intentos.length>1,guardia:intentos.length===1?'ocupado':'registrado'});
+      };
+      ls.set('mm.mis',[{id:'MM-PRUEBA',at:Date.now()}]);
+    }""")
+    test("()=>registrarConAcuse({tipo:'pedido',id:'MM-PRUEBA'})")
+    assert test("()=>ls.get('mm.mis',[])[0].recibido")
+    test("()=>registrarConAcuse({tipo:'pedido',id:'MM-CORTE'})")
+    assert p.evaluate("intentos") == ["MM-PRUEBA", "MM-PRUEBA", "MM-CORTE"]
+    assert test("()=>ls.get('mm.fallos',{})['Registro sin acuse']") >= 1
+    p.evaluate("localStorage.setItem('ajeno','conservar')")
+    p.once("dialog", lambda d: d.accept())
+    with p.expect_navigation():
+        p.evaluate("document.querySelector('#privacidad').click()")
+    assert p.evaluate(
+        "localStorage.getItem('ajeno')==='conservar' && ['mm.loc','mm.mis','mm.pidSig','mm.waLink','mm.nom','mm.cart','mm.tel','mm.dir','mm.fallos'].every(k=>!localStorage.getItem(k))"
+    )
+    assert not errores, errores
+    print("OK: reintento seguro, acuse, corte, diagnóstico y privacidad")

@@ -36,18 +36,24 @@ function doPost(e) {
     return respuestaGuardia_('ocupado', id);
   }
   try {
-    if (cache.get('ped:' + id)) return respuestaGuardia_('duplicado', id);
+    if (d.items && d.items.length && cache.get('ped3:' + id) === String(d.items.length)) return respuestaGuardia_('duplicado', id);
     var libro = libroPedidos_();
     if (existeEnColumnaA_(libro.getSheetByName('Pedidos'), id)) {
       completarLineas_(libro, id, d);
-      cache.put('ped:' + id, '1', 21600);
+      SpreadsheetApp.flush();
+      if (!lineasCompletas_(libro, id, d))
+        return respuestaGuardia_('pendiente', id);
+      cache.put('ped3:' + id, String(d.items.length), 21600);
       console.log('Guardia: reenvío ignorado ' + id);
       return respuestaGuardia_('duplicado', id);
     }
     var r = doPostOriginal(e);
     SpreadsheetApp.flush();
-    cache.put('ped:' + id, '1', 21600);
-    return r;
+    if (!existeEnColumnaA_(libro.getSheetByName('Pedidos'), id) ||
+        !lineasCompletas_(libro, id, d))
+      return respuestaGuardia_('pendiente', id);
+    cache.put('ped3:' + id, String(d.items.length), 21600);
+    return d.acuse === 3 ? respuestaGuardia_('registrado', id) : r;
   } finally {
     lock.releaseLock();
   }
@@ -66,6 +72,13 @@ function existeEnColumnaA_(hoja, id) {
     .createTextFinder(id).matchEntireCell(true).findNext();
 }
 
+function lineasCompletas_(libro, id, d) {
+  var hoja = libro.getSheetByName('Productos');
+  if (!hoja || hoja.getLastRow() < 2 || !d.items || !d.items.length) return false;
+  return hoja.getRange(2, 1, hoja.getLastRow() - 1, 1)
+    .createTextFinder(id).matchEntireCell(true).findAll().length === d.items.length;
+}
+
 /** Si el pedido existe pero no tiene líneas en «Productos», las agrega una sola vez. */
 function completarLineas_(libro, id, d) {
   var prod = libro.getSheetByName('Productos');
@@ -79,7 +92,7 @@ function completarLineas_(libro, id, d) {
 }
 
 function respuestaGuardia_(estado, id) {
-  return ContentService.createTextOutput(JSON.stringify({ ok: true, guardia: estado, id: id }))
+  return ContentService.createTextOutput(JSON.stringify({ ok: estado === 'registrado' || estado === 'duplicado', acuse: 3, guardia: estado, id: id }))
     .setMimeType(ContentService.MimeType.JSON);
 }
 

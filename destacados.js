@@ -130,11 +130,13 @@
     }
   }
 
+  let ultimaCarga = 0;
   async function actualizarFotos() {
-    if (cargandoFotos || document.hidden) return;
+    if (cargandoFotos || document.hidden || Date.now() - ultimaCarga < 595000) return;
     cargandoFotos = true;
     try {
       await Promise.all([...fotosPorArchivo.keys()].map(leerArchivoDeFotos));
+      if ([...fotosPorArchivo.values()].every(f => Object.keys(f).length)) ultimaCarga = Date.now();
       porCodigo.clear();
       for (const fotos of fotosPorArchivo.values()) {
         for (const [codigo, registro] of Object.entries(fotos)) {
@@ -156,7 +158,7 @@
   new MutationObserver(mostrarLista).observe(lista, { childList: true });
   document.addEventListener('visibilitychange', actualizarFotos);
   window.addEventListener('online', actualizarFotos);
-  setInterval(actualizarFotos, 120_000);
+  setInterval(actualizarFotos, 600_000);
   actualizarFotos();
 
   const nota = document.querySelector('main > section > .note');
