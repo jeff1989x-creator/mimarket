@@ -75,7 +75,7 @@
   }
 
   function paso(d) {
-    if (!d) return 'Recibido';
+    if (!d) return 'Pendiente de confirmación';
     if (/cancel/i.test(d.estado)) return 'Cancelado';
     if (/entreg/i.test(d.estado)) return 'Entregado';
     const s = PASOS.find(x => x.toLowerCase() === String(d.seg).trim().toLowerCase());
@@ -86,7 +86,7 @@
     if (formAbierto) { clearTimeout(timer); timer = setTimeout(actualizar, 60000); return; } // no cerrar el formulario mientras lo llenan
     const p = activo();
     if (!p) { box.hidden = true; box.innerHTML = ''; return; }
-    const d = est[p.id];
+    const d = est[p.id] || p.seguimiento;
     const ahora = paso(d), k = PASOS.indexOf(ahora);
     if (ahora === 'Entregado' && d && d.final && Date.now() - p.at > 6 * 3600e3) { box.hidden = true; return; }
     const can = ahora === 'Cancelado', fin = ahora === 'Entregado';
@@ -96,11 +96,10 @@
     box.hidden = false;
     box.innerHTML = `<h3>📦 Tu pedido ${esc(p.id)}</h3>
       <p class="tS">Hecho a las ${esc(hora(p.at))}${p.total ? ' · ' + esc(cs(p.total)) : ''}</p>
-      <p class="tE">${can ? '❌ Pedido cancelado' : esc(ICON[ahora] + ' ' + ahora)}</p>
-      ${can ? '<p class="tH">Si tenés dudas, escribinos por WhatsApp.</p>' : `<ol aria-label="Avance del pedido: paso ${k + 1} de ${PASOS.length}">${PASOS.map((s, i) => `<li class="${i <= k ? 'ok' : ''}" title="${esc(s)}"></li>`).join('')}</ol>
+      <p class="tE">${!d ? '⏳ Pendiente de confirmación' : can ? '❌ Pedido cancelado' : esc(ICON[ahora] + ' ' + ahora)}</p>
+      ${!d ? '<p class="tH">Todavía no pudimos verificar el registro. Si ya enviaste el mensaje, consultanos por WhatsApp antes de repetir el pedido.</p>' : can ? '<p class="tH">Si tenés dudas, escribinos por WhatsApp.</p>' : `<ol aria-label="Avance del pedido: paso ${k + 1} de ${PASOS.length}">${PASOS.map((s, i) => `<li class="${i <= k ? 'ok' : ''}" title="${esc(s)}"></li>`).join('')}</ol>
       <div class="tL"><span>Recibido</span><span>En camino</span><span>Entregado</span></div>`}
       ${hist.length ? `<p class="tH">${esc(hist.join(' · '))}</p>` : ''}
-      ${!d && !can ? '<p class="tH">Te avisamos por WhatsApp cuando cambie.</p>' : ''}
       <div class="tB"><a href="${esc(wa)}" target="_blank" rel="noopener">💬 Preguntar por WhatsApp</a><button type="button" id="trkOcultar">${fin || can ? 'Listo, ocultar' : 'Ocultar'}</button></div>
       ${fin || can ? '' : p.pidioCancelar ? '<p class="tH" style="margin-top:10px">❌ Pediste cancelar este pedido. Te confirmamos por WhatsApp.</p>' : '<button type="button" class="tX" id="trkCancelar">Cancelar mi pedido</button><div class="tC" id="trkCForm" hidden></div>'}`;
     const bc = box.querySelector('#trkCancelar');
@@ -139,10 +138,19 @@
     if (Date.now() - ultima < 15000) { pintar(); return; }
     ultima = Date.now();
     const d = await consultar(p);
-    if (d) est[p.id] = d;
+    if (d) {
+      est[p.id] = d;
+      const mis = ls.get('mm.mis', []);
+      const registrado = mis.find(x => x.id === p.id);
+      if (registrado) {
+        registrado.seguimiento = d;
+        ls.set('mm.mis', mis);
+      }
+    }
     pintar();
   }
 
+  window.addEventListener('online', () => { ultima = 0; actualizar(); });
   window.addEventListener('mm:pedido', () => { ultima = 0; actualizar(); });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) actualizar(); });
   actualizar();
