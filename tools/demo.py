@@ -14,6 +14,9 @@ for f in root.iterdir():
         shutil.copyfile(f, out / f.name)
         continue
     text = f.read_text()
+    text = re.sub(r"^const BANCO=.*$", 'const BANCO="";', text, flags=re.M)
+    text = re.sub(r"^const WA=.*$", "const WA='DEMO';", text, flags=re.M)
+    text = text.replace("https://jeff1989x-creator.github.io/mimarket/", "https://demo.invalid/")
     text = re.sub(
         r"https://script\.google\.com/[^']+", "https://demo.invalid/registro", text
     )
