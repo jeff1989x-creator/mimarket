@@ -42,3 +42,8 @@ Al terminar, comprobar que los dos catálogos tienen los mismos ids. Si falta un
 - Teléfono: sigue opcional; se pide una vez por visita antes de confirmar, con «Seguir sin teléfono». Los errores salen junto al campo (`marcar`).
 - Pruebas: `tests/pedidos.py`, `tests/bloque1.py` y `tests/bloques235.py`.
 - Barrio «Morrillo» pasó a llamarse «Carretera Morrillo» (19 dic. 2026). En la hoja, los pedidos anteriores conservan «Morrillo»: sumarlos juntos en los informes. Se atiende hasta 4 km: `LIMITE` muestra ese aviso al cliente y en la hoja se guarda solo el nombre.
+
+## Sistema visual (19 dic. 2026)
+- Variables al inicio de los estilos de `index.html`: colores (`--k` negro del letrero, `--o` naranja de acciones, `--r` rojo solo ofertas y avisos, `--g`/`--wa` verde, `--o-soft`, `--r-soft`, `--g-soft`, `--surface`, `--o-strong` para enlaces), letra `--fs-1`…`--fs-6` (13/14/16/18/22/28), radios `--rd-1/2/3/p` (8/12/16/píldora) y sombras `--sh-1/2`. Títulos y precios en Baloo 2 (`--font-t`), texto en Nunito Sans.
+- La capa «Sistema visual MiMarket» al final del primer `<style>` unifica tarjetas, botones, etiquetas y precios. Usar siempre estas variables, no colores ni tamaños sueltos.
+- Respaldo previo: rama `respaldo-antes-estilo-2026-12-19`.

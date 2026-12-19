@@ -2,14 +2,14 @@
   margin: 5px 0 8px;
   padding: 10px 12px;
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius:var(--rd-2);
   background: var(--card);
   color: var(--ink);
   text-align: left;
 }
 
 .stock-alt > strong {
-  font-size: 15px;
+  font-size:var(--fs-3);
 }
 
 .stock-alt > ul {
@@ -33,7 +33,7 @@
 }
 
 .stock-alt-name {
-  font-size: 15px;
+  font-size:var(--fs-3);
   font-weight: 700;
   line-height: 1.25;
   overflow-wrap: anywhere;
@@ -47,7 +47,7 @@
 }
 
 .stock-alt-step small {
-  font-size: 13px;
+  font-size:var(--fs-1);
   white-space: nowrap;
 }
 
