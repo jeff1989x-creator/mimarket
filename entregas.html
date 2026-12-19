@@ -248,6 +248,17 @@ addEventListener('appinstalled',()=>{$('#instalar').hidden=true});
 $('#instB').addEventListener('click',async()=>{if(!instEv)return;instEv.prompt();await instEv.userChoice.catch(()=>{});instEv=null;$('#instalar').hidden=true});
 if(!enApp()&&/iphone|ipad|ipod/i.test(navigator.userAgent)){$('#instalar').hidden=false;$('#instB').hidden=true;$('#instTxt').textContent='En iPhone: tocá Compartir (cuadro con flecha) y luego «Agregar a pantalla de inicio».'}
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+/* Versión nueva: se aplica sola cuando nadie tiene la sesión abierta (recargar cierra la sesión) */
+let baseSk=null,updPend=false;
+function updIntentar(){if(updPend&&!sesion&&!$('#pin').value&&(document.hidden||document.activeElement!==$('#pin')))location.reload()}
+async function revisarVersion(){if(updPend)return updIntentar();if(!/^https?:/.test(location.protocol))return;
+  try{navigator.serviceWorker?.getRegistration?.().then(g=>g&&g.update()).catch(()=>{});
+    const r=await fetch(location.pathname.replace(/[^/]*$/,'')+'sw.js?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;
+    const m=(await r.text()).match(/const CACHE = '([^']+)'/);if(!m)return;
+    if(baseSk===null)baseSk=m[1];else if(m[1]!==baseSk){updPend=true;updIntentar()}}catch(e){}}
+if(navigator.serviceWorker?.controller)navigator.serviceWorker.addEventListener('controllerchange',()=>{updPend=true;updIntentar()});
+setTimeout(revisarVersion,3000);setInterval(revisarVersion,180000);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)updIntentar();else revisarVersion()});addEventListener('online',revisarVersion);
 </script>
 </body>
 </html>

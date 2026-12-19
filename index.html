@@ -1035,15 +1035,23 @@ $('#top').addEventListener('click',()=>{scrollTo({top:$('main').offsetTop-8,beha
 if(waPending)setTimeout(waAbierto,0);
 initCoverage();bigF();horario();setInterval(()=>{horario();link()},60000);chips();list();slip();datos();locUI();
 /* Actualización en vivo: trae la última versión y cambia precios y disponibilidad sin cerrar la app */
-let baseSk=null,chk=false;
+let baseSk=null,chk=false,updPend=false,updAviso=false;
+/* Versión nueva: se aplica sola. Visible y sin compra en curso: recarga al momento. Con carrito, búsqueda o pedido abierto: espera a que el cliente salga de la app (el carrito queda guardado en el teléfono). Nunca recarga mientras un pedido se está enviando ni en los 10 minutos después de enviarlo. */
+const HAY_SW=!!(navigator.serviceWorker&&navigator.serviceWorker.controller);
+function updSeguro(){try{if(colaP0.lista().some(x=>x&&(x.estado==='enviando'||Date.now()-x.at<600000)))return false}catch(e){return false}
+  const c=$('#conf');return (!c||c.hidden)&&!$('#slip').classList.contains('open')&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName)}
+function updIntentar(){if(!updPend||!updSeguro())return;
+  if(document.hidden||(!items().length&&!($('#q')?.value)))location.reload();
+  else if(!updAviso){updAviso=true;toast('✨ Hay una versión nueva de la tienda',true)}}
+function nuevaVersion(){updPend=true;updIntentar()}
+if(HAY_SW)navigator.serviceWorker.addEventListener('controllerchange',nuevaVersion);
 function toast(t,btn){let el=$('#toast');if(!el){el=document.createElement('div');el.id='toast';el.setAttribute('role','status');document.body.appendChild(el)}
   el.innerHTML=esc(t)+(btn?' <button type="button" id="toastBtn">Actualizar</button>':'');el.className='on';clearTimeout(el._t);if(!btn)el._t=setTimeout(()=>el.className='',4000)}
-async function revisar(){if(chk||document.hidden||!/^https?:/.test(location.protocol))return;chk=true;
-  try{const r=await fetch(location.pathname.replace(/[^/]*$/,'')+'sw.js?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;const h=await r.text();
+async function revisar(){if(updPend)return updIntentar();if(chk||document.hidden||!/^https?:/.test(location.protocol))return;chk=true;
+  try{navigator.serviceWorker?.getRegistration?.().then(g=>g&&g.update()).catch(()=>{});const r=await fetch(location.pathname.replace(/[^/]*$/,'')+'sw.js?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;const h=await r.text();
     const m=h.match(/const CACHE = '([^']+)'/);if(!m)return;const sk=m[1];
     if(baseSk===null)baseSk=sk;
-    if(sk!==baseSk){const libre=!items().length&&!$('#slip').classList.contains('open')&&document.activeElement?.tagName!=='INPUT';
-      if(libre)location.reload();else toast('✨ Hay una versión nueva de la tienda',true)}
+    if(sk!==baseSk)nuevaVersion()
   }catch(e){}finally{chk=false}}
 /* Precios y disponibilidad desde la hoja de Google (la actualiza la revisión de cada hora contra Facil POS) */
 const HOJA='https://docs.google.com/spreadsheets/d/1BusGyzklO50FDFPaIYkF_3sDJnDK3XE_qgJVGC8zFS8/gviz/tq?tqx=out:csv&sheet=precios';
@@ -1063,7 +1071,7 @@ async function revisarHoja(){if(hojaBusy||document.hidden)return;hojaBusy=true;
 setInterval(revisarHoja,180000);setTimeout(revisarHoja,1500);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)revisarHoja()});addEventListener('online',revisarHoja);
 setInterval(revisar,180000);setTimeout(revisar,4000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)revisar()});addEventListener('online',revisar);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)updIntentar();else revisar()});addEventListener('online',revisar);
 document.addEventListener('click',e=>{if(e.target.id==='toastBtn')location.reload()});
 if(!ls.get('mm.guia',0))setTimeout(()=>guia(true),500);
 window.MiMarketCore={P,buscar,qtoks,pareceLista,norm,esc,cs,prH,embudo,

@@ -47,3 +47,9 @@ Al terminar, comprobar que los dos catálogos tienen los mismos ids. Si falta un
 - Variables al inicio de los estilos de `index.html`: colores (`--k` negro del letrero, `--o` naranja de acciones, `--r` rojo solo ofertas y avisos, `--g`/`--wa` verde, `--o-soft`, `--r-soft`, `--g-soft`, `--surface`, `--o-strong` para enlaces), letra `--fs-1`…`--fs-6` (13/14/16/18/22/28), radios `--rd-1/2/3/p` (8/12/16/píldora) y sombras `--sh-1/2`. Títulos y precios en Baloo 2 (`--font-t`), texto en Nunito Sans.
 - La capa «Sistema visual MiMarket» al final del primer `<style>` unifica tarjetas, botones, etiquetas y precios. Usar siempre estas variables, no colores ni tamaños sueltos.
 - Respaldo previo: rama `respaldo-antes-estilo-2026-12-19`.
+
+## Actualización automática (19 dic. 2026)
+- Clientes (`index.html`, `updIntentar`/`nuevaVersion`): cada 3 min y al volver a la app se lee `sw.js` y se pide al teléfono revisar el service worker. Si cambió `CACHE`: sin carrito ni búsqueda recarga al momento; con carrito, búsqueda o pedido abierto avisa y recarga al salir de la app (el carrito queda guardado). Nunca recarga con un pedido «enviando» en `mm.p0.outbox.v1` ni en los 10 min después de enviarlo.
+- Entregas (`revisarVersion`): igual, pero solo recarga si nadie tiene la sesión abierta (recargar cierra la sesión).
+- Prueba: `tests/actualizacion.py`. Respaldo previo: rama `respaldo-antes-autoactualizar-2026-12-19`.
+- Ojo: desde el «P0 piloto» (commit 143fd4a) `tests/pedidos.py`, `bloque1.py` y `bloques235.py` fallan porque esperan el registro por sendBeacon; hay que actualizarlas a la cola P0.
