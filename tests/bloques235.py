@@ -76,9 +76,9 @@ with sync_playwright() as w:
     # Cobertura visible desde el inicio
     assert ver("#deliveryZone") and not ver("#zonaB")
     foto("1-inicio")
-    p.select_option("#deliveryZone", "Morrillo")
+    p.select_option("#deliveryZone", "Carretera Morrillo")
     txt = p.locator("#zonaB").inner_text()
-    assert "Morrillo" in txt and "Envío GRATIS" in txt and not ver("#deliveryZone"), txt
+    assert "Carretera Morrillo" in txt and "Envío GRATIS" in txt and not ver("#deliveryZone"), txt
     foto("2-zona")
     p.click("#zonaB")
     assert ver("#deliveryZone")
@@ -91,13 +91,22 @@ with sync_playwright() as w:
         "()=>document.addEventListener('click',e=>{if(e.target.closest('#waOtra,#confGo,.check-wa'))e.preventDefault()})"
     )
 
+    # quien tenía guardado el nombre anterior conserva su barrio
+    T("()=>ls.set('mm.zone','Morrillo')")
+    p.reload()
+    p.wait_for_timeout(600)
+    assert "Carretera Morrillo" in p.locator("#zonaB").inner_text()
+    T(
+        "()=>document.addEventListener('click',e=>{if(e.target.closest('#waOtra,#confGo,.check-wa'))e.preventDefault()})"
+    )
+
     # Errores junto al campo
     T("()=>{zone='';ls.set('mm.zone','');horario();cart={23588:2};saveCart();openSlip(true)}")
     foto("3-carrito")
     enviar = lambda: T("()=>{HOJA_AT=Date.now();$('#send').click()}")
     enviar()
     assert p.locator("#checkoutZone + .fe").inner_text() == "Elegí tu barrio de entrega."
-    p.select_option("#checkoutZone", "Morrillo")
+    p.select_option("#checkoutZone", "Carretera Morrillo")
     assert p.locator(".fe").count() == 0
     enviar()
     assert p.locator("#nom + .fe").count() == 1
@@ -171,7 +180,7 @@ with sync_playwright() as w:
     # en enero vuelve la tarifa vigente, y la zona especial sigue por confirmar
     p.clock.set_fixed_time("2027-01-02T18:00:00Z")
     assert T("()=>tot(items()).env") == 0
-    T("()=>{zone='Morrillo';horario();slip()}")
+    T("()=>{zone='Carretera Morrillo';horario();slip()}")
     assert T("()=>tot(items()).env") == 20
     assert "C$ 20" in p.evaluate("document.querySelector('#zonaB').textContent")
     assert "C$ 20" in p.locator("#cartTotals").inner_text()

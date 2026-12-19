@@ -78,7 +78,7 @@ with sync_playwright() as w:
     assert comprobar(1) == inicial
     for i, (cambio, campo, valor) in enumerate(
         [
-            ("zone=ZONAS[1]", "barrio", "Morrillo"),
+            ("zone=ZONAS[1]", "barrio", "Carretera Morrillo"),
             ("$('#tel').value='88888888'", "tel", "+50588888888"),
             ("$('#nota').value='Casa verde'", "nota", "Casa verde"),
             ("$('#ref').value='Parque'", "ref", "Parque"),
