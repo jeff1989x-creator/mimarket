@@ -362,6 +362,7 @@ mark{background:var(--mark);border-radius:4px}
   </section>
 </main>
 <button type="button" id="top" aria-label="Volver arriba" hidden>↑ Arriba</button>
+<div id="p0Estado" hidden role="status" style="position:sticky;top:0;z-index:9;padding:8px 14px;background:#fff5d8;color:#29200a"><span></span> <button type="button">Reintentar registro</button></div>
 <div class="bar" id="bar"><span id="barTxt"></span><button id="barBtn" style="white-space:nowrap">Ver y enviar →</button></div>
 <div class="ov" id="waAb" hidden role="dialog" aria-modal="true" aria-labelledby="waT"><div class="box" style="text-align:center">
   <div style="font-size:52px;line-height:1">💬</div>
@@ -374,7 +375,7 @@ mark{background:var(--mark);border-radius:4px}
 <div class="ov" id="exito" hidden role="dialog" aria-modal="true" aria-labelledby="exT"><div class="box" style="text-align:center">
   <div style="font-size:56px;line-height:1">✅</div>
   <h2 id="exT" style="margin:8px 0 6px">¡Gracias por tu pedido!</h2>
-  <p style="margin:0 0 16px">Revisá el seguimiento para verificar el registro. Si queda pendiente, consultanos por WhatsApp con tu número de pedido.</p>
+  <p style="margin:0 0 16px">El mensaje de WhatsApp y el registro en el sistema se confirman por separado. Revisá el aviso de registro o consultanos con tu número.</p>
   <p id="exRifa" hidden style="margin:-6px 0 16px;padding:10px;border-radius:var(--rd-2);background:var(--o-soft);font-weight:800"></p>
   <button type="button" id="exOk" style="width:100%;background:var(--o);color:var(--o-ink);font-weight:900;min-height:52px;border-radius:var(--rd-3)">Seguir comprando</button>
   <a id="exAgain" href="#" target="_blank" rel="noopener" style="display:block;margin-top:12px;font-weight:800">¿No se abrió WhatsApp? Volver a enviar</a>
@@ -803,6 +804,56 @@ $('#send').addEventListener('click',e=>{
   conf(true);
 });
 /* ===== Registro para el panel del dueño ===== */
+// MM-P0-20261219 — cola aislada. No utiliza sendBeacon para acuse de pedidos.
+// La respuesta debe ser JSON v2, con el mismo ID e intento y guardado verificado.
+function crearColaP0({leer,escribir,transporte,estado=()=>{},ahora=Date.now,esperar=ms=>new Promise(r=>setTimeout(r,ms)),max=4,ttl=2*3600e3,azar=Math.random}) {
+  const activos=new Map(),key='mm.p0.outbox.v1';
+  function lista(){const a=leer(key,[]);return Array.isArray(a)?a:[];}
+  function actualizar(fn){const a=fn(lista());escribir(key,a);return JSON.stringify(leer(key,[]))===JSON.stringify(a);}
+  function buscar(id){return lista().find(x=>x&&x.id===id);}
+  function mantener(id,fn){return actualizar(a=>a.map(x=>x.id===id?fn(x):x));}
+  function purgar(){actualizar(a=>a.filter(x=>x&&x.id).map(x=>x.payload&&ahora()-x.at>ttl?{id:x.id,intento:x.intento,at:x.at,estado:'vencido',n:x.n}:x).filter(x=>ahora()-x.at<14*864e5));}
+  function preparar(payload,intento){purgar();const old=buscar(payload.id);if(old){if(!old.payload||JSON.stringify(old.payload)!==JSON.stringify({...payload,intento:old.intento}))return {ok:false,code:'CONFLICTO_LOCAL',id:payload.id};return {ok:true,entry:old};}
+    if(lista().filter(x=>x.payload).length>=5)return {ok:false,code:'COLA_LLENA',id:payload.id};
+    const entry={id:payload.id,intento,at:ahora(),n:0,estado:'pendiente',payload:{...payload,intento}};
+    if(!actualizar(a=>[...a,entry]))return {ok:false,code:'SIN_ALMACENAMIENTO',id:payload.id};
+    estado(entry);return {ok:true,entry};}
+  function esAcuse(r,e){return r&&r.v===2&&r.id===e.id&&r.intento===e.intento&&r.ok===true&&r.persistido===true&&r.code==='GUARDADO'&&r.cabeceras===1&&r.lineas===e.payload.items.length;}
+  async function enviar(id,manual=false){
+    if(activos.has(id))return activos.get(id);
+    const p=(async()=>{
+      purgar();let e=buscar(id);if(!e||!e.payload||e.estado==='conflicto')return e;
+      if(manual&&e.n>=max)mantener(id,x=>({...x,n:0,estado:'pendiente'}));
+      while((e=buscar(id))&&e.payload&&e.n<max&&ahora()-e.at<=ttl){
+        if(!mantener(id,x=>({...x,n:x.n+1,estado:'enviando'})))break;
+        e=buscar(id);estado(e);let r=null;try{r=await transporte(e.payload);}catch(_){}
+        if(esAcuse(r,e)){
+          const ack={id:e.id,intento:e.intento,at:e.at,n:e.n,estado:'guardado',total:e.payload.tot};
+          // Borra la carga personal una vez confirmado. Conserva solo metadatos.
+          if(mantener(id,()=>ack)){estado(ack);return ack;}
+          break;
+        }
+        if(r&&r.v===2&&r.id===e.id&&r.intento===e.intento&&['CONFLICTO','INVALIDO'].includes(r.code)){
+          mantener(id,x=>({...x,estado:'conflicto',payload:undefined}));estado(buscar(id));return buscar(id);
+        }
+        if(!mantener(id,x=>({...x,estado:'pendiente'})))break;estado(buscar(id));
+        if(e.n<max)await esperar(Math.min(20000,1000*3**(e.n-1))+Math.floor(azar()*500));
+      }
+      e=buscar(id);if(e&&e.payload){mantener(id,x=>({...x,estado:'pendiente'}));estado(buscar(id));}return buscar(id);
+    })().finally(()=>activos.delete(id));activos.set(id,p);return p;
+  }
+  function reanudar(){purgar();for(const x of lista())if(x.payload&&x.n<max)void enviar(x.id);}
+  return {preparar,enviar,buscar,lista,reanudar,purgar};
+}
+async function p0TransporteHTTP(reg,payload,timeout=18000){
+  const c=new AbortController(),t=setTimeout(()=>c.abort(),timeout);
+  try{
+    const r=await fetch(reg,{method:'POST',mode:'cors',redirect:'follow',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify(payload),signal:c.signal,cache:'no-store'});
+    if(!r.ok||r.type==='opaque')return null;
+    return await r.json();
+  }catch(_){return null;}finally{clearTimeout(t);}
+}
+
 const REG='https://script.google.com/macros/s/AKfycbx1zCv8SVvGgzkpECDTfpvR2e93NxctDYnV7Jwh6imP9mYOAfEcHq25n0G_sr8lBWCNug/exec'; // URL de la aplicación web de Google Apps Script
 const DEV=(()=>{let d=ls.get('mm.dev',null);if(!d){d=Math.random().toString(36).slice(2,10);ls.set('mm.dev',d)}return d})();
 let PID=ls.get('mm.pid',null);
@@ -816,6 +867,28 @@ function reg(d){if(!REG)return;d.dev=DEV;const b=JSON.stringify(d);
   try{fetch(REG,{method:'POST',mode:'no-cors',body:b,keepalive:true}).catch(()=>{})}catch(e){}}
 /* Copia en memoria por si el teléfono no deja guardar (modo privado o memoria llena): evita registrar dos veces el mismo pedido */
 let REG_ID=null,REG_SIG=null;
+function p0Aviso(x){
+  if(!x)return;
+  const el=$('#p0Estado');if(!el)return;
+  el.hidden=false;
+  const guardado=x.estado==='guardado',grave=['conflicto','vencido','SIN_ALMACENAMIENTO','COLA_LLENA','CONFLICTO_LOCAL'].includes(x.estado);
+  el.querySelector('span').textContent=guardado?'Pedido '+x.id+' registrado en el sistema. Enviá el mensaje en WhatsApp si aún no lo hiciste.':grave?'Pedido '+x.id+': no pudimos confirmar el registro. Consultanos por WhatsApp con este número.':'Pedido '+x.id+': registro pendiente. Conservamos el intento para volver a enviarlo.';
+  el.querySelector('button').hidden=guardado||grave;
+  el.querySelector('button').onclick=()=>{if(navigator.onLine!==false)void colaP0.enviar(x.id,true)};
+  if(guardado){
+    // Tracking de la app se alimenta solo de un acuse v2 validado.
+    const mis=(ls.get('mm.mis',[])||[]).filter(z=>z&&z.id&&z.id!==x.id&&Date.now()-z.at<14*864e5);
+    mis.push({id:x.id,at:x.at,total:x.total});ls.set('mm.mis',mis.slice(-5));
+    const wa=ls.get('mm.p0.wa',[]);
+    if(wa.includes(x.id)){reg({tipo:'estado',id:x.id,estado:'Enviado'});ls.set('mm.p0.wa',wa.filter(z=>z!==x.id));}
+    try{dispatchEvent(new Event('mm:pedido'))}catch(e){}
+  }
+}
+const colaP0=crearColaP0({leer:(k,d)=>ls.get(k,d),escribir:(k,v)=>ls.set(k,v),
+  transporte:p=>navigator.onLine===false?Promise.resolve(null):p0TransporteHTTP(REG,p),estado:p0Aviso});
+addEventListener('online',()=>colaP0.reanudar());
+addEventListener('DOMContentLoaded',()=>{const pendientes=colaP0.lista().filter(x=>x.estado!=='guardado');if(pendientes.length)p0Aviso(pendientes.at(-1));colaP0.reanudar();});
+
 function datosPedido(){
   const it=items(),t=tot(it);
   return {tipo:'pedido',nom:$('#nom').value.trim(),tel:telNI($('#tel').value)||($('#tel')||{value:''}).value.trim(),dir:$('#dir').value.trim(),ref:$('#ref').value.trim(),barrio:zone===OTRA_ZONA?'Otra zona (por confirmar)':zone||'',
@@ -835,12 +908,16 @@ function prepararPedido(){
   return {datos,firma,igual,id:pid()};
 }
 function regPedido({datos,firma,igual,id}){
-  if(igual)return;
+  const anterior=colaP0.buscar(id);
+  if(anterior&&anterior.estado==='guardado'){p0Aviso(anterior);return true;}
+  const payload={...datos,nota:[textoCorrige(),especial()?'Entrega especial: confirmar cobertura y envío':'',datos.nota].filter(Boolean).join(' · '),id,dev:DEV};
+  const intento=anterior?anterior.intento:Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('');
+  const preparado=colaP0.preparar(payload,intento);
+  if(!preparado.ok){p0Aviso({id,estado:preparado.code});return false;}
+  // Metadatos de intento, no evidencia de recepción. Compatibilidad con lógica de corrección.
   ls.set('mm.pidReg',id);ls.set('mm.pidSig',firma);ls.set('mm.pidAt',Date.now());REG_ID=id;REG_SIG=firma;
-  reg({...datos,nota:[textoCorrige(),especial()?'Entrega especial: confirmar cobertura y envío':'',datos.nota].filter(Boolean).join(' · '),id});
-  /* Rastreo: el teléfono recuerda solo el número de sus pedidos */
-  const mis=(ls.get('mm.mis',[])||[]).filter(x=>x&&x.id&&x.id!==id&&Date.now()-x.at<14*864e5);mis.push({id,at:Date.now(),total:datos.tot});ls.set('mm.mis',mis.slice(-5));
-  try{dispatchEvent(new Event('mm:pedido'))}catch(e){}}
+  void colaP0.enviar(id);return true;
+}
 const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 /* Embudo de compra: cada paso se anota una sola vez por visita, sin datos personales */
 function embudo(ev){try{const k='mm.emb.'+ev;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}
@@ -887,13 +964,22 @@ $('#confGo').addEventListener('click',e=>{
     return;
   }
   ultimoGo=Date.now();ultimoLink=orderLink();
-  regPedido(pedido);
+  if(!regPedido(pedido)){
+    e.preventDefault();
+    $('#err').textContent='No pudimos conservar el registro. Tu carrito sigue guardado. Reintentá o consultanos por WhatsApp.';
+    conf(false);return;
+  }
   setWaPending(true);
   conf(false);
   setTimeout(waAbierto,300);
 });
 function waAbierto(){if(!waPending)return;const l=ultimoLink||orderLink();$('#waOtra').href=l;ovr('#waAb',true)}
-$('#waSi').addEventListener('click',()=>{reg({tipo:'estado',id:pid(),estado:'Enviado'});ovr('#waAb',false);terminar()});
+function p0EstadoWA(id){
+  if(!id)return;const a=colaP0.buscar(id);
+  if(a&&a.estado==='guardado'){reg({tipo:'estado',id,estado:'Enviado'});return;}
+  const anteriores=ls.get('mm.p0.wa',[]);ls.set('mm.p0.wa',[...new Set([...anteriores,id])].slice(-20));
+}
+$('#waSi').addEventListener('click',()=>{p0EstadoWA(pid());ovr('#waAb',false);terminar()});
 $('#waNo').addEventListener('click',()=>{ovr('#waAb',false);setWaPending(false)});
 $('#waOtra').addEventListener('click',e=>{if(!items().length&&!PIDE.length){e.preventDefault()}});
 let ultimoLink=waPending?ls.get('mm.waLink',''):'';
@@ -905,7 +991,7 @@ function terminar(){if(!waPending)return;const reenvio=ultimoLink||orderLink();A
 function rifaBoleto(id){const e=$('#exRifa');if(!e)return;e.hidden=!(rifa()&&id);e.textContent=`🎟️ Tu boleto para la rifa del 23 de dic.: ${id||''}. Participa si el pedido se entrega.`}
 $('#exOk').addEventListener('click',()=>ovr('#exito',false));
 $('#waDone').addEventListener('click',()=>{
-  if(PID&&(ls.get('mm.pidReg',null)||REG_ID)===PID)reg({tipo:'estado',id:PID,estado:'Enviado'});
+  if(PID&&(ls.get('mm.pidReg',null)||REG_ID)===PID)p0EstadoWA(PID);
   PIDE=[];ls.set('mm.pide',PIDE);setCorrige([]);
   PID=null;ls.set('mm.pid',null);ls.set('mm.pidSig',null);REG_SIG=null;REG_ID=null;
   ls.set('mm.last',{cart:Object.fromEntries(items().map(({id,c})=>[id,c])),at:Date.now()});
