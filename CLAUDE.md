@@ -41,4 +41,4 @@ Al terminar, comprobar que los dos catálogos tienen los mismos ids. Si falta un
 - Barrios nuevos (`ZONAS_NUEVAS`: Las Argentinas, La Culebra): envío gratis en diciembre y tiempo por confirmar. Desde el 1 de enero el envío también queda por confirmar; al aprobar tarifa y tiempo, pasarlos a `ZONAS`. Respaldo previo a esta publicación: rama `respaldo-antes-cobertura-2026-12-19`.
 - Teléfono: sigue opcional; se pide una vez por visita antes de confirmar, con «Seguir sin teléfono». Los errores salen junto al campo (`marcar`).
 - Pruebas: `tests/pedidos.py`, `tests/bloque1.py` y `tests/bloques235.py`.
-- Barrio «Morrillo» pasó a llamarse «Carretera Morrillo» (19 dic. 2026). En la hoja, los pedidos anteriores conservan «Morrillo»: sumarlos juntos en los informes.
+- Barrio «Morrillo» pasó a llamarse «Carretera Morrillo» (19 dic. 2026). En la hoja, los pedidos anteriores conservan «Morrillo»: sumarlos juntos en los informes. Se atiende hasta 4 km: `LIMITE` muestra ese aviso al cliente y en la hoja se guarda solo el nombre.

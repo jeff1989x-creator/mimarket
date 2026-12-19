@@ -78,7 +78,10 @@ with sync_playwright() as w:
     foto("1-inicio")
     p.select_option("#deliveryZone", "Carretera Morrillo")
     txt = p.locator("#zonaB").inner_text()
-    assert "Carretera Morrillo" in txt and "Envío GRATIS" in txt and not ver("#deliveryZone"), txt
+    assert p.locator("#deliveryZone option:checked").text_content() == "Carretera Morrillo (hasta 4 km)"
+    assert "Si vivís más lejos, elegí «Otra zona»" in p.locator("#deliveryStatus").text_content()
+    assert T("()=>datosPedido().barrio") == "Carretera Morrillo"
+    assert "Carretera Morrillo (hasta 4 km)" in txt and "Envío GRATIS" in txt and not ver("#deliveryZone"), txt
     foto("2-zona")
     p.click("#zonaB")
     assert ver("#deliveryZone")
