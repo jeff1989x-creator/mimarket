@@ -142,20 +142,32 @@ with sync_playwright() as w:
     assert d["barrio"] == "Otra zona (por confirmar)" and d["env"] == 0 and d["tel"] == "+50588888888"
     assert d["nota"].startswith("Entrega especial") and "ENTREGA ESPECIAL" in m
     assert "Envío: por confirmar" in m and "Envío: GRATIS" not in m and "Total sin envío" in m
-    # barrios nuevos: se registran con su nombre, con envío y tiempo por confirmar
-    for nuevo in ("Las Argentinas", "La Culebra"):
-        T("()=>$('#waNo').click()")
+    # barrios nuevos: gratis en diciembre, con tiempo por confirmar
+    def pedir(nuevo):
+        T("()=>{$('#waNo').click();$('#confNo').click()}")
         p.select_option("#checkoutZone", nuevo)
-        z = p.evaluate("document.querySelector('#zonaB').textContent")
-        assert nuevo in z and "por confirmar" in z and "minutos" not in z, z
-        assert "Por confirmar" in p.locator("#cartTotals").inner_text()
         T("()=>{HOJA_AT=Date.now();$('#send').click();ultimoGo=0;$('#confGo').click()}")
         p.wait_for_timeout(300)
-        d = p.evaluate("logs.filter(x=>x.tipo==='pedido').at(-1)")
-        m = unquote(p.locator("#confGo").get_attribute("href"))
-        assert d["barrio"] == nuevo and d["env"] == 0 and "Entrega especial" in d["nota"]
-        assert f"ENTREGA ESPECIAL:* {nuevo}" in m and f"· {nuevo}" in m and "Envío: por confirmar" in m
+        return (
+            p.evaluate("document.querySelector('#zonaB').textContent"),
+            p.evaluate("logs.filter(x=>x.tipo==='pedido').at(-1)"),
+            unquote(p.locator("#confGo").get_attribute("href")),
+        )
+
+    for nuevo in ("Las Argentinas", "La Culebra"):
+        z, d, m = pedir(nuevo)
+        assert nuevo in z and "Envío GRATIS" in z and "tiempo por confirmar" in z and "minutos" not in z, z
+        assert "Gratis" in p.locator("#cartTotals").inner_text()
+        assert d["barrio"] == nuevo and d["env"] == 0 and "Entrega especial" not in d["nota"]
+        assert f"Barrio nuevo: {nuevo}" in m and "Envío: GRATIS" in m and f"· {nuevo}" in m
     foto("7-nuevo")
+    # los barrios de siempre no cambian
+    z, d, m = pedir("Cruz Verde")
+    assert "Envío GRATIS" in z and "Barrio nuevo" not in m and d["barrio"] == "Cruz Verde"
+    p.clock.set_fixed_time("2027-01-02T18:00:00Z")
+    z, d, m = pedir("La Culebra")
+    assert "envío y tiempo por confirmar" in z and d["env"] == 0 and "Envío: por confirmar" in m and "C$ 20" not in m, (z, m)
+    p.select_option("#checkoutZone", "otra")
     # en enero vuelve la tarifa vigente, y la zona especial sigue por confirmar
     p.clock.set_fixed_time("2027-01-02T18:00:00Z")
     assert T("()=>tot(items()).env") == 0

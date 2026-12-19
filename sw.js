@@ -1,5 +1,5 @@
 // Pedidos MiMarket valida el catálogo al abrir y guarda una copia para cuando se pierde la conexión.
-const CACHE = 'mimarket-20261219-bloques235b';
+const CACHE = 'mimarket-20261219-cobertura';
 const BASE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './destacados.css', './destacados.js', './alternativas.css', './alternativas.js', './lista.js', './rastreo.js', './img/catalogo/fotos.json', './entregas.html', './entregas.webmanifest'];
 
 self.addEventListener('install', event => {
