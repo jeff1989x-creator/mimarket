@@ -33,3 +33,10 @@ Al terminar, comprobar que los dos catálogos tienen los mismos ids. Si falta un
 - Teléfono: sigue opcional, se recuerda como nombre y dirección; si se escribe se valida (`telNI`) y se guarda +505XXXXXXXX.
 - Respaldo de la versión anterior: rama `respaldo-antes-2026-12-14`.
 - Hoja privada: pestaña «Inconsistencias» (fórmula sobre «Inventario», productos en 0 o negativos) y columna Y «Conciliación» de Pedidos (MM-MDPTQ4 fila 46 = duplicado técnico).
+
+## Mejoras 19 dic. 2026
+- Bloque 1: `light-dark()` siempre lleva un color de respaldo antes (navegadores anteriores a 2024). Si un pedido ya registrado se cambia antes de 1 hora, el nuevo dice «Corrige y reemplaza al pedido…» en WhatsApp y en la nota (`CORRIGE`, `mm.corrige`). Respaldo: rama `respaldo-antes-2026-12-19`.
+- Buscador: `FRASES` cambia nombres populares de dos palabras; `VEND` y `BASICAS` solo ordenan los resultados.
+- Cobertura: el barrio se elige en la portada (`#zonaIni`). «Otra zona» envía una entrega especial: envío por confirmar, C$0 en el registro y aviso en la nota.
+- Teléfono: sigue opcional; se pide una vez por visita antes de confirmar, con «Seguir sin teléfono». Los errores salen junto al campo (`marcar`).
+- Pruebas: `tests/pedidos.py`, `tests/bloque1.py` y `tests/bloques235.py`.

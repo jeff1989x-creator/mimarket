@@ -56,7 +56,7 @@ with sync_playwright() as w:
 
     def preparar(cantidad):
         T(
-            "()=>{zone=ZONAS[0];$('#nom').value='Prueba';$('#dir').value='Casa';$('#nota').value='Timbre';"
+            "()=>{sinTel=true;zone=ZONAS[0];$('#nom').value='Prueba';$('#dir').value='Casa';$('#nota').value='Timbre';"
             f"cart={{23588:{cantidad}}};saveCart()}}"
         )
 

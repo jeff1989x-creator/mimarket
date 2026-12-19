@@ -45,7 +45,7 @@ with sync_playwright() as w:
 
     p.wait_for_timeout(400)
     test(
-        """()=>{zone=ZONAS[0];$('#nom').value='Prueba';$('#dir').value='Casa';PIDE=['2 aguacates'];ls.set('mm.pide',PIDE);saveCart();
+        """()=>{sinTel=true;zone=ZONAS[0];$('#nom').value='Prueba';$('#dir').value='Casa';PIDE=['2 aguacates'];ls.set('mm.pide',PIDE);saveCart();
  document.addEventListener('click',e=>{if(e.target.id==='waOtra'||e.target.id==='confGo'){window.blocked=e.defaultPrevented;e.preventDefault()}})}"""
     )
 
