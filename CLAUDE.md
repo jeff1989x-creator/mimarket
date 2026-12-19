@@ -53,3 +53,4 @@ Al terminar, comprobar que los dos catálogos tienen los mismos ids. Si falta un
 - Entregas (`revisarVersion`): igual, pero solo recarga si nadie tiene la sesión abierta (recargar cierra la sesión).
 - Prueba: `tests/actualizacion.py`. Respaldo previo: rama `respaldo-antes-autoactualizar-2026-12-19`.
 - Ojo: desde el «P0 piloto» (commit 143fd4a) `tests/pedidos.py`, `bloque1.py` y `bloques235.py` fallan porque esperan el registro por sendBeacon; hay que actualizarlas a la cola P0.
+- Botón Claro/Oscuro en el menú ☰ (`temaB`, `temaF`, `mm.tema`): la app sigue al modo del teléfono hasta que el cliente elige; la elección se aplica antes de pintar (script al inicio del `<head>`). Prueba: `tests/tema.py`.
