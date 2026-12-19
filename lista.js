@@ -111,7 +111,7 @@
 .lsF select,.lsF input{min-height:42px;padding:6px 8px}
 .lsF .lsP{display:flex;justify-content:space-between;gap:8px;font-size:14px;margin-top:6px}
 .lsF .lsP b{white-space:nowrap}
-.lsF .lsA{font-size:13px;font-weight:800;color:light-dark(#8a5300,#ffbf55)}
+.lsF .lsA{font-size:13px;font-weight:800;color:#8a5300;color:light-dark(#8a5300,#ffbf55)}
 .lsTot{display:flex;justify-content:space-between;font-weight:900;font-size:18px;margin-top:12px}
 .lsX{display:block;width:100%;margin-top:8px;background:transparent;color:var(--ink);font-weight:700;min-height:44px}`;
   document.head.appendChild(css);

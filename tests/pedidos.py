@@ -92,7 +92,12 @@ with sync_playwright() as w:
     ):
         test("()=>{" + cambio + "}")
         nuevo = comprobar(i)
-        assert nuevo[campo] == valor and nuevo["id"] != inicial["id"]
+        anterior = inicial["id"]
+        recibido = nuevo[campo]
+        if campo == "nota":
+            recibido = recibido.split(" · ")[-1]
+        assert recibido == valor and nuevo["id"] != anterior
+        assert "Corrige y reemplaza" in nuevo["nota"] and anterior in nuevo["nota"]
         inicial = nuevo
     assert nuevo["items"][0]["c"] == 2
     seguimiento = '"' + nuevo["id"] + '","hoy","Enviado","","En camino",""'

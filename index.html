@@ -11,7 +11,9 @@
    PICTURE: the working shop list itself under the logo band.
    COLOUR and TYPE: logo black band, MiMarket orange and red; Baloo 2 + Nunito Sans.
    LAYOUT: logo band, search and sections, product list, order slip beside or below. */
-:root{color-scheme:light dark;--bg:light-dark(#fffaf2,#141210);--card:light-dark(#fff,#211d18);--ink:light-dark(#1d1915,#f6efe4);--soft:light-dark(#6b6052,#b8ab97);--line:light-dark(#ecdfca,#3a3228);--o:#ffa000;--r:#d62a2a;--wa:#1f9d55}
+/* Colores de respaldo: los navegadores sin light-dark() (antes de 2024) usan siempre el tema claro */
+:root{color-scheme:light;--bg:#fffaf2;--card:#fff;--ink:#1d1915;--soft:#6b6052;--line:#ecdfca;--o:#ffa000;--r:#d62a2a;--wa:#1f9d55}
+@supports (color:light-dark(#000,#fff)){:root{color-scheme:light dark;--bg:light-dark(#fffaf2,#141210);--card:light-dark(#fff,#211d18);--ink:light-dark(#1d1915,#f6efe4);--soft:light-dark(#6b6052,#b8ab97);--line:light-dark(#ecdfca,#3a3228);--o:#ffa000;--r:#d62a2a;--wa:#1f9d55}}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
@@ -38,7 +40,7 @@ main{max-width:1240px;margin:0 auto;padding:22px max(5vw,16px) 110px;display:gri
 #qx{flex:none;min-width:44px;background:transparent;color:var(--soft);font-size:18px}
 .info{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:4px 0 10px;font-weight:700}
 .info button{min-height:36px;background:transparent;color:var(--r);padding:0 8px}
-.sug{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}.sug button{min-height:38px;background:light-dark(#fff1d6,#33291c);color:var(--ink)}
+.sug{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}.sug button{min-height:38px;background:#fff1d6;background:light-dark(#fff1d6,#33291c);color:var(--ink)}
 .dhd{display:flex;justify-content:space-between;align-items:center;margin:14px 0 8px}.dhd h3{font-family:"Baloo 2",system-ui,sans-serif;font-size:22px;margin:0}
 .dnav{display:flex;gap:6px}.dnav button{min-width:40px;min-height:40px;padding:0;background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
 .rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 10px;scrollbar-width:none}.rail::-webkit-scrollbar{display:none}
@@ -68,31 +70,31 @@ main{max-width:1240px;margin:0 auto;padding:22px max(5vw,16px) 110px;display:gri
 .pide{margin:12px 0;padding:14px;border:2px dashed var(--line);border-radius:14px;text-align:left}.pide b{display:block;font-size:1.05em}.pide .note{margin:4px 0 10px}.pideF{display:flex;gap:8px}.pideF input{flex:1;min-width:0}.pideF button{white-space:nowrap;font-weight:800}
 .lines .pdn{display:block;color:var(--soft);font-weight:600;font-size:.85em}
 .unavailable-cart .rm{margin-left:6px}
-.rm{flex:none;min-width:36px;min-height:36px;padding:0;border-radius:10px;background:light-dark(#fde2dc,#4a1d16);color:var(--r);font-size:15px}
+.rm{flex:none;min-width:36px;min-height:36px;padding:0;border-radius:10px;background:#fde2dc;background:light-dark(#fde2dc,#4a1d16);color:var(--r);font-size:15px}
 .vac{width:100%;margin-top:12px;background:transparent;color:var(--r);box-shadow:inset 0 0 0 2px var(--r)}
 .wt{display:block;font-size:13px;font-weight:600;color:var(--soft)}.price small{font-size:12px;font-weight:700;color:var(--soft);margin-left:2px}
-.sgb{margin-top:14px;padding:12px;border-radius:12px;background:light-dark(#fff1d6,#33291c)}.sgb b{display:block;margin-bottom:6px}
+.sgb{margin-top:14px;padding:12px;border-radius:12px;background:#fff1d6;background:light-dark(#fff1d6,#33291c)}.sgb b{display:block;margin-bottom:6px}
 .sgi{display:flex;align-items:center;gap:8px;padding:4px 0;font-size:15px}.sgi span:first-child{flex:1}.sgi button{min-width:40px;min-height:40px;padding:0;background:var(--o);color:#111}
 .repb{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--card);border:2px solid var(--o);border-radius:14px;padding:12px 14px;margin-bottom:16px}.repb button{background:var(--o);color:#111}
 .pill{display:inline-block;padding:2px 10px;border-radius:99px;font-size:13px;font-weight:800;background:var(--r);color:#fff;margin-right:6px}.pill.on{background:#1f9d55}
-.loc{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:light-dark(#e8f5ee,#16301f);font-size:14px;line-height:1.45}
+.loc{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:#e8f5ee;background:light-dark(#e8f5ee,#16301f);font-size:14px;line-height:1.45}
 #top{position:fixed;left:max(4vw,14px);bottom:calc(84px + env(safe-area-inset-bottom));z-index:6;min-height:44px;padding:0 16px;border-radius:99px;background:#0a0a0a;color:#fff;box-shadow:0 6px 18px #0005}
 @media(min-width:861px){#top{bottom:24px}}
-mark{background:light-dark(#ffe0a3,#6b4a00);color:inherit;border-radius:3px;padding:0 1px}
+mark{background:#ffe0a3;background:light-dark(#ffe0a3,#6b4a00);color:inherit;border-radius:3px;padding:0 1px}
 .prod{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 12px;display:flex;align-items:center;gap:10px}
 .prod .n{flex:1;font-weight:700;line-height:1.25}
-.pic{flex:none;width:58px;height:58px;border-radius:12px;background:light-dark(#fff4dc,#2d2620);display:grid;place-items:center}.pic svg{width:46px;height:46px}
+.pic{flex:none;width:58px;height:58px;border-radius:12px;background:#fff4dc;background:light-dark(#fff4dc,#2d2620);display:grid;place-items:center}.pic svg{width:46px;height:46px}
 .price{font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
 .step{display:flex;align-items:center;gap:4px}.step button{min-width:44px;padding:0;background:var(--o);color:#111}.step button.m{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}.step b{min-width:22px;text-align:center}
-.slip{background:var(--card);border-radius:6px;padding:22px 18px 18px;box-shadow:0 8px 24px light-dark(#0001,#0007);position:sticky;top:12px;
+.slip{background:var(--card);border-radius:6px;padding:22px 18px 18px;box-shadow:0 8px 24px #0001;box-shadow:0 8px 24px light-dark(#0001,#0007);position:sticky;top:12px;
  -webkit-mask:radial-gradient(circle 6px at 50% 0,#0000 98%,#000) 0 0/16px 100% repeat-x;mask:radial-gradient(circle 6px at 50% 0,#0000 98%,#000) 0 0/16px 100% repeat-x}
 .lines{margin:10px 0;padding:10px 0;border-block:2px dashed var(--line);font-size:15px}
 .send{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:16px;min-height:52px;border-radius:14px;background:var(--wa);color:#fff;font-weight:800;text-decoration:none;font-size:17px}
-.send[aria-disabled=true]{background:light-dark(#8fc9a6,#2c5a3f)}
+.send[aria-disabled=true]{background:#8fc9a6;background:light-dark(#8fc9a6,#2c5a3f)}
 .wa-pending{margin:12px 0 0;padding:12px 14px;border:2px solid var(--line);border-radius:12px}
 .wa-pending p{margin:0 0 8px}
 .wa-pending button{background:var(--o);color:#111}
-.msg{padding:10px 14px;border-radius:12px;background:light-dark(#fde2dc,#4a1d16);font-weight:700;margin-top:10px}
+.msg{padding:10px 14px;border-radius:12px;background:#fde2dc;background:light-dark(#fde2dc,#4a1d16);font-weight:700;margin-top:10px}
 .note{color:var(--soft);font-size:14px}
 .empty{padding:24px;text-align:center;color:var(--soft);border:2px dashed var(--line);border-radius:14px}
 .bar{position:fixed;left:0;right:0;bottom:0;padding:12px max(5vw,16px) calc(12px + env(safe-area-inset-bottom));background:#0a0a0a;color:#fff;display:none;align-items:center;justify-content:space-between;gap:12px;z-index:5}
@@ -119,7 +121,7 @@ html.big{zoom:1.18}
 .dcard .tag.fv{background:var(--r);color:#fff}
 .dat{padding:12px 14px;border-radius:12px;border:2px solid var(--line);margin-top:14px;line-height:1.4}.dat b{display:block;margin-bottom:2px}
 .dat button{min-height:36px;background:transparent;color:var(--r);padding:0;margin-top:4px}
-.seg{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:light-dark(#eef2ff,#1c2033);font-size:14px;line-height:1.45}
+.seg{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:#eef2ff;background:light-dark(#eef2ff,#1c2033);font-size:14px;line-height:1.45}
 .ov{position:fixed;inset:0;z-index:80;background:#000a;display:grid;place-items:center;padding:16px}.ov[hidden]{display:none}
 .box{background:var(--card);color:var(--ink);border-radius:18px;padding:20px;max-width:420px;width:100%;max-height:92vh;overflow:auto}
 .box h3{font-family:"Baloo 2",system-ui,sans-serif;font-size:25px;margin:0 0 8px;line-height:1.1}
@@ -135,11 +137,11 @@ html.big{zoom:1.18}
 .tile{min-height:80px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;padding:10px 14px;background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 2px var(--line);border-radius:16px;text-align:left;line-height:1.15}
 .tile span{font-size:28px;line-height:1}.tile small{font-weight:600;color:var(--soft);font-size:13px}
 .lk{min-height:40px;background:transparent;color:var(--r);padding:0;margin-top:10px}
-.locb{width:100%;margin-top:14px;min-height:48px;background:light-dark(#e8f5ee,#16301f);color:var(--ink);box-shadow:inset 0 0 0 2px #1f9d55}
+.locb{width:100%;margin-top:14px;min-height:48px;background:#e8f5ee;background:light-dark(#e8f5ee,#16301f);color:var(--ink);box-shadow:inset 0 0 0 2px #1f9d55}
 .loc{margin:14px 0 0}.loc .lk{margin:0 0 0 6px}
 details.seg summary{cursor:pointer;font-weight:800;list-style:none}details.seg summary::-webkit-details-marker{display:none}details.seg p{margin:6px 0 0}
 .prod.off{opacity:.6;background:transparent;border-style:dashed}.prod.off .n{color:var(--soft)}
-.na{flex:none;font-size:13px;font-weight:800;color:var(--soft);background:light-dark(#efe7da,#2a241d);padding:6px 10px;border-radius:99px;white-space:nowrap}
+.na{flex:none;font-size:13px;font-weight:800;color:var(--soft);background:#efe7da;background:light-dark(#efe7da,#2a241d);padding:6px 10px;border-radius:99px;white-space:nowrap}
 .dcard .tag.of{background:var(--r);color:#fff}.old{color:var(--soft);font-weight:600;font-size:13px;margin-right:4px}
 .dcard .ofb{display:block;width:max-content;margin:3px 0 0}
 .ofb{display:inline-block;background:var(--r);color:#fff;border-radius:6px;padding:0 6px;font-size:12px;font-weight:800;margin-left:4px;vertical-align:1px}
@@ -168,7 +170,7 @@ details.seg summary{cursor:pointer;font-weight:800;list-style:none}details.seg s
 .sugTipos{display:grid;grid-template-columns:1fr 1fr;gap:8px}.sugTipos label{display:flex;gap:6px;align-items:center;border:2px solid var(--line);border-radius:10px;padding:8px;font-weight:700;font-size:15px;min-height:44px}
 .sugTipos input{width:20px;height:20px;min-height:0;flex:none;margin:0;padding:0;accent-color:#ffa000}
 #sugEnv{display:flex!important;align-items:center;justify-content:center;min-height:52px;border-radius:14px;background:#ffa000;color:#111;font-weight:900}
-.sugTipos label:has(input:checked){border-color:var(--o);background:light-dark(#fff3cd,#3a2e00)}
+.sugTipos label:has(input:checked){border-color:var(--o);background:#fff3cd;background:light-dark(#fff3cd,#3a2e00)}
 #sugTxt{width:100%;font:16px "Nunito Sans",system-ui,sans-serif;border:2px solid var(--line);border-radius:12px;padding:10px;background:var(--card);color:var(--ink);resize:vertical}
 #menuP button{background:transparent;color:var(--ink);text-align:left;font:700 16px "Nunito Sans",system-ui,sans-serif;padding:10px 12px;min-height:44px;border-radius:8px}
 #menuP button[aria-pressed=true]{background:var(--o);color:#111}
@@ -347,7 +349,7 @@ const ABRE=7,CIERRA=18; // todos los días 7 a. m. a 6 p. m.
 function nowNI(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Managua',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date());const h=Number(p.find(x=>x.type==='hour').value),m=Number(p.find(x=>x.type==='minute').value);return h+m/60}
 function horario(){const h=nowNI(),open=h>=ABRE&&h<CIERRA;
   $('#hor').innerHTML=open?'🟢 Abierto · hasta las 6 p. m.':`🔴 Cerrado · abrimos ${h<ABRE?'hoy':'mañana'} a las 7 a. m.`;
-  $('#closed').innerHTML=open?'':`<div class="msg" style="background:light-dark(#fff1d6,#33291c);margin:12px 0 0">Ahora estamos cerrados. Puedes dejar tu pedido y te lo llevamos ${h<ABRE?'hoy desde las 7 a. m.':'mañana desde las 7 a. m.'}</div>`;
+  $('#closed').innerHTML=open?'':`<div class="msg" style="background:#fff1d6;background:light-dark(#fff1d6,#33291c);margin:12px 0 0">Ahora estamos cerrados. Puedes dejar tu pedido y te lo llevamos ${h<ABRE?'hoy desde las 7 a. m.':'mañana desde las 7 a. m.'}</div>`;
   const o=[];if(open){o.push('Lo antes posible');if(h<10.5)o.push('Hoy en la mañana (antes de las 11)');if(h<12.5)o.push('Hoy al mediodía (11 a 1)');if(h<17)o.push('Hoy en la tarde (1 a 6)')}
   else if(h<ABRE){o.push('Hoy a primera hora (7 a. m.)','Hoy al mediodía (11 a 1)','Hoy en la tarde (1 a 6)')}
   if(!(h<ABRE))o.push(open?'Mañana en la mañana':'Mañana a primera hora (7 a. m.)','Mañana al mediodía (11 a 1)','Mañana en la tarde (1 a 6)');
@@ -637,7 +639,7 @@ function slip(){
   $('#barTxt').textContent=it.length?`${it.length} ${it.length===1?'producto':'productos'}${PIDE.length?` + ${PIDE.length} por confirmar`:''} · ${ships?cs(t.total):'Subtotal '+cs(t.sub)}`:PIDE.length?`${PIDE.length} por confirmar`:'Revisá tu pedido';
   link();extras();repeatBox();
 }
-function msg(){const it=items(),t=tot(it);const L=['*Pedido MiMarket a domicilio*',`Pedido #${pid()}`,...(rifa()?[`🎟️ Boleto para la rifa de la canasta básica (23 de dic.): *${pid()}*`]:[]),''];
+function msg(){const it=items(),t=tot(it);const L=['*Pedido MiMarket a domicilio*',`Pedido #${pid()}`,...(CORRIGE.length?[`✏️ *${textoCorrige()}.* Por favor preparen solo este.`]:[]),...(rifa()?[`🎟️ Boleto para la rifa de la canasta básica (23 de dic.): *${pid()}*`]:[]),''];
   for(const i of it){if(i.combo){const tt=Math.round(i.p*i.c*100)/100,f=i.p/i.full;let acc=0;L.push(`🎁 ${i.c} x ${i.n} (-${i.d}%): ${cs(tt)}`);
     i.parts.forEach((x,k)=>{const q=x.q*i.c;const ln=k===i.parts.length-1?Math.round((tt-acc)*100)/100:Math.round(x.p.p*q*f*100)/100;acc+=ln;L.push(`   ${q} x ${x.p.n} (combo) — ${cs(ln)} (#${x.p.id})`)});continue}
   L.push(`${i.c}${i.w?' lb':''} x ${i.n}${i.of&&i.c>=(i.of.n||1)?` (${i.of.loco?'precio loco':'oferta'} -${i.of.d}%)`:''} — ${cs(lt(i))} (#${i.id})`)}
@@ -704,6 +706,10 @@ $('#send').addEventListener('click',e=>{
 const REG='https://script.google.com/macros/s/AKfycbx1zCv8SVvGgzkpECDTfpvR2e93NxctDYnV7Jwh6imP9mYOAfEcHq25n0G_sr8lBWCNug/exec'; // URL de la aplicación web de Google Apps Script
 const DEV=(()=>{let d=ls.get('mm.dev',null);if(!d){d=Math.random().toString(36).slice(2,10);ls.set('mm.dev',d)}return d})();
 let PID=ls.get('mm.pid',null);
+/* Corrección: números ya registrados que este pedido reemplaza (solo si se registraron hace menos de 1 hora) */
+let CORRIGE=ls.get('mm.corrige',[])||[];
+const setCorrige=l=>{CORRIGE=l;ls.set('mm.corrige',l)};
+const textoCorrige=()=>CORRIGE.length?`Corrige y reemplaza ${CORRIGE.length>1?'a los pedidos':'al pedido'} ${CORRIGE.join(', ')}`:'';
 function pid(){if(!PID){PID='MM-'+crypto.getRandomValues(new Uint32Array(1))[0].toString(36).padStart(6,'0').slice(-6).toUpperCase();ls.set('mm.pid',PID)}return PID}
 function reg(d){if(!REG)return;d.dev=DEV;const b=JSON.stringify(d);
   try{if(navigator.sendBeacon&&navigator.sendBeacon(REG,new Blob([b],{type:'text/plain'})))return}catch(e){}
@@ -721,13 +727,17 @@ function prepararPedido(){
   const datos=datosPedido(),firma=JSON.stringify(datos);
   const anterior=REG_ID||ls.get('mm.pidReg',null);
   const igual=!!anterior&&anterior===PID&&(REG_SIG||ls.get('mm.pidSig',null))===firma;
-  if(anterior&&anterior===PID&&!igual)PID=null;
+  if(!igual&&Date.now()-ls.get('mm.pidAt',0)>36e5)setCorrige([]);
+  if(anterior&&anterior===PID&&!igual){
+    if(Date.now()-ls.get('mm.pidAt',0)<=36e5)setCorrige([...CORRIGE,anterior]);
+    PID=null;
+  }
   return {datos,firma,igual,id:pid()};
 }
 function regPedido({datos,firma,igual,id}){
   if(igual)return;
-  ls.set('mm.pidReg',id);ls.set('mm.pidSig',firma);REG_ID=id;REG_SIG=firma;
-  reg({...datos,id});
+  ls.set('mm.pidReg',id);ls.set('mm.pidSig',firma);ls.set('mm.pidAt',Date.now());REG_ID=id;REG_SIG=firma;
+  reg({...datos,nota:[textoCorrige(),datos.nota].filter(Boolean).join(' · '),id});
   /* Rastreo: el teléfono recuerda solo el número de sus pedidos */
   const mis=(ls.get('mm.mis',[])||[]).filter(x=>x&&x.id&&x.id!==id&&Date.now()-x.at<14*864e5);mis.push({id,at:Date.now(),total:datos.tot});ls.set('mm.mis',mis.slice(-5));
   try{dispatchEvent(new Event('mm:pedido'))}catch(e){}}
@@ -787,16 +797,16 @@ $('#waSi').addEventListener('click',()=>{reg({tipo:'estado',id:pid(),estado:'Env
 $('#waNo').addEventListener('click',()=>{ovr('#waAb',false);setWaPending(false)});
 $('#waOtra').addEventListener('click',e=>{if(!items().length&&!PIDE.length){e.preventDefault()}});
 let ultimoLink=waPending?ls.get('mm.waLink',''):'';
-function terminar(){if(!waPending)return;AVISO=[];rifaBoleto(PID);PID=null;ls.set('mm.pid',null);ls.set('mm.pidSig',null);REG_SIG=null;REG_ID=null;
+function terminar(){if(!waPending)return;const reenvio=ultimoLink||orderLink();AVISO=[];setCorrige([]);rifaBoleto(PID);PID=null;ls.set('mm.pid',null);ls.set('mm.pidSig',null);REG_SIG=null;REG_ID=null;
   const it=items();if(it.length)ls.set('mm.last',{cart:Object.fromEntries(it.map(({id,c})=>[id,c])),at:Date.now()});
   cart={};PIDE=[];ls.set('mm.pide',PIDE);editDat=false;vacArm=false;clearTimeout(vacT);saveCart();datos();setWaPending(false);openSlip(false);
   sec='Todo';$('#q').value='';chips();list();scrollTo({top:0});
-  $('#exAgain').hidden=true;ovr('#exito',true)}
+  $('#exAgain').href=reenvio;ovr('#exito',true)}
 function rifaBoleto(id){const e=$('#exRifa');if(!e)return;e.hidden=!(rifa()&&id);e.textContent=`🎟️ Tu boleto para la rifa del 23 de dic.: ${id||''}. Participa si el pedido se entrega.`}
 $('#exOk').addEventListener('click',()=>ovr('#exito',false));
 $('#waDone').addEventListener('click',()=>{
   if(PID&&(ls.get('mm.pidReg',null)||REG_ID)===PID)reg({tipo:'estado',id:PID,estado:'Enviado'});
-  PIDE=[];ls.set('mm.pide',PIDE);
+  PIDE=[];ls.set('mm.pide',PIDE);setCorrige([]);
   PID=null;ls.set('mm.pid',null);ls.set('mm.pidSig',null);REG_SIG=null;REG_ID=null;
   ls.set('mm.last',{cart:Object.fromEntries(items().map(({id,c})=>[id,c])),at:Date.now()});
   cart={};

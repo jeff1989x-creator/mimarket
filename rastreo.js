@@ -30,7 +30,7 @@
 .trk .tB a,.trk .tB button{flex:1 1 130px;min-height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:800;text-decoration:none;font-size:14px;padding:0 10px}
 .trk .tB a{background:var(--o);color:#111}
 .trk .tB button{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
-.trk .tC{margin:10px 0 0;padding:10px;border-radius:12px;background:light-dark(#fdeceb,#3a1f1f)}
+.trk .tC{margin:10px 0 0;padding:10px;border-radius:12px;background:#fdeceb;background:light-dark(#fdeceb,#3a1f1f)}
 .trk .tC label{display:block;font-weight:800;margin:0 0 6px}
 .trk .tC select{width:100%;min-height:44px;margin:0 0 8px}
 .trk [hidden]{display:none!important}
