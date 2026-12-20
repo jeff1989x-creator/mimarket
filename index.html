@@ -739,7 +739,7 @@ function slip(){
   $('#barTxt').textContent=it.length?`${it.length} ${it.length===1?'producto':'productos'}${PIDE.length?` + ${PIDE.length} por confirmar`:''} · ${ships?cs(t.total):'Subtotal '+cs(t.sub)}`:PIDE.length?`${PIDE.length} por confirmar`:'Revisá tu pedido';
   link();extras();repeatBox();
 }
-function msg(){const it=items(),t=tot(it);const L=['*Pedido MiMarket a domicilio*',`Pedido #${pid()}`,...(especial()?[`🛵 *ENTREGA ESPECIAL:* ${nueva()?zone:'fuera de las zonas habituales'}. Por favor confirmen si llegan, el costo del envío y el tiempo.`]:nueva()?[`🛵 *Barrio nuevo: ${zone}.* Por favor confirmen el tiempo de entrega.`]:[]),...(CORRIGE.length?[`✏️ *${textoCorrige()}.* Por favor preparen solo este.`]:[]),...(rifa()?[`🎟️ Boleto para la rifa de la canasta básica (23 de dic.): *${pid()}*`]:[]),''];
+function msg(){const it=items(),t=tot(it);const L=['*Pedido MiMarket a domicilio*',`Pedido #${pid()}`,...(especial()?[`🛵 *ENTREGA ESPECIAL:* ${nueva()?zone:'fuera de las zonas habituales'}. Por favor confirmen si llegan, el costo del envío y el tiempo.`]:nueva()?[`🛵 *Barrio nuevo: ${zone}.* Por favor confirmen el tiempo de entrega.`]:[]),...(CORRIGE.length?[`✏️ *${textoCorrige()}.* Por favor preparen solo este.`]:[]),...(rifa()?[`🎟️ Participo en la rifa de la canasta básica (23 de dic.). Mi número de boleto me lo mandan al entregar.`]:[]),''];
   for(const i of it){if(i.combo){const tt=Math.round(i.p*i.c*100)/100,f=i.p/i.full;let acc=0;L.push(`🎁 ${i.c} x ${i.n} (-${i.d}%): ${cs(tt)}`);
     i.parts.forEach((x,k)=>{const q=x.q*i.c;const ln=k===i.parts.length-1?Math.round((tt-acc)*100)/100:Math.round(x.p.p*q*f*100)/100;acc+=ln;L.push(`   ${q} x ${x.p.n} (combo) — ${cs(ln)} (#${x.p.id})`)});continue}
   L.push(`${i.c}${i.w?' lb':''} x ${i.n}${i.of&&i.c>=(i.of.n||1)?` (${i.of.loco?'precio loco':'oferta'} -${i.of.d}%)`:''} — ${cs(lt(i))} (#${i.id})`)}
@@ -989,7 +989,7 @@ function terminar(){if(!waPending)return;const reenvio=ultimoLink||orderLink();A
   cart={};PIDE=[];ls.set('mm.pide',PIDE);editDat=false;vacArm=false;clearTimeout(vacT);saveCart();datos();setWaPending(false);openSlip(false);
   sec='Todo';$('#q').value='';chips();list();scrollTo({top:0});
   $('#exAgain').href=reenvio;ovr('#exito',true)}
-function rifaBoleto(id){const e=$('#exRifa');if(!e)return;e.hidden=!(rifa()&&id);e.textContent=`🎟️ Tu boleto para la rifa del 23 de dic.: ${id||''}. Participa si el pedido se entrega.`}
+function rifaBoleto(id){const e=$('#exRifa');if(!e)return;e.hidden=!(rifa()&&id);e.textContent=`🎟️ Participás en la rifa del 23 de dic. Cuando entreguemos tu pedido te mandamos tu número de boleto por WhatsApp.`}
 $('#exOk').addEventListener('click',()=>ovr('#exito',false));
 $('#waDone').addEventListener('click',()=>{
   if(PID&&(ls.get('mm.pidReg',null)||REG_ID)===PID)p0EstadoWA(PID);

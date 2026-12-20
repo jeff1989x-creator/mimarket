@@ -54,3 +54,6 @@ Al terminar, comprobar que los dos catálogos tienen los mismos ids. Si falta un
 - Prueba: `tests/actualizacion.py`. Respaldo previo: rama `respaldo-antes-autoactualizar-2026-12-19`.
 - Ojo: desde el «P0 piloto» (commit 143fd4a) `tests/pedidos.py`, `bloque1.py` y `bloques235.py` fallan porque esperan el registro por sendBeacon; hay que actualizarlas a la cola P0.
 - Solo modo claro (decisión del dueño, 19 dic. 2026): `color-scheme:light` fijo y `<meta name="color-scheme" content="light">`; la app ya no sigue el modo oscuro del teléfono y se quitó el botón Claro/Oscuro. Los `light-dark()` del CSS quedan pero siempre dan el color claro. Prueba: `tests/tema.py`.
+
+## Rifa con boletos numerados (20 dic. 2026)
+- El boleto ya no es el número de pedido: el panel numera los pedidos entregados del 5 al 22 de dic. desde el 1, por hora de entrega (calc `rifa`), y muestra al lado el pedido y un botón «Avisar» que abre WhatsApp con el número. La app ya no muestra un número: avisa que el número llega por WhatsApp al entregar.
