@@ -57,3 +57,9 @@ Al terminar, comprobar que los dos catálogos tienen los mismos ids. Si falta un
 
 ## Rifa con boletos numerados (20 dic. 2026)
 - El boleto ya no es el número de pedido: el panel numera los pedidos entregados del 5 al 22 de dic. desde el 1, por hora de entrega (calc `rifa`), y muestra al lado el pedido y un botón «Avisar» que abre WhatsApp con el número. La app ya no muestra un número: avisa que el número llega por WhatsApp al entregar.
+
+## Navidad (20 dic. 2026)
+- Del 1 dic. al 6 ene. un script al inicio del `<head>` pone la clase `navidad` en `<html>`; el 7 de enero todo vuelve solo al estilo normal. Bloque CSS «Temporada navideña»: franja verde pino con puntitos, luces, árbol de Navidad (SVG dentro del CSS, `.top::before`), saludo `.nav-saludo`, etiquetas y barra en verde, rifa y ofertas en rojo, nieve liviana (`.nieve`, no sale con «reducir animaciones»). Los botones de compra siguen naranja.
+- Carrusel «🎄 Para tu cena navideña»: ids en `NAVIDAD` (cerdo, piernas, manzana, sidra, vino, pasas, piña, mayonesa, Coca Cola 3 L, Eskimo ron con pasas).
+- Logo del encabezado: ahora WebP sin fondo negro (queda para siempre).
+- Respaldo previo: rama `respaldo-antes-navidad-2026-12-20`.
