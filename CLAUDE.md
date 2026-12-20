@@ -63,3 +63,4 @@ Al terminar, comprobar que los dos catálogos tienen los mismos ids. Si falta un
 - Carrusel «🎄 Para tu cena navideña»: ids en `NAVIDAD` (cerdo, piernas, manzana, sidra, vino, pasas, piña, mayonesa, Coca Cola 3 L, Eskimo ron con pasas).
 - Logo del encabezado: ahora WebP sin fondo negro (queda para siempre).
 - Respaldo previo: rama `respaldo-antes-navidad-2026-12-20`.
+- El cliente ve en la tarjeta de la rifa cuántos boletos tiene («🎟️ Tenés N boletos»): `rifaContar` lee la pestaña pública `rifa` de la hoja de precios (A dispositivo, B boletos; fórmula QUERY+IMPORTRANGE de la hoja privada: pedidos Entregado del 5 al 22 dic., sin el teléfono interno zrzeapjl). Cuenta solo los pedidos hechos desde ese teléfono. Los números siguen llegando por WhatsApp desde el panel. Prueba: `tests/rifa.py`.

@@ -275,6 +275,9 @@ mark{background:var(--mark);border-radius:4px}
 .box{border-radius:var(--rd-3);box-shadow:var(--sh-2)}
 .slip{box-shadow:var(--sh-2)}
 
+.lanza.rifa .rifa-c{display:flex;flex-direction:column;gap:2px}
+.lanza.rifa .rifa-n{font-size:var(--fs-2);font-weight:800;color:#fff}
+.lanza.rifa .rifa-n strong{font-family:var(--font-t);font-size:var(--fs-5);color:#ffd54a;line-height:1}
 /* ===== Temporada navideña (1 dic. – 6 ene.) · solo con html.navidad =====
    Verde pino y rojo navideño como acentos; el naranja sigue siendo el color de los botones de compra. */
 .navidad{--pino:#0f4d36;--pino-2:#16674a;--nav-r:#c8102e;--oro:#f2b632}
@@ -468,7 +471,14 @@ const LANZA=['2026-12-01','2026-12-31']; // envío gratis por la app todo diciem
 const lanza=()=>{const h=HOY();return h>=LANZA[0]&&h<=LANZA[1]};
 const RIFA={desde:'2026-12-05',hasta:'2026-12-22',sorteo:'2026-12-23'}; // rifa de una canasta básica: 1 boleto por pedido entregado
 const rifa=()=>{const h=HOY();return h>=RIFA.desde&&h<=RIFA.hasta};
-const rifaHTML=()=>{const h=HOY();return rifa()?'<div class="lanza rifa"><b>🎁 Rifa canasta básica</b><span>Cada pedido = 1 boleto · sorteo 23 dic.</span></div>':h===RIFA.sorteo?'<div class="lanza rifa"><b>🎁 ¡Hoy es la rifa de la canasta básica!</b><span>Revisá tu número de boleto en tu WhatsApp. Anunciamos al ganador hoy.</span></div>':''};
+/* Boletos del cliente: pestaña pública «rifa» de la hoja de precios (solo código del teléfono y cantidad, sin datos personales) */
+let RIFA_N=null,RIFA_AT=0;
+const rifaTxt=()=>RIFA_N>0?`<span class="rifa-n">🎟️ Tenés <strong>${RIFA_N}</strong> ${RIFA_N===1?'boleto':'boletos'}</span><span>Tus números te llegan por WhatsApp · sorteo 23 dic.</span>`:'<span>Cada pedido entregado = 1 boleto · sorteo 23 dic.</span>';
+async function rifaContar(forzar){if(!(rifa()||HOY()===RIFA.sorteo)||!/^https?:/.test(location.protocol))return;if(!forzar&&Date.now()-RIFA_AT<6e5)return;RIFA_AT=Date.now();
+  try{const r=await fetch('https://docs.google.com/spreadsheets/d/1BusGyzklO50FDFPaIYkF_3sDJnDK3XE_qgJVGC8zFS8/gviz/tq?tqx=out:csv&sheet=rifa&tq='+encodeURIComponent(`select B where A='${String(DEV).replace(/[^a-z0-9]/gi,'')}'`)+'&_='+Date.now(),{cache:'no-store'});
+    if(!r.ok)return;const t=(await r.text()).replace(/"/g,'').split(/\r?\n/).map(x=>x.trim()).filter(Boolean);const n=parseInt(t[t.length-1],10);const nuevo=Number.isFinite(n)?n:0;
+    if(nuevo!==RIFA_N){RIFA_N=nuevo;document.querySelectorAll('.lanza.rifa .rifa-c').forEach(e=>{e.innerHTML=rifaTxt()})}}catch(e){}}
+const rifaHTML=()=>{const h=HOY();setTimeout(rifaContar,0);return rifa()?'<div class="lanza rifa"><b>🎁 Rifa canasta básica</b><div class="rifa-c">'+rifaTxt()+'</div></div>':h===RIFA.sorteo?'<div class="lanza rifa"><b>🎁 ¡Hoy es la rifa de la canasta básica!</b><div class="rifa-c">'+(RIFA_N>0?`<span class="rifa-n">🎟️ Tenés <strong>${RIFA_N}</strong> ${RIFA_N===1?'boleto':'boletos'}</span>`:'')+'<span>Revisá tus números en tu WhatsApp. Anunciamos al ganador hoy.</span></div></div>':''};
 const ZONAS=['Jerusalén','Carretera Morrillo','Cruz Verde','Caño Luis','Empalme Cruz Verde'];
 const ZONAS_NUEVAS=['Las Argentinas','La Culebra']; // gratis en diciembre; tiempo por confirmar, y desde enero también el envío hasta que el dueño apruebe tarifa
 const LIMITE={'Carretera Morrillo':'hasta 4 km'}; // se muestra al elegir; en la hoja se guarda solo el nombre
