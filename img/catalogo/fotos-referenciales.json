@@ -142,6 +142,26 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Arroz Faisán 2 kg. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 16123
     },
+    "16317": {
+      "nombre": "Borrador Mini Tech",
+      "archivo": "img/catalogo/ref-l2-01.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Borracha1.JPG",
+      "autor": "Andrevruas",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "16318": {
+      "nombre": "Borrador Technic",
+      "archivo": "img/catalogo/ref-l2-01.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Borracha1.JPG",
+      "autor": "Andrevruas",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "16345": {
       "nombre": "Café Presto stick (caja 80 + 8)",
       "archivo": "img/catalogo/16346.webp",
@@ -152,6 +172,16 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Café Presto stick caja 80 unidades. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 16346
+    },
+    "16412": {
+      "nombre": "Canela molida Badia 2 oz",
+      "archivo": "img/catalogo/ref-l2-27.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Ground_Cinnamon_Powder_and_a_Cinnamon_Stick.jpg",
+      "autor": "formulatehealth",
+      "licencia": "CC BY 2.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "16447": {
       "nombre": "Big Cola roja 360 ml",
@@ -259,6 +289,16 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Bolsa plástica 2 libras. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 16725
     },
+    "16808": {
+      "nombre": "Borrador de leche Pointer",
+      "archivo": "img/catalogo/ref-l2-01.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Borracha1.JPG",
+      "autor": "Andrevruas",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "16924": {
       "nombre": "Café Presto vaso 150 g",
       "archivo": "img/catalogo/16347.webp",
@@ -292,6 +332,16 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Café Selecto 300 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 16929
     },
+    "16996": {
+      "nombre": "Canela molida McCormick 3 g (sobre)",
+      "archivo": "img/catalogo/ref-l2-27.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Ground_Cinnamon_Powder_and_a_Cinnamon_Stick.jpg",
+      "autor": "formulatehealth",
+      "licencia": "CC BY 2.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "16997": {
       "nombre": "Canela en raja (porción de C$ 20)",
       "archivo": "img/catalogo/16997.webp",
@@ -322,6 +372,156 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Caramelo Choco Maní 100 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 16380
+    },
+    "17075": {
+      "nombre": "Cepillo dental Oral-B limpieza brillante",
+      "archivo": "img/catalogo/ref-l2-08.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Gum_manual_toothbrush.jpg",
+      "autor": "Caltechphd",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17078": {
+      "nombre": "Cepillo dental clásico duro",
+      "archivo": "img/catalogo/ref-l2-08.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Gum_manual_toothbrush.jpg",
+      "autor": "Caltechphd",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17079": {
+      "nombre": "Cepillo dental Colgate 360 (paquete de 2)",
+      "archivo": "img/catalogo/ref-l2-08.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Gum_manual_toothbrush.jpg",
+      "autor": "Caltechphd",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17099": {
+      "nombre": "Cepillo dental Oral-B 2x1",
+      "archivo": "img/catalogo/ref-l2-08.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Gum_manual_toothbrush.jpg",
+      "autor": "Caltechphd",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17101": {
+      "nombre": "Cepillo dental Oral-B Complete Clean",
+      "archivo": "img/catalogo/ref-l2-08.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Gum_manual_toothbrush.jpg",
+      "autor": "Caltechphd",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17185": {
+      "nombre": "Borrador Pelikan blanco",
+      "archivo": "img/catalogo/ref-l2-01.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Borracha1.JPG",
+      "autor": "Andrevruas",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17200": {
+      "nombre": "Cuaderno cosido Smarty doble raya 100 páginas",
+      "archivo": "img/catalogo/ref-l2-b03.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "autor": "Nightripper",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17201": {
+      "nombre": "Cuaderno cosido Smarty grande rayado 100 hojas",
+      "archivo": "img/catalogo/ref-l2-b03.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "autor": "Nightripper",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17205": {
+      "nombre": "Cuaderno cosido Scribe grande rayado 100 hojas",
+      "archivo": "img/catalogo/ref-l2-b03.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "autor": "Nightripper",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17207": {
+      "nombre": "Cuaderno cosido Smarty pequeño pautado 100 hojas",
+      "archivo": "img/catalogo/ref-l2-b03.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "autor": "Nightripper",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17208": {
+      "nombre": "Cuaderno cosido Smarty rayado 16x21",
+      "archivo": "img/catalogo/ref-l2-b03.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "autor": "Nightripper",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17209": {
+      "nombre": "Cuaderno cosido Smarty doble raya 16x21",
+      "archivo": "img/catalogo/ref-l2-b03.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "autor": "Nightripper",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17212": {
+      "nombre": "Cuaderno Smarty cuadriculado pequeño",
+      "archivo": "img/catalogo/ref-l2-b03.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "autor": "Nightripper",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17215": {
+      "nombre": "Cuaderno de tarea Latino",
+      "archivo": "img/catalogo/ref-l2-b03.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "autor": "Nightripper",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17311": {
+      "nombre": "Cuaderno cosido Smarty pequeño rayado 100 hojas",
+      "archivo": "img/catalogo/ref-l2-b03.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "autor": "Nightripper",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "17357": {
       "nombre": "Del Valle Fresh 500 ml",
@@ -378,6 +578,36 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Cocoa dulce instantánea 100 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 17624
     },
+    "17709": {
+      "nombre": "Colores Smarty grande",
+      "archivo": "img/catalogo/ref-l2-18.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Various_colored_pencils.jpg",
+      "autor": "Sealle",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17712": {
+      "nombre": "Colores Paper Mate grande unipunta",
+      "archivo": "img/catalogo/ref-l2-18.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Various_colored_pencils.jpg",
+      "autor": "Sealle",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17718": {
+      "nombre": "Comino (bolsita)",
+      "archivo": "img/catalogo/ref-l2-32.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Whole_Cumin_Seeds.jpg",
+      "autor": "Misterneedlemouse",
+      "licencia": "CC0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "17871": {
       "nombre": "Crema La Perfecta 105 g",
       "archivo": "img/catalogo/17872.webp",
@@ -410,6 +640,36 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Cremora Seda frasco 16 oz. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 17961
+    },
+    "17972": {
+      "nombre": "Cuaderno cosido cuadriculado El Líder 200 páginas",
+      "archivo": "img/catalogo/ref-l2-b03.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "autor": "Nightripper",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17981": {
+      "nombre": "Cuaderno espiral Smarty grande",
+      "archivo": "img/catalogo/ref-l2-16.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Spiralblock-aufgeschlagen.jpg",
+      "autor": "Chrkl",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17985": {
+      "nombre": "Cuaderno espiral pequeño 60 hojas",
+      "archivo": "img/catalogo/ref-l2-16.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Spiralblock-aufgeschlagen.jpg",
+      "autor": "Chrkl",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "17988": {
       "nombre": "Cuajada pequeña",
@@ -508,6 +768,16 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Fabuloso Bicarbonato 900 ml. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 18850
     },
+    "18715": {
+      "nombre": "Engrapadora Pointer media tira",
+      "archivo": "img/catalogo/ref-l2-17.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Stapler.jpg",
+      "autor": "No machine-readable author provided. Enochlau assumed (based on copyright claims).",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "18851": {
       "nombre": "Fabuloso bicarbonato 80 ml",
       "archivo": "img/catalogo/18136.webp",
@@ -528,6 +798,66 @@
       "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
       "referencia": true,
       "detalleReferencia": "Imagen ilustrativa del alimento; no representa el envase ni la marca."
+    },
+    "18925": {
+      "nombre": "Foco plástico",
+      "archivo": "img/catalogo/ref-l2-07.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Flashlight.jpg",
+      "autor": "KMJ at German Wikipedia",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "18926": {
+      "nombre": "Foco plástico 3023",
+      "archivo": "img/catalogo/ref-l2-07.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Flashlight.jpg",
+      "autor": "KMJ at German Wikipedia",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "18927": {
+      "nombre": "Foco de color pequeño Tiger",
+      "archivo": "img/catalogo/ref-l2-07.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Flashlight.jpg",
+      "autor": "KMJ at German Wikipedia",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "18928": {
+      "nombre": "Foco de batería metálico 3001",
+      "archivo": "img/catalogo/ref-l2-07.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Flashlight.jpg",
+      "autor": "KMJ at German Wikipedia",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "18938": {
+      "nombre": "Hule Beifa",
+      "archivo": "img/catalogo/ref-l2-31.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Rubber_bands.jpg",
+      "autor": "FML",
+      "licencia": "CC BY-SA 2.5. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "19028": {
+      "nombre": "Foco de mano recargable Saco 33365",
+      "archivo": "img/catalogo/ref-l2-07.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Flashlight.jpg",
+      "autor": "KMJ at German Wikipedia",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "19076": {
       "nombre": "Galleta Bridge naranja (unidad)",
@@ -573,6 +903,36 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Galleta Oreo (paquete de 12). El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 19145
     },
+    "19225": {
+      "nombre": "Foco de mano Saco 19853",
+      "archivo": "img/catalogo/ref-l2-07.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Flashlight.jpg",
+      "autor": "KMJ at German Wikipedia",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "19236": {
+      "nombre": "Foco Tiger metálico",
+      "archivo": "img/catalogo/ref-l2-07.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Flashlight.jpg",
+      "autor": "KMJ at German Wikipedia",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "19237": {
+      "nombre": "Foco Tiger plástico",
+      "archivo": "img/catalogo/ref-l2-07.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Flashlight.jpg",
+      "autor": "KMJ at German Wikipedia",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "19324": {
       "nombre": "Fresco de cacao La Perfecta 250 ml",
       "archivo": "img/catalogo/19325.webp",
@@ -616,6 +976,36 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Hi-C té de limón 330 ml. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 19005
+    },
+    "19726": {
+      "nombre": "Hojas de laurel Badia 1 oz",
+      "archivo": "img/catalogo/ref-l2-24.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Dried_bay_leaves.jpg",
+      "autor": "Mauro Cateb",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "19741": {
+      "nombre": "Hule para billete Studmark #33",
+      "archivo": "img/catalogo/ref-l2-31.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Rubber_bands.jpg",
+      "autor": "FML",
+      "licencia": "CC BY-SA 2.5. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "19809": {
+      "nombre": "Lápiz grafito Scribe 7006 (caja de 12)",
+      "archivo": "img/catalogo/ref-l2-11.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:L%C3%A1piz_de_madera.jpg",
+      "autor": "ManuelSastre",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "19829": {
       "nombre": "Jabón Marfil 400 g (caja)",
@@ -671,6 +1061,86 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Jabón Zixx grande. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 19873
     },
+    "20046": {
+      "nombre": "Linaza en grano Mi Market",
+      "archivo": "img/catalogo/ref-l2-25.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Flax_seeds.jpg",
+      "autor": "Bdevel (talk · contribs)",
+      "licencia": "CC BY-SA 2.5. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "20316": {
+      "nombre": "Lápices de colores Paper Mate pequeños (caja de 12)",
+      "archivo": "img/catalogo/ref-l2-18.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Various_colored_pencils.jpg",
+      "autor": "Sealle",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "20324": {
+      "nombre": "Lapicero Bic clásico azul (unidad)",
+      "archivo": "img/catalogo/ref-l2-b00.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:04-BICcristal2008-03-26.jpg",
+      "autor": "Trounce",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "20352": {
+      "nombre": "Lápices de colores Maped (caja de 12)",
+      "archivo": "img/catalogo/ref-l2-18.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Various_colored_pencils.jpg",
+      "autor": "Sealle",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "20367": {
+      "nombre": "Lápiz de grafito Facela negro",
+      "archivo": "img/catalogo/ref-l2-11.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:L%C3%A1piz_de_madera.jpg",
+      "autor": "ManuelSastre",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "20370": {
+      "nombre": "Lápiz de grafito Smarty (unidad)",
+      "archivo": "img/catalogo/ref-l2-11.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:L%C3%A1piz_de_madera.jpg",
+      "autor": "ManuelSastre",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "20398": {
+      "nombre": "Lapicero Paper Mate azul 0.7 mm",
+      "archivo": "img/catalogo/ref-l2-b02.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Bic_Stic_Photo.jpg",
+      "autor": "Dfass",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Bic_Stic_Photo.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "20400": {
+      "nombre": "Lapicero Claro azul 0.7 mm",
+      "archivo": "img/catalogo/ref-l2-b02.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Bic_Stic_Photo.jpg",
+      "autor": "Dfass",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Bic_Stic_Photo.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "20474": {
       "nombre": "Leche en polvo Nutri Lety 120 g",
       "archivo": "img/catalogo/20476.webp",
@@ -682,6 +1152,26 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Leche Nutri Lety en polvo 420 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 20476
     },
+    "20489": {
+      "nombre": "Libreta mini cuaderno",
+      "archivo": "img/catalogo/ref-l2-b03.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "autor": "Nightripper",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "20490": {
+      "nombre": "Libreta mini de resorte",
+      "archivo": "img/catalogo/ref-l2-16.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Spiralblock-aufgeschlagen.jpg",
+      "autor": "Chrkl",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "20520": {
       "nombre": "Limón sin semilla (unidad)",
       "archivo": "img/catalogo/20520.webp",
@@ -691,6 +1181,36 @@
       "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "referencia": true,
       "detalleReferencia": "Imagen ilustrativa del alimento; no representa el envase ni la marca."
+    },
+    "20528": {
+      "nombre": "Linterna LED económica 1 LED",
+      "archivo": "img/catalogo/ref-l2-07.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Flashlight.jpg",
+      "autor": "KMJ at German Wikipedia",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "20534": {
+      "nombre": "Linterna recargable pequeña",
+      "archivo": "img/catalogo/ref-l2-07.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Flashlight.jpg",
+      "autor": "KMJ at German Wikipedia",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "20535": {
+      "nombre": "Linterna recargable Saco 19854",
+      "archivo": "img/catalogo/ref-l2-07.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Flashlight.jpg",
+      "autor": "KMJ at German Wikipedia",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "20622": {
       "nombre": "Mandarina (unidad)",
@@ -712,6 +1232,26 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Maní picante Pro 80 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 20642
+    },
+    "20675": {
+      "nombre": "Lápices de colores Paper Mate (caja de 12)",
+      "archivo": "img/catalogo/ref-l2-18.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Various_colored_pencils.jpg",
+      "autor": "Sealle",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "20748": {
+      "nombre": "Papel higiénico Nube Blanca (rollo)",
+      "archivo": "img/catalogo/ref-l2-00.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_Roll_of_Toilet_Paper.JPG",
+      "autor": "Dwight Burdette",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "20776": {
       "nombre": "Maracuyá (unidad)",
@@ -743,6 +1283,16 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Mirinda 500 ml. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 20796
+    },
+    "21019": {
+      "nombre": "Papel higiénico Max 1000 hojas (rollo)",
+      "archivo": "img/catalogo/ref-l2-00.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_Roll_of_Toilet_Paper.JPG",
+      "autor": "Dwight Burdette",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "21033": {
       "nombre": "Mayonesa McCormick 50 g",
@@ -810,6 +1360,26 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Papel higiénico Nevax rendidor (4 rollos). El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 21223
     },
+    "21221": {
+      "nombre": "Papel higiénico Nevax Extra Más 1000 hojas (rollo)",
+      "archivo": "img/catalogo/ref-l2-00.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_Roll_of_Toilet_Paper.JPG",
+      "autor": "Dwight Burdette",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "21222": {
+      "nombre": "Papel higiénico Nevax Practi+ (rollo)",
+      "archivo": "img/catalogo/ref-l2-00.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_Roll_of_Toilet_Paper.JPG",
+      "autor": "Dwight Burdette",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "21279": {
       "nombre": "Mi Café (paca de 16)",
       "archivo": "img/catalogo/21100.webp",
@@ -853,6 +1423,76 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Papel aluminio Thor 25 pies. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 21520
     },
+    "21525": {
+      "nombre": "Papel higiénico Corderito (paquete de 12)",
+      "archivo": "img/catalogo/ref-l2-00.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_Roll_of_Toilet_Paper.JPG",
+      "autor": "Dwight Burdette",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "21552": {
+      "nombre": "Mini engrapadora Pointer ST-1611",
+      "archivo": "img/catalogo/ref-l2-17.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Stapler.jpg",
+      "autor": "No machine-readable author provided. Enochlau assumed (based on copyright claims).",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "21553": {
+      "nombre": "Mini engrapadora Pointer ST-631D",
+      "archivo": "img/catalogo/ref-l2-17.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Stapler.jpg",
+      "autor": "No machine-readable author provided. Enochlau assumed (based on copyright claims).",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "21558": {
+      "nombre": "Papel higiénico Elite (paquete de 4)",
+      "archivo": "img/catalogo/ref-l2-00.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_Roll_of_Toilet_Paper.JPG",
+      "autor": "Dwight Burdette",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "21562": {
+      "nombre": "Papel higiénico Premier (paquete de 6)",
+      "archivo": "img/catalogo/ref-l2-00.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_Roll_of_Toilet_Paper.JPG",
+      "autor": "Dwight Burdette",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "21564": {
+      "nombre": "Papel higiénico Yumbo 2 en 1 (rollo)",
+      "archivo": "img/catalogo/ref-l2-00.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_Roll_of_Toilet_Paper.JPG",
+      "autor": "Dwight Burdette",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "21605": {
+      "nombre": "Prensa ropa (paquete de 50)",
+      "archivo": "img/catalogo/ref-l2-22.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Clothespins.jpg",
+      "autor": "Catarina Carvalho from Lisboa, Portugal",
+      "licencia": "CC BY 2.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "21661": {
       "nombre": "Pulp manzana 360 ml",
       "archivo": "img/catalogo/21659.webp",
@@ -885,6 +1525,56 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Papel higiénico Encanto 1000 hojas (rollo). El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 21849
+    },
+    "21855": {
+      "nombre": "Papel higiénico Nevax Extra Más (paquete de 6)",
+      "archivo": "img/catalogo/ref-l2-00.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_Roll_of_Toilet_Paper.JPG",
+      "autor": "Dwight Burdette",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "21857": {
+      "nombre": "Papel higiénico Scott (paquete de 4)",
+      "archivo": "img/catalogo/ref-l2-00.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_Roll_of_Toilet_Paper.JPG",
+      "autor": "Dwight Burdette",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "21859": {
+      "nombre": "Papel higiénico Scott Fibras 1000 hojas (rollo)",
+      "archivo": "img/catalogo/ref-l2-00.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_Roll_of_Toilet_Paper.JPG",
+      "autor": "Dwight Burdette",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "21863": {
+      "nombre": "Papel higiénico Scott (rollo)",
+      "archivo": "img/catalogo/ref-l2-00.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_Roll_of_Toilet_Paper.JPG",
+      "autor": "Dwight Burdette",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "21867": {
+      "nombre": "Papel higiénico Scott Esencias Elegante (rollo)",
+      "archivo": "img/catalogo/ref-l2-00.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_Roll_of_Toilet_Paper.JPG",
+      "autor": "Dwight Burdette",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "21886": {
       "nombre": "Café Toro 25 g (paquete)",
@@ -930,6 +1620,36 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Pasta dental Colgate Máxima Protección 50 ml. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 21904
     },
+    "22067": {
+      "nombre": "Pimienta negra entera Alessi 75 g",
+      "archivo": "img/catalogo/ref-l2-21.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:BlackPeppercorns.JPG",
+      "autor": "Jonathunder",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "22068": {
+      "nombre": "Pimienta negra molida Badia 2 oz",
+      "archivo": "img/catalogo/ref-l2-28.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Ground_black_pepper.jpg",
+      "autor": "Eliška Jindříšková",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "22072": {
+      "nombre": "Pimienta negra molida McCormick 3 g (sobre)",
+      "archivo": "img/catalogo/ref-l2-28.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Ground_black_pepper.jpg",
+      "autor": "Eliška Jindříšková",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "22081": {
       "nombre": "Galleta Pindi fresa (paquete de 12)",
       "archivo": "img/catalogo/19154.webp",
@@ -962,6 +1682,16 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Pinolillo Sasa 380 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 21751
+    },
+    "22197": {
+      "nombre": "Prensa ropa (24 unidades)",
+      "archivo": "img/catalogo/ref-l2-22.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Clothespins.jpg",
+      "autor": "Catarina Carvalho from Lisboa, Portugal",
+      "licencia": "CC BY 2.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "22227": {
       "nombre": "Pringles crema y cebolla 124 g",
@@ -1006,6 +1736,26 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Pringles Original 40 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 21577
+    },
+    "22329": {
+      "nombre": "Regla transparente 30 cm",
+      "archivo": "img/catalogo/ref-l2-15.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Plastic_ruler.jpg",
+      "autor": "Corn cheese",
+      "licencia": "CC0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "22419": {
+      "nombre": "Prensa ropa MH-GR50S",
+      "archivo": "img/catalogo/ref-l2-22.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Clothespins.jpg",
+      "autor": "Catarina Carvalho from Lisboa, Portugal",
+      "licencia": "CC BY 2.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "22465": {
       "nombre": "Suavitel aroma de sol 80 ml (paquete)",
@@ -1117,6 +1867,16 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Sazón completo Badia 3.5 oz. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 22803
     },
+    "23272": {
+      "nombre": "Tajador metálico",
+      "archivo": "img/catalogo/ref-l2-b08.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Taillecrayon.jpg",
+      "autor": "Onyssius",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "23306": {
       "nombre": "Tortrix limón 17 g",
       "archivo": "img/catalogo/23964.webp",
@@ -1127,6 +1887,16 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Tortrix limón 150 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 23964
+    },
+    "23317": {
+      "nombre": "Tijera Scissor #8",
+      "archivo": "img/catalogo/ref-l2-b06.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Plastic_handle_Scissors.jpg",
+      "autor": "Srini297",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "23333": {
       "nombre": "Torti Chip 30 g",
@@ -1160,6 +1930,36 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Taquerito queso fusión 34 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 23331
+    },
+    "23751": {
+      "nombre": "Tijera JAG",
+      "archivo": "img/catalogo/ref-l2-b06.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Plastic_handle_Scissors.jpg",
+      "autor": "Srini297",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "23752": {
+      "nombre": "Tijera #10 American",
+      "archivo": "img/catalogo/ref-l2-b06.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Plastic_handle_Scissors.jpg",
+      "autor": "Srini297",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "23759": {
+      "nombre": "Tijera de oficina Smarty 6608",
+      "archivo": "img/catalogo/ref-l2-b06.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Plastic_handle_Scissors.jpg",
+      "autor": "Srini297",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "24208": {
       "nombre": "Yogurt La Perfecta manzana 125 g",
@@ -1216,6 +2016,16 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Yogurt Yoplait frutas tropicales 750 ml. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 24336
     },
+    "24474": {
+      "nombre": "Papel higiénico Nube Blanca (paquete de 6)",
+      "archivo": "img/catalogo/ref-l2-00.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_Roll_of_Toilet_Paper.JPG",
+      "autor": "Dwight Burdette",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "24480": {
       "nombre": "Uva verde (libra)",
       "archivo": "img/catalogo/24480.webp",
@@ -1237,6 +2047,16 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Sazón completo Badia 3.5 oz. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 22803
     },
+    "24559": {
+      "nombre": "Borrador Bensia",
+      "archivo": "img/catalogo/ref-l2-01.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Borracha1.JPG",
+      "autor": "Andrevruas",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "24572": {
       "nombre": "Jugo de naranja y zanahoria La Perfecta 1.75 L",
       "archivo": "img/catalogo/19843.webp",
@@ -1247,6 +2067,76 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Jugo naranja y zanahoria La Perfecta 473 ml. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 19843
+    },
+    "24586": {
+      "nombre": "Peine fino pequeño",
+      "archivo": "img/catalogo/ref-l2-b05.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Plastic_comb_1.JPG",
+      "autor": "DO'Neil",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24587": {
+      "nombre": "Peine fino grande",
+      "archivo": "img/catalogo/ref-l2-b05.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Plastic_comb_1.JPG",
+      "autor": "DO'Neil",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24661": {
+      "nombre": "Grapadora Skole",
+      "archivo": "img/catalogo/ref-l2-17.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Stapler.jpg",
+      "autor": "No machine-readable author provided. Enochlau assumed (based on copyright claims).",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24671": {
+      "nombre": "Cuaderno cosido Smarty 100 hojas",
+      "archivo": "img/catalogo/ref-l2-b03.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "autor": "Nightripper",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24672": {
+      "nombre": "Cuaderno Smarty mediano",
+      "archivo": "img/catalogo/ref-l2-b03.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "autor": "Nightripper",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24689": {
+      "nombre": "Foco recargable Light mediano",
+      "archivo": "img/catalogo/ref-l2-07.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Flashlight.jpg",
+      "autor": "KMJ at German Wikipedia",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24736": {
+      "nombre": "Mini engrapadora Skoller",
+      "archivo": "img/catalogo/ref-l2-17.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Stapler.jpg",
+      "autor": "No machine-readable author provided. Enochlau assumed (based on copyright claims).",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "24757": {
       "nombre": "Helado Dos Pinos fresa 1 L",
@@ -1292,6 +2182,56 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Cloro Irex 200 ml. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 17609
     },
+    "24849": {
+      "nombre": "Foco plástico Tigger",
+      "archivo": "img/catalogo/ref-l2-07.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Flashlight.jpg",
+      "autor": "KMJ at German Wikipedia",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24865": {
+      "nombre": "Cuaderno cosido Smarty rayado 100 páginas",
+      "archivo": "img/catalogo/ref-l2-b03.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "autor": "Nightripper",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24867": {
+      "nombre": "Cuaderno Smarty mediano (otro modelo)",
+      "archivo": "img/catalogo/ref-l2-b03.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "autor": "Nightripper",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Composition_book.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24869": {
+      "nombre": "Engrapadora Smarty",
+      "archivo": "img/catalogo/ref-l2-17.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Stapler.jpg",
+      "autor": "No machine-readable author provided. Enochlau assumed (based on copyright claims).",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24911": {
+      "nombre": "Tijera Scissor #9",
+      "archivo": "img/catalogo/ref-l2-b06.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Plastic_handle_Scissors.jpg",
+      "autor": "Srini297",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "24951": {
       "nombre": "Hielo (bolsa 15 lb)",
       "archivo": "img/catalogo/24949.webp",
@@ -1302,6 +2242,16 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Hielo (bolsa 5 lb). El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 24949
+    },
+    "25016": {
+      "nombre": "Papel higiénico Scott verde 1000 hojas (paquete de 4)",
+      "archivo": "img/catalogo/ref-l2-00.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_Roll_of_Toilet_Paper.JPG",
+      "autor": "Dwight Burdette",
+      "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "25041": {
       "nombre": "Sponch navideño 60 g",
