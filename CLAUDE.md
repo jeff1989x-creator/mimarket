@@ -64,3 +64,6 @@ Al terminar, comprobar que los dos catálogos tienen los mismos ids. Si falta un
 - Logo del encabezado: ahora WebP sin fondo negro (queda para siempre).
 - Respaldo previo: rama `respaldo-antes-navidad-2026-12-20`.
 - El cliente ve en la tarjeta de la rifa cuántos boletos tiene («🎟️ Tenés N boletos»): `rifaContar` lee la pestaña pública `rifa` de la hoja de precios (A dispositivo, B boletos; fórmula QUERY+IMPORTRANGE de la hoja privada: pedidos Entregado del 5 al 22 dic., sin el teléfono interno zrzeapjl). Cuenta solo los pedidos hechos desde ese teléfono. Los números siguen llegando por WhatsApp desde el panel. Prueba: `tests/rifa.py`.
+
+## Sin «Repetir pedido» (20 dic. 2026)
+- El dueño pidió quitar el recuadro «¿Lo mismo de la vez pasada? · Repetir pedido» de la portada: no volver a ponerlo. `#rep` se conserva vacío porque `rastreo.js` ubica ahí el seguimiento. Prueba: `tests/sin_repetir.py`.
