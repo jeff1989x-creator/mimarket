@@ -68,3 +68,12 @@
 .photo-credits {
   color: inherit;
 }
+
+/* Identifica imágenes orientativas sin cambiar el nombre ni la presentación de venta. */
+.prod-photo { position: relative; }
+.photo-reference {
+  position: absolute; right: 2px; bottom: 2px; z-index: 1;
+  padding: 1px 4px; border-radius: 4px;
+  background: #fff; color: #242424; font-size: 11px;
+  font-weight: 800; line-height: 1.2; border: 1px solid #d1d5db;
+}
