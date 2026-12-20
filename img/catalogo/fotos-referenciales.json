@@ -142,6 +142,16 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Arroz Faisán 2 kg. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 16123
     },
+    "16204": {
+      "nombre": "Avena Quaker económica Mosh 300 g",
+      "archivo": "img/catalogo/ref-l3-4-27.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Rolled_oats_2.jpg",
+      "autor": "Yonygg",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "16317": {
       "nombre": "Borrador Mini Tech",
       "archivo": "img/catalogo/ref-l2-01.webp",
@@ -180,6 +190,16 @@
       "autor": "formulatehealth",
       "licencia": "CC BY 2.0. Redimensionada y convertida a WebP.",
       "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "16414": {
+      "nombre": "Bolsas de basura 50x55 (paquete de 9)",
+      "archivo": "img/catalogo/ref-l3-5-02.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Black_garbage_bag.jpg",
+      "autor": "Wiki Farazi",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Black_garbage_bag.jpg",
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
@@ -227,6 +247,26 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Bio Aloe uva 360 ml. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 16465
     },
+    "16497": {
+      "nombre": "Biberón Essentials rosa 9 oz",
+      "archivo": "img/catalogo/ref-l3-4-04.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_bottle.jpg",
+      "autor": "Fgnievinski",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "16498": {
+      "nombre": "Biberón Essentials azul 9 oz",
+      "archivo": "img/catalogo/ref-l3-4-04.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_bottle.jpg",
+      "autor": "Fgnievinski",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "16513": {
       "nombre": "Cereal Kellogg's Zucaritas 130 g",
       "archivo": "img/catalogo/24582.webp",
@@ -247,6 +287,16 @@
       "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "referencia": true,
       "detalleReferencia": "Imagen ilustrativa del alimento; no representa el envase ni la marca."
+    },
+    "16562": {
+      "nombre": "Bolsas para basura grandes (9 unidades)",
+      "archivo": "img/catalogo/ref-l3-5-02.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Black_garbage_bag.jpg",
+      "autor": "Wiki Farazi",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Black_garbage_bag.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "16576": {
       "nombre": "Canela en raja (libra)",
@@ -277,6 +327,76 @@
       "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "referencia": true,
       "detalleReferencia": "Imagen ilustrativa del alimento; no representa el envase ni la marca."
+    },
+    "16611": {
+      "nombre": "Batería AA Duracell",
+      "archivo": "img/catalogo/ref-l3-4-15.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Duracell_Industrial.JPG",
+      "autor": "Dmitry G",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "16612": {
+      "nombre": "Batería AAA Duracell",
+      "archivo": "img/catalogo/ref-l3-4-02.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Alkaline_AAA_batteries.JPG",
+      "autor": "Dmitry G",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "16617": {
+      "nombre": "Batería Rayovac AAA",
+      "archivo": "img/catalogo/ref-l3-4-02.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Alkaline_AAA_batteries.JPG",
+      "autor": "Dmitry G",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "16650": {
+      "nombre": "Biberón Bambino 3 oz",
+      "archivo": "img/catalogo/ref-l3-4-04.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_bottle.jpg",
+      "autor": "Fgnievinski",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "16672": {
+      "nombre": "Biberón Evenflo Tritan Acuario 8 oz",
+      "archivo": "img/catalogo/ref-l3-4-04.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_bottle.jpg",
+      "autor": "Fgnievinski",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "16677": {
+      "nombre": "Biberón Jaloma conejo 8 oz",
+      "archivo": "img/catalogo/ref-l3-4-04.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_bottle.jpg",
+      "autor": "Fgnievinski",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "16687": {
+      "nombre": "Biberón Tritan 4 oz niña",
+      "archivo": "img/catalogo/ref-l3-4-04.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_bottle.jpg",
+      "autor": "Fgnievinski",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "16722": {
       "nombre": "Bolsa plástica 1 libra (paquete)",
@@ -423,6 +543,16 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "17104": {
+      "nombre": "Cepillo para inodoro con base Tucán",
+      "archivo": "img/catalogo/ref-l3-5-06.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Klobuerste_(fcm).jpg",
+      "autor": "Photographer: Frank C. Müller",
+      "licencia": "CC BY-SA 2.0 de. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "17185": {
       "nombre": "Borrador Pelikan blanco",
       "archivo": "img/catalogo/ref-l2-01.webp",
@@ -545,6 +675,36 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Cremora Coffee Mate 311 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 17269
     },
+    "17479": {
+      "nombre": "Clavo de olor (libra)",
+      "archivo": "img/catalogo/ref-l3-4-07.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cloves_whole.JPG",
+      "autor": "Miansari66",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Cloves_whole.JPG",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17599": {
+      "nombre": "Clavo de olor (porción de C$ 20)",
+      "archivo": "img/catalogo/ref-l3-4-07.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cloves_whole.JPG",
+      "autor": "Miansari66",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Cloves_whole.JPG",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17600": {
+      "nombre": "Clavo de olor (porción pequeña)",
+      "archivo": "img/catalogo/ref-l3-4-07.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cloves_whole.JPG",
+      "autor": "Miansari66",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Cloves_whole.JPG",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "17611": {
       "nombre": "Cloro Irex 900 ml",
       "archivo": "img/catalogo/17609.webp",
@@ -605,6 +765,26 @@
       "autor": "Misterneedlemouse",
       "licencia": "CC0. Redimensionada y convertida a WebP.",
       "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17719": {
+      "nombre": "Comino molido (bolsita)",
+      "archivo": "img/catalogo/ref-l3-4-12.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cuminpowder.JPG",
+      "autor": "Nithyascorner",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "17721": {
+      "nombre": "Comino molido Badia 1 oz",
+      "archivo": "img/catalogo/ref-l3-4-12.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cuminpowder.JPG",
+      "autor": "Nithyascorner",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
@@ -682,6 +862,26 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Cuajada (libra). El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 17987
     },
+    "18009": {
+      "nombre": "Cucharas desechables",
+      "archivo": "img/catalogo/ref-l3-4-01.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_plastic_spoon.jpg",
+      "autor": "Lewwsc",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "18010": {
+      "nombre": "Cucharas desechables pequeñas",
+      "archivo": "img/catalogo/ref-l3-4-01.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_plastic_spoon.jpg",
+      "autor": "Lewwsc",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "18094": {
       "nombre": "Empanizador Sol Maya 150 g",
       "archivo": "img/catalogo/18093.webp",
@@ -693,6 +893,16 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Empanizador Sol Maya 100 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 18093
     },
+    "18145": {
+      "nombre": "Helado Eskimo chocolate (galón)",
+      "archivo": "img/catalogo/ref-l3-4-25.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Rich_chocolate_ice_cream.jpg",
+      "autor": "jules",
+      "licencia": "CC BY 2.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "18178": {
       "nombre": "Helado Eskimo ron con pasas (galón)",
       "archivo": "img/catalogo/18179.webp",
@@ -703,6 +913,16 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Eskimo ron con pasas 1 L. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 18179
+    },
+    "18188": {
+      "nombre": "Helado Eskimo vainilla 1 L",
+      "archivo": "img/catalogo/ref-l3-5-14.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Vanilla_ice_cream.jpg",
+      "autor": "MichalPL",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "18196": {
       "nombre": "Flor de Jamaica Mi Market (bolsa)",
@@ -987,6 +1207,16 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "19737": {
+      "nombre": "Pañales Huggies Natural Care recién nacido · 39",
+      "archivo": "img/catalogo/ref-l3-5-07.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Newborn_disposable_nappy.jpg",
+      "autor": "Headlock0225",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "19741": {
       "nombre": "Hule para billete Studmark #33",
       "archivo": "img/catalogo/ref-l2-31.webp",
@@ -994,6 +1224,26 @@
       "autor": "FML",
       "licencia": "CC BY-SA 2.5. Redimensionada y convertida a WebP.",
       "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "19774": {
+      "nombre": "Hisopos Zuum 150 piezas",
+      "archivo": "img/catalogo/ref-l3-4-09.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cotton_swabs_(or_cotton_buds)_-in_round_container.jpg",
+      "autor": "shahram sharif",
+      "licencia": "CC BY 2.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "19775": {
+      "nombre": "Hisopos Kiuts 150 piezas",
+      "archivo": "img/catalogo/ref-l3-4-09.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cotton_swabs_(or_cotton_buds)_-in_round_container.jpg",
+      "autor": "shahram sharif",
+      "licencia": "CC BY 2.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
@@ -1222,6 +1472,16 @@
       "referencia": true,
       "detalleReferencia": "Imagen ilustrativa del alimento; no representa el envase ni la marca."
     },
+    "20632": {
+      "nombre": "Maní garapiñado 18 g",
+      "archivo": "img/catalogo/ref-l3-4-30.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Sugar_coated_candied_peanuts.jpg",
+      "autor": "ShmilyDigital",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "20641": {
       "nombre": "Maní picante Pro 18 g",
       "archivo": "img/catalogo/20642.webp",
@@ -1240,6 +1500,16 @@
       "autor": "Sealle",
       "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
       "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "20702": {
+      "nombre": "Palomitas Diana mantequilla 12 g",
+      "archivo": "img/catalogo/ref-l3-4-23.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Popcorn.jpg",
+      "autor": "No machine-readable author provided. Logicaldisaster~commonswiki assumed (based on copyright claims).",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
@@ -1283,6 +1553,16 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Mirinda 500 ml. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 20796
+    },
+    "20834": {
+      "nombre": "Orégano entero Badia 2.25 oz",
+      "archivo": "img/catalogo/ref-l3-5-08.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Oregano_dried.JPG",
+      "autor": "Miansari66",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Oregano_dried.JPG",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "21019": {
       "nombre": "Papel higiénico Max 1000 hojas (rollo)",
@@ -1380,6 +1660,16 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "21272": {
+      "nombre": "Orégano entero Badia 5 oz",
+      "archivo": "img/catalogo/ref-l3-5-08.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Oregano_dried.JPG",
+      "autor": "Miansari66",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Oregano_dried.JPG",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "21279": {
       "nombre": "Mi Café (paca de 16)",
       "archivo": "img/catalogo/21100.webp",
@@ -1390,6 +1680,16 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Mi Café 25 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 21100
+    },
+    "21368": {
+      "nombre": "Palomitas de maíz Yummies sal marina 30 g",
+      "archivo": "img/catalogo/ref-l3-4-23.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Popcorn.jpg",
+      "autor": "No machine-readable author provided. Logicaldisaster~commonswiki assumed (based on copyright claims).",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "21374": {
       "nombre": "Pan blanco Monarca 540 g",
@@ -1480,6 +1780,16 @@
       "autor": "Dwight Burdette",
       "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
       "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "21586": {
+      "nombre": "Pasas Sol Maya 45 g",
+      "archivo": "img/catalogo/ref-l3-4-24.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Raisins.jpg",
+      "autor": "Scott Ehardt",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Raisins.jpg",
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
@@ -1587,6 +1897,26 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Café Toro 25 g (unidad). El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 16934
     },
+    "21888": {
+      "nombre": "Pañal desechable (paquete de 5)",
+      "archivo": "img/catalogo/ref-l3-4-13.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Disposablediaper.JPG",
+      "autor": "Coop41",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Disposablediaper.JPG",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "21889": {
+      "nombre": "Pañal desechable XXG (paquete de 5)",
+      "archivo": "img/catalogo/ref-l3-4-13.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Disposablediaper.JPG",
+      "autor": "Coop41",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Disposablediaper.JPG",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "21899": {
       "nombre": "Pasta dental Colgate Luminous White 125 ml",
       "archivo": "img/catalogo/21920.webp",
@@ -1682,6 +2012,46 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Pinolillo Sasa 380 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 21751
+    },
+    "22149": {
+      "nombre": "Platos desechables #6",
+      "archivo": "img/catalogo/ref-l3-5-09.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Paper_Plate.jpg",
+      "autor": "Amphion27",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "22150": {
+      "nombre": "Platos desechables #7",
+      "archivo": "img/catalogo/ref-l3-5-09.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Paper_Plate.jpg",
+      "autor": "Amphion27",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "22151": {
+      "nombre": "Platos desechables #8",
+      "archivo": "img/catalogo/ref-l3-5-09.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Paper_Plate.jpg",
+      "autor": "Amphion27",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "22152": {
+      "nombre": "Platos desechables #9",
+      "archivo": "img/catalogo/ref-l3-5-09.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Paper_Plate.jpg",
+      "autor": "Amphion27",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "22197": {
       "nombre": "Prensa ropa (24 unidades)",
@@ -1961,6 +2331,96 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "23876": {
+      "nombre": "Toallas húmedas Huggies limpieza cotidiana (80 unidades)",
+      "archivo": "img/catalogo/ref-l3-4-06.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_wipes.jpg",
+      "autor": "Headlock0225",
+      "licencia": "CC BY 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "23878": {
+      "nombre": "Toallas húmedas Family (15 unidades)",
+      "archivo": "img/catalogo/ref-l3-4-06.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_wipes.jpg",
+      "autor": "Headlock0225",
+      "licencia": "CC BY 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "23888": {
+      "nombre": "Toallas húmedas Jaloma (80 unidades)",
+      "archivo": "img/catalogo/ref-l3-4-06.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_wipes.jpg",
+      "autor": "Headlock0225",
+      "licencia": "CC BY 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "23889": {
+      "nombre": "Toallas húmedas Jueguito (24 unidades)",
+      "archivo": "img/catalogo/ref-l3-4-06.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_wipes.jpg",
+      "autor": "Headlock0225",
+      "licencia": "CC BY 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "23890": {
+      "nombre": "Toallas húmedas Lucca",
+      "archivo": "img/catalogo/ref-l3-4-06.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_wipes.jpg",
+      "autor": "Headlock0225",
+      "licencia": "CC BY 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "23894": {
+      "nombre": "Toallas húmedas Huggies manos y cara (48 unidades)",
+      "archivo": "img/catalogo/ref-l3-4-06.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_wipes.jpg",
+      "autor": "Headlock0225",
+      "licencia": "CC BY 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "23918": {
+      "nombre": "Toallas húmedas Family's Choice",
+      "archivo": "img/catalogo/ref-l3-4-06.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_wipes.jpg",
+      "autor": "Headlock0225",
+      "licencia": "CC BY 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "23919": {
+      "nombre": "Toallas húmedas Guffy",
+      "archivo": "img/catalogo/ref-l3-4-06.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_wipes.jpg",
+      "autor": "Headlock0225",
+      "licencia": "CC BY 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "23922": {
+      "nombre": "Toallas húmedas Pompom",
+      "archivo": "img/catalogo/ref-l3-4-06.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_wipes.jpg",
+      "autor": "Headlock0225",
+      "licencia": "CC BY 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "24208": {
       "nombre": "Yogurt La Perfecta manzana 125 g",
       "archivo": "img/catalogo/24209.webp",
@@ -2016,6 +2476,66 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Yogurt Yoplait frutas tropicales 750 ml. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 24336
     },
+    "24387": {
+      "nombre": "Biberón azul 5 oz",
+      "archivo": "img/catalogo/ref-l3-4-04.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_bottle.jpg",
+      "autor": "Fgnievinski",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24388": {
+      "nombre": "Biberón transparente niño 5 oz",
+      "archivo": "img/catalogo/ref-l3-4-04.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_bottle.jpg",
+      "autor": "Fgnievinski",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24389": {
+      "nombre": "Biberón transparente niña 5 oz",
+      "archivo": "img/catalogo/ref-l3-4-04.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_bottle.jpg",
+      "autor": "Fgnievinski",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24390": {
+      "nombre": "Biberón transparente niña 9 oz",
+      "archivo": "img/catalogo/ref-l3-4-04.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_bottle.jpg",
+      "autor": "Fgnievinski",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24391": {
+      "nombre": "Biberón transparente niño 9 oz",
+      "archivo": "img/catalogo/ref-l3-4-04.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_bottle.jpg",
+      "autor": "Fgnievinski",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24423": {
+      "nombre": "Avena en hojuela Caracol Azul 4 kg",
+      "archivo": "img/catalogo/ref-l3-4-27.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Rolled_oats_2.jpg",
+      "autor": "Yonygg",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "24474": {
       "nombre": "Papel higiénico Nube Blanca (paquete de 6)",
       "archivo": "img/catalogo/ref-l2-00.webp",
@@ -2023,6 +2543,16 @@
       "autor": "Dwight Burdette",
       "licencia": "CC BY 3.0. Redimensionada y convertida a WebP.",
       "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24479": {
+      "nombre": "Bolsa para basura Hércules (paquete de 30)",
+      "archivo": "img/catalogo/ref-l3-5-02.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Black_garbage_bag.jpg",
+      "autor": "Wiki Farazi",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Black_garbage_bag.jpg",
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
@@ -2036,6 +2566,16 @@
       "referencia": true,
       "detalleReferencia": "Imagen ilustrativa del alimento; no representa el envase ni la marca."
     },
+    "24497": {
+      "nombre": "Orégano entero Badia 1.5 oz",
+      "archivo": "img/catalogo/ref-l3-5-08.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Oregano_dried.JPG",
+      "autor": "Miansari66",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Oregano_dried.JPG",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "24502": {
       "nombre": "Sazón completo Badia 1.75 lb",
       "archivo": "img/catalogo/22803.webp",
@@ -2046,6 +2586,16 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Sazón completo Badia 3.5 oz. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 22803
+    },
+    "24538": {
+      "nombre": "Maní garapiñado 80 g",
+      "archivo": "img/catalogo/ref-l3-4-30.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Sugar_coated_candied_peanuts.jpg",
+      "autor": "ShmilyDigital",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "24559": {
       "nombre": "Borrador Bensia",
@@ -2128,6 +2678,46 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "24699": {
+      "nombre": "Pañales Huggies Soft Comfort talla 2 (M)",
+      "archivo": "img/catalogo/ref-l3-4-13.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Disposablediaper.JPG",
+      "autor": "Coop41",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Disposablediaper.JPG",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24700": {
+      "nombre": "Pañales Huggies Soft Comfort talla 5 (XXG)",
+      "archivo": "img/catalogo/ref-l3-4-13.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Disposablediaper.JPG",
+      "autor": "Coop41",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Disposablediaper.JPG",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24701": {
+      "nombre": "Pañales Huggies Soft Comfort talla 4 (XG)",
+      "archivo": "img/catalogo/ref-l3-4-13.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Disposablediaper.JPG",
+      "autor": "Coop41",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Disposablediaper.JPG",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24723": {
+      "nombre": "Toallas húmedas Pompom (40 unidades)",
+      "archivo": "img/catalogo/ref-l3-4-06.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_wipes.jpg",
+      "autor": "Headlock0225",
+      "licencia": "CC BY 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "24736": {
       "nombre": "Mini engrapadora Skoller",
       "archivo": "img/catalogo/ref-l2-17.webp",
@@ -2159,6 +2749,16 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Helado tacita vainilla Dos Pinos. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 24641
+    },
+    "24759": {
+      "nombre": "Helado chocolate Dos Pinos 1/2 L",
+      "archivo": "img/catalogo/ref-l3-4-25.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Rich_chocolate_ice_cream.jpg",
+      "autor": "jules",
+      "licencia": "CC BY 2.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "24773": {
       "nombre": "Sazón completo Badia 9 oz",
@@ -2232,6 +2832,16 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "24916": {
+      "nombre": "Biberón Tritan Pets niña 4 oz",
+      "archivo": "img/catalogo/ref-l3-4-04.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_bottle.jpg",
+      "autor": "Fgnievinski",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "24951": {
       "nombre": "Hielo (bolsa 15 lb)",
       "archivo": "img/catalogo/24949.webp",
@@ -2253,6 +2863,26 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "25017": {
+      "nombre": "Pañales Huggies Active Sec Soft Comfort talla 3 (G) · 40",
+      "archivo": "img/catalogo/ref-l3-4-13.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Disposablediaper.JPG",
+      "autor": "Coop41",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Disposablediaper.JPG",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "25030": {
+      "nombre": "Hisopos en vaso Cotton Buds",
+      "archivo": "img/catalogo/ref-l3-4-09.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cotton_swabs_(or_cotton_buds)_-in_round_container.jpg",
+      "autor": "shahram sharif",
+      "licencia": "CC BY 2.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "25041": {
       "nombre": "Sponch navideño 60 g",
       "archivo": "img/catalogo/24965.webp",
@@ -2263,6 +2893,16 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Sponch navideño 90 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 24965
+    },
+    "25048": {
+      "nombre": "Biberón First Essentials niña color 5 oz",
+      "archivo": "img/catalogo/ref-l3-4-04.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Baby_bottle.jpg",
+      "autor": "Fgnievinski",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "25062": {
       "nombre": "Azistín lavanda galón",
