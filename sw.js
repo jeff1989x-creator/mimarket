@@ -1,5 +1,5 @@
 // Pedidos MiMarket valida el catálogo al abrir y guarda una copia para cuando se pierde la conexión.
-const CACHE = 'mimarket-20261220-fotos-referenciales-lote2';
+const CACHE = 'mimarket-20261220-sin-repetir-fotos-lote2';
 const BASE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './destacados.css', './destacados.js', './alternativas.css', './alternativas.js', './lista.js', './rastreo.js', './img/catalogo/fotos.json', './img/catalogo/fotos-adicionales.json', './img/catalogo/fotos-referenciales.json', './entregas.html', './entregas.webmanifest'];
 
 self.addEventListener('install', event => {

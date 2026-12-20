@@ -89,7 +89,6 @@ main{max-width:1240px;margin:0 auto;padding:22px max(5vw,16px) 110px;display:gri
 .wt{display:block;font-size:var(--fs-1);font-weight:600;color:var(--soft)}.price small{font-size:var(--fs-1);font-weight:700;color:var(--soft);margin-left:2px}
 .sgb{margin-top:14px;padding:12px;border-radius:var(--rd-2);background:var(--o-soft)}.sgb b{display:block;margin-bottom:6px}
 .sgi{display:flex;align-items:center;gap:8px;padding:4px 0;font-size:var(--fs-3)}.sgi span:first-child{flex:1}.sgi button{min-width:40px;min-height:40px;padding:0;background:var(--o);color:var(--o-ink)}
-.repb{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--card);border:2px solid var(--o);border-radius:var(--rd-3);padding:12px 14px;margin-bottom:16px}.repb button{background:var(--o);color:var(--o-ink)}
 .pill{display:inline-block;padding:2px 10px;border-radius:var(--rd-p);font-size:var(--fs-1);font-weight:800;background:var(--r);color:#fff;margin-right:6px}.pill.on{background:var(--wa)}
 .loc{margin:12px 0 0;padding:10px 12px;border-radius:var(--rd-2);background:var(--g-soft);font-size:var(--fs-2);line-height:1.45}
 #top{position:fixed;left:max(4vw,14px);bottom:calc(84px + env(safe-area-inset-bottom));z-index:6;min-height:44px;padding:0 16px;border-radius:var(--rd-p);background:var(--k);color:#fff;box-shadow:0 6px 18px #0005}
@@ -229,7 +228,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--o);outline:none;box-s
 :focus-visible{outline:3px solid var(--o-strong);outline-offset:2px}
 label{font-size:var(--fs-2);color:var(--ink)}
 /* tarjetas */
-.prod,.dcard,.tile,.cats button,.cart-totals,.delivery-check,.dat,.wa-pending,.repb,.stock-alt{border:1px solid var(--line);box-shadow:var(--sh-1);background:var(--card)}
+.prod,.dcard,.tile,.cats button,.cart-totals,.delivery-check,.dat,.wa-pending,.stock-alt{border:1px solid var(--line);box-shadow:var(--sh-1);background:var(--card)}
 .tile,.cats button{box-shadow:var(--sh-1),inset 0 0 0 1px var(--line)}
 .prod{border-radius:var(--rd-3);padding:12px}
 .dcard{border-radius:var(--rd-3)}
@@ -252,7 +251,7 @@ label{font-size:var(--fs-2);color:var(--ink)}
 .dcard .tag.of,.dcard .tag.fv{background:var(--r);color:#fff}
 /* botones */
 .step button{border-radius:var(--rd-2);font-size:var(--fs-4)}
-.step button:not(.m),.telp button,.repb button,.bar button,.wa-pending button,.sgi button,.box .go,.stock-alt-step button{background:var(--o);color:var(--o-ink)}
+.step button:not(.m),.telp button,.bar button,.wa-pending button,.sgi button,.box .go,.stock-alt-step button{background:var(--o);color:var(--o-ink)}
 .step button.m{background:var(--card)}
 .chips button,.cats button,.dnav button{font-size:var(--fs-2)}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -347,7 +346,7 @@ mark{background:var(--mark);border-radius:4px}
       <p class="note" id="deliveryStatus" role="status"></p>
       <a class="check-wa" id="deliveryContact" target="_blank" rel="noopener" hidden>Consultar cobertura por WhatsApp</a></div>
     </div>
-    <div id="rep"></div>
+    <div id="rep"></div><!-- ancla del seguimiento (rastreo.js) y de la lista: no quitar -->
     <h2>¿Qué te llevamos?</h2>
     <div class="sbox">
       <div class="srch"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="2.4" fill="none"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
@@ -698,11 +697,6 @@ function extras(){const it=items(),t=tot(it);
   $('#sugg').innerHTML=sp.length?`<div class="sgb"><b>¿Te falta algo?</b>${sp.map(p=>`<div class="sgi"><span>${esc(p.n)}</span><span class="price">${prH(p)}</span><button type="button" data-inc="${p.id}" aria-label="Agregar ${esc(p.n)}">+</button></div>`).join('')}</div>`:'';
   const pv=$('#pago').value,pg=pv==='Transferencia',cr=pv==='Crédito';$('#trf').hidden=!(pg||cr);$('#cambioW').hidden=pg||cr;if(pg||cr)$('#cambio').value='';
   $('#trf').textContent=cr?'💳 Crédito solo para clientes con crédito aprobado por Mi Market. Te confirmamos por WhatsApp antes de despachar; si no tenés crédito aprobado, te avisamos para pagar en efectivo o transferencia.':BANCO?'Transfiere a: '+BANCO+'. Envía el comprobante por WhatsApp; despachamos al confirmarlo.':'Te enviaremos los datos para transferir por WhatsApp. Despachamos al recibir el comprobante.'}
-const previousItems=()=>items(ls.get('mm.last',null)?.cart||{});
-function repeatBox(){const box=$('#rep');const previous=items().length?[]:previousItems();
-  if(!previous.length){box.innerHTML='';return}
-  const {sub,aprox}=tot(previous);
-  box.innerHTML=`<div class="repb"><div><b>¿Lo mismo de la vez pasada?</b><br><span class="note">${previous.length} ${previous.length===1?'producto':'productos'} · ${cs(sub)}${aprox?' aprox.':''} sin envío</span></div><button type="button" id="repBtn">Repetir pedido</button></div>`}
 function setWaPending(pending){
   waPending=pending;
   ls.set('mm.waPending',waPending);
@@ -782,7 +776,7 @@ function slip(){
   $('#waPending').hidden=!waPending||(!it.length&&!PIDE.length);
   $('#bar').classList.toggle('on',!!(it.length||gone.length||PIDE.length));
   $('#barTxt').textContent=it.length?`${it.length} ${it.length===1?'producto':'productos'}${PIDE.length?` + ${PIDE.length} por confirmar`:''} · ${ships?cs(t.total):'Subtotal '+cs(t.sub)}`:PIDE.length?`${PIDE.length} por confirmar`:'Revisá tu pedido';
-  link();extras();repeatBox();
+  link();extras();
 }
 function msg(){const it=items(),t=tot(it);const L=['*Pedido MiMarket a domicilio*',`Pedido #${pid()}`,...(especial()?[`🛵 *ENTREGA ESPECIAL:* ${nueva()?zone:'fuera de las zonas habituales'}. Por favor confirmen si llegan, el costo del envío y el tiempo.`]:nueva()?[`🛵 *Barrio nuevo: ${zone}.* Por favor confirmen el tiempo de entrega.`]:[]),...(CORRIGE.length?[`✏️ *${textoCorrige()}.* Por favor preparen solo este.`]:[]),...(rifa()?[`🎟️ Participo en la rifa de la canasta básica (23 de dic.). Mi número de boleto me lo mandan al entregar.`]:[]),''];
   for(const i of it){if(i.combo){const tt=Math.round(i.p*i.c*100)/100,f=i.p/i.full;let acc=0;L.push(`🎁 ${i.c} x ${i.n} (-${i.d}%): ${cs(tt)}`);
@@ -813,7 +807,6 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   if(b.id==='ayuda'){guia(true);return}
   if(b.id==='guiaOk'){guia(false);ls.set('mm.guia',1);return}
   if(b.id==='confNo'){conf(false);return}
-  if(b.id==='repBtn'){cart=Object.fromEntries(previousItems().map(({id,c})=>[id,c]));saveCart();openSlip(true);embudo('repitió pedido');return}
   if(d.lista){window.MiMarketLista?.abrir($('#q').value);return}
   if(d.rm){delete cart[d.rm];saveCart(b);return}
   if(b.id==='pideB'){pideAdd();return}
@@ -1048,7 +1041,6 @@ $('#waDone').addEventListener('click',()=>{
   saveCart();
   datos();
   openSlip(false);
-  $('#repBtn')?.focus();
 });
 let lastF=null;
 function ovr(id,on){const o=$(id);if(on){if(o.hidden)lastF=document.activeElement;o.hidden=false;setTimeout(()=>{if(!o.hidden)o.querySelector('a,button').focus()},50)}else if(!o.hidden){o.hidden=true;lastF?.focus?.()}}
