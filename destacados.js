@@ -10,6 +10,7 @@
   };
   const porCodigo = new Map();
   const fotosPorArchivo = new Map([
+    ['img/catalogo/fotos-referenciales.json', {}],
     ['img/catalogo/fotos-adicionales.json', {}],
     ['img/catalogo/fotos.json', {}],
   ]);
@@ -48,7 +49,8 @@
     }
   }
 
-  function marcoFoto(archivo, clase, icono = '') {
+  function marcoFoto(registro, clase, icono = '') {
+    const archivo = registro?.archivo;
     const marco = document.createElement('div');
     marco.className = clase;
     marco.setAttribute('aria-hidden', 'true');
@@ -65,14 +67,31 @@
       if (icono) {
         imagen.remove();
         marco.dataset.archivo = '';
+        marco.dataset.referencia = '';
+        marco.querySelector('.photo-reference')?.remove();
+        marco.removeAttribute('role');
+        marco.removeAttribute('aria-label');
+        marco.removeAttribute('title');
+        marco.setAttribute('aria-hidden', 'true');
       } else marco.remove();
     }, { once: true });
     imagen.src = archivo;
     marco.append(imagen);
+    if (registro.referencia) {
+      const referencia = document.createElement('span');
+      referencia.className = 'photo-reference';
+      referencia.textContent = 'Ref.';
+      marco.removeAttribute('aria-hidden');
+      marco.setAttribute('role', 'img');
+      marco.setAttribute('aria-label', 'Foto de referencia; la presentación puede variar');
+      marco.title = 'Foto de referencia; la presentación puede variar';
+      marco.append(referencia);
+    }
     return marco;
   }
 
-  function mostrarFoto(tarjeta, nombre, archivo, clase, icono = '') {
+  function mostrarFoto(tarjeta, nombre, registro, clase, icono = '') {
+    const archivo = registro?.archivo;
     const anterior = tarjeta.querySelector(`.${clase}`);
     if (!archivo && !icono) {
       anterior?.remove();
@@ -80,9 +99,11 @@
     }
 
     const ruta = archivo || '';
-    if (anterior?.dataset.archivo === ruta) return;
-    const marco = marcoFoto(archivo, clase, icono);
+    const ref = registro?.referencia ? '1' : '';
+    if (anterior?.dataset.archivo === ruta && anterior?.dataset.referencia === ref) return;
+    const marco = marcoFoto(registro, clase, icono);
     marco.dataset.archivo = ruta;
+    marco.dataset.referencia = ref;
     if (anterior) anterior.replaceWith(marco);
     else nombre.before(marco);
   }
@@ -99,9 +120,9 @@
       const codigo = codigoProducto(tarjeta);
       if (!/^\d+$/.test(codigo)) continue;
       mostrarPresentacion(nombre);
-      const archivo = porCodigo.get(codigo);
+      const registro = porCodigo.get(codigo);
       const icono = tarjeta.closest('[data-k="d"]') ? iconosDestacados[codigo] : '';
-      mostrarFoto(tarjeta, nombre, archivo, 'dcard-photo', icono);
+      mostrarFoto(tarjeta, nombre, registro, 'dcard-photo', icono);
     }
   }
 
@@ -112,8 +133,8 @@
       mostrarPresentacion(nombre);
       const codigo = codigoProducto(fila);
       if (!/^\d+$/.test(codigo)) continue;
-      const archivo = porCodigo.get(codigo);
-      mostrarFoto(fila, nombre, archivo, 'prod-photo');
+      const registro = porCodigo.get(codigo);
+      mostrarFoto(fila, nombre, registro, 'prod-photo');
     }
   }
 
@@ -140,7 +161,7 @@
         for (const [codigo, registro] of Object.entries(fotos)) {
           const { archivo } = registro || {};
           if (!/^\d+$/.test(codigo) || !/^img\/(catalogo|destacados)\/[a-z0-9-]+\.webp$/.test(archivo)) continue;
-          porCodigo.set(codigo, archivo);
+          porCodigo.set(codigo, { archivo, referencia: registro.referencia === true });
         }
       }
       mostrarCarruseles();
@@ -167,7 +188,7 @@
     creditos.target = '_blank';
     creditos.rel = 'noopener';
     creditos.textContent = 'Créditos de fotos';
-    nota.append(' · ', creditos);
+    nota.append(' · Ref. = foto orientativa; la presentación puede variar. · ', creditos);
   }
 })();
 

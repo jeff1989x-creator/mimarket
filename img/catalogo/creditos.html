@@ -30,7 +30,7 @@
     }
 
     async function cargarCreditos() {
-      const rutas = ['fotos-adicionales.json', 'fotos.json'];
+      const rutas = ['fotos-referenciales.json', 'fotos-adicionales.json', 'fotos.json'];
       const resultados = await Promise.allSettled(rutas.map(async ruta => {
         const respuesta = await fetch(ruta, { cache: 'no-cache' });
         if (!respuesta.ok) throw new Error('Créditos no disponibles');
@@ -45,7 +45,7 @@
       const registros = Object.values(fotos).sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
       for (const foto of registros) {
         const fila = document.createElement('li');
-        fila.textContent = [foto.nombre, foto.autor, foto.referencia ? 'Foto de referencia' : ''].filter(Boolean).join(' · ');
+        fila.textContent = [foto.nombre, foto.autor, foto.referencia ? 'Foto de referencia' : '', foto.detalleReferencia || ''].filter(Boolean).join(' · ');
         agregarEnlace(fila, foto.fuente, 'Fuente');
         if (foto.licenciaUrl) agregarEnlace(fila, foto.licenciaUrl, foto.licencia);
         else if (foto.licencia) fila.append(' · ', foto.licencia);
