@@ -116,6 +116,26 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Azúcar (libra). El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 15581
     },
+    "15592": {
+      "nombre": "Pestañas postizas 3D",
+      "archivo": "img/catalogo/ref-l7-15-003.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:False_eyelash.jpg",
+      "autor": "Liz Bustamante",
+      "licencia": "CC BY 2.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "15593": {
+      "nombre": "Pestañas PX Look",
+      "archivo": "img/catalogo/ref-l7-15-003.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:False_eyelash.jpg",
+      "autor": "Liz Bustamante",
+      "licencia": "CC BY 2.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "15611": {
       "nombre": "Purina de pollo de inicio (quintal)",
       "archivo": "img/catalogo/17405.webp",
@@ -148,6 +168,16 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Aceite Clover 500 ml. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 15755
+    },
+    "15889": {
+      "nombre": "Acondicionador Savilé colágeno 530 ml",
+      "archivo": "img/catalogo/ref-l7-obf-013.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/7506306225695",
+      "autor": "foodless / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
     },
     "15942": {
       "nombre": "Agua Alpina 600 ml",
@@ -190,6 +220,16 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Ajo listo con perejil Don Julio 240 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 15467
+    },
+    "16020": {
+      "nombre": "Algodón facial (100 piezas)",
+      "archivo": "img/catalogo/ref-l7-14-012.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cotton_pads_-_%CE%94%CE%AF%CF%83%CE%BA%CE%BF%CE%B9_%CE%BD%CF%84%CE%B5%CE%BC%CE%B1%CE%BA%CE%B9%CE%B3%CE%B9%CE%AC%CE%B6.JPG",
+      "autor": "Evi Michailidou",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "16055": {
       "nombre": "Anís (bolsita)",
@@ -372,6 +412,16 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "16250": {
+      "nombre": "Balde 3.5 L",
+      "archivo": "img/catalogo/ref-l7-14-016.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Plastic_bucket.jpg",
+      "autor": "Kottakkalnet",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "16317": {
       "nombre": "Borrador Mini Tech",
       "archivo": "img/catalogo/ref-l2-01.webp",
@@ -454,6 +504,16 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "16421": {
+      "nombre": "Caracolitos La Italiana 200 g",
+      "archivo": "img/catalogo/ref-l7-15-007.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_Bunch_of_Elbow_Macaroni.JPG",
+      "autor": "David Adam Kess",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del contenido o tipo de alimento; no muestra el empaque ni garantiza marca, variedad, tamaño o cantidad."
+    },
     "16431": {
       "nombre": "Bicarbonato 1 lb",
       "archivo": "img/catalogo/ref-l5-8-26.webp",
@@ -527,6 +587,17 @@
       "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "16509": {
+      "nombre": "Cepillo de dientes Orthogard",
+      "archivo": "img/catalogo/ref-l2-08.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Gum_manual_toothbrush.jpg",
+      "autor": "Caltechphd",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del mismo tipo de artículo; no representa necesariamente la marca, variedad, presentación, color, tamaño o cantidad exactos.",
+      "codigoFotoOrigen": 17078
     },
     "16513": {
       "nombre": "Cereal Kellogg's Zucaritas 130 g",
@@ -800,6 +871,26 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa de bolsas de regalo de distintas presentaciones; la ficha corresponde exclusivamente al tamaño indicado en el nombre."
     },
+    "16755": {
+      "nombre": "Bolsas gabacha grandes",
+      "archivo": "img/catalogo/ref-l7-14-019.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:PE_bag.jpg",
+      "autor": "Compfishiologist",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "16759": {
+      "nombre": "Bolsas gabachón (paquete)",
+      "archivo": "img/catalogo/ref-l7-14-019.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:PE_bag.jpg",
+      "autor": "Compfishiologist",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "16808": {
       "nombre": "Borrador de leche Pointer",
       "archivo": "img/catalogo/ref-l2-01.webp",
@@ -849,6 +940,36 @@
       "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "16868": {
+      "nombre": "Bujía Splendor 100 W",
+      "archivo": "img/catalogo/ref-l7-15-005.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Incandescent_Lightbulb.jpg",
+      "autor": "Alexmrb",
+      "licencia": "CC0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa de bombillo incandescente; no garantiza la marca, potencia ni tamaño exactos."
+    },
+    "16869": {
+      "nombre": "Bujía Splendor 60 W",
+      "archivo": "img/catalogo/ref-l7-15-005.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Incandescent_Lightbulb.jpg",
+      "autor": "Alexmrb",
+      "licencia": "CC0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa de bombillo incandescente; no garantiza la marca, potencia ni tamaño exactos."
+    },
+    "16870": {
+      "nombre": "Bujía Splendor 75 W",
+      "archivo": "img/catalogo/ref-l7-15-005.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Incandescent_Lightbulb.jpg",
+      "autor": "Alexmrb",
+      "licencia": "CC0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa de bombillo incandescente; no garantiza la marca, potencia ni tamaño exactos."
     },
     "16924": {
       "nombre": "Café Presto vaso 150 g",
@@ -1217,6 +1338,26 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "17370": {
+      "nombre": "Crema Nivea piel extra seca 400 ml",
+      "archivo": "img/catalogo/ref-l7-obf-031.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/4005900417961",
+      "autor": "annelotte / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "17381": {
+      "nombre": "Crema para peinar Savilé colágeno 270 ml",
+      "archivo": "img/catalogo/ref-l7-obf-015.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/7506192506175",
+      "autor": "smoothie-app / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
     "17392": {
       "nombre": "Cremora Coffee Mate 4 g (sobre)",
       "archivo": "img/catalogo/17269.webp",
@@ -1502,6 +1643,66 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Crema La Perfecta 210 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 17872
+    },
+    "17888": {
+      "nombre": "Crema Nivea 100 ml",
+      "archivo": "img/catalogo/ref-l7-obf-028.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/8412300801072",
+      "autor": "thaialagata / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "17889": {
+      "nombre": "Crema Nivea 20 ml",
+      "archivo": "img/catalogo/ref-l7-obf-028.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/8412300801072",
+      "autor": "thaialagata / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "17890": {
+      "nombre": "Crema Nivea 200 ml",
+      "archivo": "img/catalogo/ref-l7-obf-028.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/8412300801072",
+      "autor": "thaialagata / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "17891": {
+      "nombre": "Crema Nivea 400 ml",
+      "archivo": "img/catalogo/ref-l7-obf-028.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/8412300801072",
+      "autor": "thaialagata / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "17892": {
+      "nombre": "Crema Nivea 50 ml",
+      "archivo": "img/catalogo/ref-l7-obf-028.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/8412300801072",
+      "autor": "thaialagata / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "17921": {
+      "nombre": "Crema Pantene rizos definidos 300 ml",
+      "archivo": "img/catalogo/ref-l7-obf-026.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/7506309837246",
+      "autor": "foodless / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de crema Pantene para rizos en botella individual; la ficha puede corresponder a otra cantidad o paquete."
     },
     "17958": {
       "nombre": "Cremora Seda 1000 g",
@@ -2025,6 +2226,16 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "18942": {
+      "nombre": "Head & Shoulders menta extra refrescante 375 ml",
+      "archivo": "img/catalogo/ref-l7-obf-018.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/7500435231268",
+      "autor": "maddoxschmidlkofer / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de Head & Shoulders con menta, de una variante de la línea; no garantiza la coincidencia exacta de fórmula ni presentación."
+    },
     "19028": {
       "nombre": "Foco de mano recargable Saco 33365",
       "archivo": "img/catalogo/ref-l2-07.webp",
@@ -2152,6 +2363,16 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Agua Fuente Pura 1 L. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 15966
     },
+    "19372": {
+      "nombre": "Gabacha rayada (paquete)",
+      "archivo": "img/catalogo/ref-l7-14-019.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:PE_bag.jpg",
+      "autor": "Compfishiologist",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "19446": {
       "nombre": "Gelatina La Perfecta naranja 100 g",
       "archivo": "img/catalogo/ref-l6-8-25.webp",
@@ -2261,6 +2482,16 @@
       "autor": "FML",
       "licencia": "CC BY-SA 2.5. Redimensionada y convertida a WebP.",
       "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "19745": {
+      "nombre": "Hule para pelo económico",
+      "archivo": "img/catalogo/ref-l7-14-013.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Hair_ties.jpg",
+      "autor": "Alicia Fagerving",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
@@ -2421,6 +2652,16 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "20200": {
+      "nombre": "Juego de brochas negras Celavi",
+      "archivo": "img/catalogo/ref-l7-15-011.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Full_Set_of_Make_Up_Brushes_on_Blue_%26_White_Background_-_50922295762.jpg",
+      "autor": "geehairimages",
+      "licencia": "CC BY 2.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "20316": {
       "nombre": "Lápices de colores Paper Mate pequeños (caja de 12)",
       "archivo": "img/catalogo/ref-l2-18.webp",
@@ -2571,6 +2812,16 @@
       "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "20421": {
+      "nombre": "Lasaña Roma 400 g",
+      "archivo": "img/catalogo/ref-l7-15-008.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Lasagne.png",
+      "autor": "Popo le Chien",
+      "licencia": "CC0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del contenido o tipo de alimento; no muestra el empaque ni garantiza marca, variedad, tamaño o cantidad."
     },
     "20474": {
       "nombre": "Leche en polvo Nutri Lety 120 g",
@@ -2856,6 +3107,36 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "21012": {
+      "nombre": "Macetera Mega #1",
+      "archivo": "img/catalogo/ref-l7-15-009.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Flower_pot_plastic.jpg",
+      "autor": "Madhu waran",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa de macetera; la ficha corresponde a la macetera, no incluye planta."
+    },
+    "21013": {
+      "nombre": "Macetera Mega #2",
+      "archivo": "img/catalogo/ref-l7-15-009.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Flower_pot_plastic.jpg",
+      "autor": "Madhu waran",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa de macetera; la ficha corresponde a la macetera, no incluye planta."
+    },
+    "21014": {
+      "nombre": "Macetera Mega #3",
+      "archivo": "img/catalogo/ref-l7-15-009.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Flower_pot_plastic.jpg",
+      "autor": "Madhu waran",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa de macetera; la ficha corresponde a la macetera, no incluye planta."
+    },
     "21019": {
       "nombre": "Papel higiénico Max 1000 hojas (rollo)",
       "archivo": "img/catalogo/ref-l2-00.webp",
@@ -3003,6 +3284,16 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "21227": {
+      "nombre": "Crema Nivea Body Milk piel extra seca 220 ml",
+      "archivo": "img/catalogo/ref-l7-obf-031.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/4005900417961",
+      "autor": "annelotte / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
     "21241": {
       "nombre": "Nuez moscada entera Badia 1 oz",
       "archivo": "img/catalogo/ref-l6-12-019.webp",
@@ -3054,6 +3345,16 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "21335": {
+      "nombre": "Palillos para brocheta Premier",
+      "archivo": "img/catalogo/ref-l7-14-018.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Wooden_skewers.jpg",
+      "autor": "Hans Braxmeier",
+      "licencia": "CC0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "21336": {
       "nombre": "Palillos de dientes Premier (caja de 250)",
       "archivo": "img/catalogo/ref-l4-6-29.webp",
@@ -3071,6 +3372,16 @@
       "autor": "Gausanchennai",
       "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
       "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "21339": {
+      "nombre": "Palillos para choco banano Castor",
+      "archivo": "img/catalogo/ref-l7-14-018.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Wooden_skewers.jpg",
+      "autor": "Hans Braxmeier",
+      "licencia": "CC0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
@@ -3114,6 +3425,16 @@
       "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.5",
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del contenido o tipo de alimento; no muestra el empaque ni garantiza marca, variedad, tamaño o cantidad."
+    },
+    "21518": {
+      "nombre": "Papel aluminio Link 25 pies",
+      "archivo": "img/catalogo/ref-l7-14-024.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_roll_of_aluminum_foil.jpg",
+      "autor": "ShriniwasGajare",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "21521": {
       "nombre": "Papel aluminio Thor 75 pies",
@@ -3237,6 +3558,46 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Rojita 500 ml. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 21680
+    },
+    "21693": {
+      "nombre": "Desodorante Rexona aerosol Xtracool 150 ml",
+      "archivo": "img/catalogo/ref-l7-obf-035.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/8714100019801",
+      "autor": "qussai / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "21703": {
+      "nombre": "Desodorante Rexona Clinical Clean Men 58 g",
+      "archivo": "img/catalogo/ref-l7-obf-038.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/8718114202402",
+      "autor": "maddoxschmidlkofer / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "21704": {
+      "nombre": "Desodorante Rexona Clinical Clean Scent 48 g",
+      "archivo": "img/catalogo/ref-l7-obf-037.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/8718114202372",
+      "autor": "org-unilever-france-gms / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "21722": {
+      "nombre": "Desodorante Rexona Men Invisible 50 g",
+      "archivo": "img/catalogo/ref-l7-obf-036.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/96097335",
+      "autor": "org-unilever-france-gms / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
     },
     "21847": {
       "nombre": "Papel higiénico Encanto 1000 hojas (paquete de 4)",
@@ -3454,6 +3815,16 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "22035": {
+      "nombre": "Pestañas 5D",
+      "archivo": "img/catalogo/ref-l7-15-003.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:False_eyelash.jpg",
+      "autor": "Liz Bustamante",
+      "licencia": "CC BY 2.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "22061": {
       "nombre": "Pimienta de chapa (porción de C$ 20)",
       "archivo": "img/catalogo/ref-l5-8-32.webp",
@@ -3547,6 +3918,16 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Pinolillo Sasa 380 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 21751
     },
+    "22094": {
+      "nombre": "Pintura de uñas Darosa",
+      "archivo": "img/catalogo/ref-l7-14-009.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Three_nail_polish_bottles.JPG",
+      "autor": "JamieS93",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "22101": {
       "nombre": "Pinza decorada para cejas",
       "archivo": "img/catalogo/ref-l4-7-06.webp",
@@ -3574,6 +3955,16 @@
       "autor": "Evi Michailidou",
       "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
       "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "22109": {
+      "nombre": "Piraña plástica grande para cabello",
+      "archivo": "img/catalogo/ref-l7-15-015.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Simple_claw_clip.jpg",
+      "autor": "André Koehne",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
@@ -3647,6 +4038,16 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "22194": {
+      "nombre": "Prensa plástica de color para cabello",
+      "archivo": "img/catalogo/ref-l7-15-015.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Simple_claw_clip.jpg",
+      "autor": "André Koehne",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "22197": {
       "nombre": "Prensa ropa (24 unidades)",
       "archivo": "img/catalogo/ref-l2-22.webp",
@@ -3700,6 +4101,26 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Pringles Original 40 g. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 21577
+    },
+    "22307": {
+      "nombre": "Rastrillo",
+      "archivo": "img/catalogo/ref-l7-15-000.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Rake.jpg",
+      "autor": "Unknown authorUnknown author",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Rake.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "22309": {
+      "nombre": "Rastrillo metálico",
+      "archivo": "img/catalogo/ref-l7-15-000.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Rake.jpg",
+      "autor": "Unknown authorUnknown author",
+      "licencia": "Public domain. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Rake.jpg",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "22329": {
       "nombre": "Regla transparente 30 cm",
@@ -3845,6 +4266,26 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Suavitel Fresca Primavera 850 ml. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 22472
     },
+    "22542": {
+      "nombre": "Shampoo Sedal rizos definidos 340 ml",
+      "archivo": "img/catalogo/ref-l7-obf-002.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/7791293031132",
+      "autor": "5m4u9 / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "22576": {
+      "nombre": "Shampoo Palmolive Optims 200 ml",
+      "archivo": "img/catalogo/ref-l7-obf-027.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/75002794",
+      "autor": "openfoodfacts-contributors / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
     "22648": {
       "nombre": "Suavitel manzana 720 ml",
       "archivo": "img/catalogo/24407.webp",
@@ -3920,6 +4361,17 @@
       "detalleReferencia": "Mismo producto o línea en otra presentación: Salsa picante Don Julio 240 ml. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 22755
     },
+    "22781": {
+      "nombre": "Sardina Calvo picante 75 g",
+      "archivo": "img/catalogo/ref-l5-8-04.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Canned_sardines.jpg",
+      "autor": "ProjectManhattan",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del mismo tipo de artículo; no representa necesariamente la marca, variedad, presentación, color, tamaño o cantidad exactos.",
+      "codigoFotoOrigen": 22782
+    },
     "22782": {
       "nombre": "Sardina Calvo en tomate 75 g",
       "archivo": "img/catalogo/ref-l5-8-04.webp",
@@ -3971,6 +4423,96 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del contenido o tipo de alimento; no muestra el empaque ni garantiza marca, variedad, tamaño o cantidad."
     },
+    "22897": {
+      "nombre": "Shampoo Pantene rizos 100 ml",
+      "archivo": "img/catalogo/ref-l7-obf-023.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/8700216085878",
+      "autor": "foodless / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "22914": {
+      "nombre": "Shampoo Pantene rizos definidos 200 ml",
+      "archivo": "img/catalogo/ref-l7-obf-023.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/8700216085878",
+      "autor": "foodless / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "22973": {
+      "nombre": "Shampoo Head & Shoulders 2 en 1 suave 375 ml",
+      "archivo": "img/catalogo/ref-l7-obf-017.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/7500435019828",
+      "autor": "thaialagata / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "22975": {
+      "nombre": "Shampoo Head & Shoulders hidratación 375 ml",
+      "archivo": "img/catalogo/ref-l7-obf-019.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/7500435020169",
+      "autor": "thaialagata / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "22977": {
+      "nombre": "Shampoo Head & Shoulders manzana fresh 375 ml",
+      "archivo": "img/catalogo/ref-l7-obf-020.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/8700216257350",
+      "autor": "prepperapp / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "22982": {
+      "nombre": "Shampoo Head & Shoulders 2 en 1 suave 180 ml",
+      "archivo": "img/catalogo/ref-l7-obf-017.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/7500435019828",
+      "autor": "thaialagata / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "22985": {
+      "nombre": "Shampoo Head & Shoulders manzana fresh 180 ml",
+      "archivo": "img/catalogo/ref-l7-obf-020.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/8700216257350",
+      "autor": "prepperapp / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "23043": {
+      "nombre": "Shampoo Savilé argán y sábila 550 ml",
+      "archivo": "img/catalogo/ref-l7-obf-016.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/7506306249172",
+      "autor": "maddoxschmidlkofer / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
+    "23049": {
+      "nombre": "Shampoo Savilé colágeno 550 ml",
+      "archivo": "img/catalogo/ref-l7-obf-014.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/7702006207812",
+      "autor": "foodless / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
     "23091": {
       "nombre": "Aguja Singer #12",
       "archivo": "img/catalogo/ref-l4-6-20.webp",
@@ -3988,6 +4530,16 @@
       "autor": "Oto Zapletal",
       "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
       "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "23131": {
+      "nombre": "Sombras Ushas ES3841-2",
+      "archivo": "img/catalogo/ref-l7-14-004.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Eye_shadow_palette.jpg",
+      "autor": "Nkns",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
@@ -4505,6 +5057,16 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "24114": {
+      "nombre": "Veladora aromática Apple 3 pulgadas",
+      "archivo": "img/catalogo/ref-l7-14-017.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Scented_candle.jpg",
+      "autor": "MichalPL",
+      "licencia": "CC BY-SA 4.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
     "24170": {
       "nombre": "Teipe negro económico",
       "archivo": "img/catalogo/ref-l5-9-04.webp",
@@ -4750,6 +5312,16 @@
       "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Oregano_dried.JPG",
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24499": {
+      "nombre": "Frijol negro Goya 14 oz",
+      "archivo": "img/catalogo/ref-l7-14-005.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Black_beans.jpg",
+      "autor": "Paul Goyette from Chicago, USA",
+      "licencia": "CC BY-SA 2.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del contenido o tipo de alimento; no muestra el empaque ni garantiza marca, variedad, tamaño o cantidad."
     },
     "24502": {
       "nombre": "Sazón completo Badia 1.75 lb",
@@ -5076,6 +5648,16 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "24818": {
+      "nombre": "Shampoo Sedal brillo ceramidas 180 ml",
+      "archivo": "img/catalogo/ref-l7-obf-001.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/7506306237315",
+      "autor": "thaialagata / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
+    },
     "24826": {
       "nombre": "Cloro Irex 1.89 L",
       "archivo": "img/catalogo/17609.webp",
@@ -5086,6 +5668,16 @@
       "referencia": true,
       "detalleReferencia": "Mismo producto o línea en otra presentación: Cloro Irex 200 ml. El tamaño, empaque o cantidad pueden variar.",
       "codigoFotoOrigen": 17609
+    },
+    "24847": {
+      "nombre": "Rallador Acenox",
+      "archivo": "img/catalogo/ref-l7-14-000.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cheese_grater.jpg",
+      "autor": "Quadell",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
     "24849": {
       "nombre": "Foco plástico Tigger",
@@ -5187,6 +5779,16 @@
       "referencia": true,
       "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
     },
+    "24912": {
+      "nombre": "Crema Pantene rizos definidos (paquete de 2)",
+      "archivo": "img/catalogo/ref-l7-obf-026.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/7506309837246",
+      "autor": "foodless / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de crema Pantene para rizos en botella individual; la ficha puede corresponder a otra cantidad o paquete."
+    },
     "24916": {
       "nombre": "Biberón Tritan Pets niña 4 oz",
       "archivo": "img/catalogo/ref-l3-4-04.webp",
@@ -5227,6 +5829,26 @@
       "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "referencia": true,
       "detalleReferencia": "Fotografía genérica de detergente en polvo; no representa marca, fragancia, contenido exacto ni empaque."
+    },
+    "24983": {
+      "nombre": "Palillos de bambú Premier (100 unidades)",
+      "archivo": "img/catalogo/ref-l7-14-018.webp",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Wooden_skewers.jpg",
+      "autor": "Hans Braxmeier",
+      "licencia": "CC0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "referencia": true,
+      "detalleReferencia": "Fotografía ilustrativa del tipo de artículo; no representa la marca, tamaño, color, empaque ni cantidad exactos."
+    },
+    "24992": {
+      "nombre": "Shampoo Sedal rizos definidos 180 ml",
+      "archivo": "img/catalogo/ref-l7-obf-002.webp",
+      "fuente": "https://world.openbeautyfacts.org/product/7791293031132",
+      "autor": "5m4u9 / colaboradores de Open Beauty Facts",
+      "licencia": "CC BY-SA 3.0. Redimensionada y convertida a WebP.",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "referencia": true,
+      "detalleReferencia": "Fotografía de la misma marca y línea orientativa; puede mostrar otro tamaño, presentación, idioma del envase o cantidad. Verificar variante y contenido en el nombre de la ficha."
     },
     "25016": {
       "nombre": "Papel higiénico Scott verde 1000 hojas (paquete de 4)",
