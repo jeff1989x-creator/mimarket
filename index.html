@@ -1029,18 +1029,10 @@ function terminar(){if(!waPending)return;const reenvio=ultimoLink||orderLink();A
   $('#exAgain').href=reenvio;ovr('#exito',true)}
 function rifaBoleto(id){const e=$('#exRifa');if(!e)return;e.hidden=!(rifa()&&id);e.textContent=`🎟️ Participás en la rifa del 23 de dic. Cuando entreguemos tu pedido te mandamos tu número de boleto por WhatsApp.`}
 $('#exOk').addEventListener('click',()=>ovr('#exito',false));
+/* «Ya envié el pedido» termina igual que «Ya envié el mensaje»: borra avisos de precio, avisa de la rifa y guarda el último pedido */
 $('#waDone').addEventListener('click',()=>{
   if(PID&&(ls.get('mm.pidReg',null)||REG_ID)===PID)p0EstadoWA(PID);
-  PIDE=[];ls.set('mm.pide',PIDE);setCorrige([]);
-  PID=null;ls.set('mm.pid',null);ls.set('mm.pidSig',null);REG_SIG=null;REG_ID=null;
-  ls.set('mm.last',{cart:Object.fromEntries(items().map(({id,c})=>[id,c])),at:Date.now()});
-  cart={};
-  editDat=false;
-  vacArm=false;
-  clearTimeout(vacT);
-  saveCart();
-  datos();
-  openSlip(false);
+  terminar();
 });
 let lastF=null;
 function ovr(id,on){const o=$(id);if(on){if(o.hidden)lastF=document.activeElement;o.hidden=false;setTimeout(()=>{if(!o.hidden)o.querySelector('a,button').focus()},50)}else if(!o.hidden){o.hidden=true;lastF?.focus?.()}}

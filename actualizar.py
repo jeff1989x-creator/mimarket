@@ -1,6 +1,10 @@
 """Actualiza la app instalable a partir de la tienda publicada en Claude.
 Uso: python3 actualizar.py tienda.html   (escribe index.html y renueva sw.js)"""
 import sys, time
+# Desactualizado (dic. 2026): borraría Entregas de sw.js y los cambios de index.html desde la 2.0.
+if '--forzar' not in sys.argv:
+    sys.exit('actualizar.py está desactualizado y no se debe usar. Ver README.md y CLAUDE.md.')
+sys.argv.remove('--forzar')
 OUT='.'
 ver = time.strftime('%Y%m%d%H%M')
 open(f'{OUT}/sw.js', 'w').write(f"""// Pedidos MiMarket valida el catálogo al abrir y guarda una copia para cuando se pierde la conexión.
