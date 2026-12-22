@@ -69,7 +69,8 @@ Al terminar, comprobar que los dos catálogos tienen los mismos ids. Si falta un
 - El dueño pidió quitar el recuadro «¿Lo mismo de la vez pasada? · Repetir pedido» de la portada: no volver a ponerlo. `#rep` se conserva vacío porque `rastreo.js` ubica ahí el seguimiento. Prueba: `tests/sin_repetir.py`.
 
 ## Auditoría (21 dic. 2026)
-- `apps-script/Guardia.gs`: limpia lo que llega de la app (texto que empieza con = + - @ se guarda como texto, no como fórmula), limita tamaños y rechaza números que no sean `MM-XXXXXX`. Pedidos de la cola P0 (con `intento`) pasan a `doPostOriginal`, que da el acuse v2; número inválido → `INVALIDO` v2. Entregas (`equipo-mm-v2`) no se toca. Se instala a mano en Apps Script; prueba: `probarLimpieza()`.
+- `apps-script/Guardia.gs` es una copia exacta de lo instalado en Google (versión 9 de la aplicación web, 21 dic. 2026, 18:24). Pedidos de la cola P0 (con `intento`): valida el número (`MM-…`, o `MMTEST-…`) y los guarda `p0Registrar_` (acuse v2; número inválido → `INVALIDO` v2). Pedidos de la app anterior: solo `MM-XXXXXX`. Lo demás se limpia (texto que empieza con = + - @ queda como texto) y pasa a `doPostOriginal`. Entregas (`equipo-mm-v2`) no se toca. Prueba sin tocar la hoja: `probarLimpieza()`.
+- El servidor tiene además `Código.gs` (con las claves de entregas), `AccesoEntregas.gs` y `P0_RegistroSeguro_D.gs`, que NO están en el repositorio (es público): Guardia.gs no funciona sin ellos. No subir `Código.gs` a GitHub. Si se cambia Guardia.gs en Google, volver a copiarlo aquí.
 - `actualizar.py` no corre sin `--forzar` (está desactualizado); el README ya no lo recomienda.
 - «Ya envié el pedido» (`#waDone`) termina con `terminar()`, igual que «Ya envié el mensaje».
 - `mimarket-privado` es una copia vieja (17 dic.): trabajar siempre en este repositorio. Respaldo previo: rama `respaldo-antes-auditoria-2026-12-21`.

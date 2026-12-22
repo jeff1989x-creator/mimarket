@@ -1,162 +1,170 @@
-/**
- * Guardia de pedidos MiMarket — evita pedidos duplicados en el servidor.
- * (14 dic. 2026)
+/*
+ * Copia de Guardia.gs tal como está instalado en el Apps Script de la hoja privada
+ * «Pedidos app MiMarket (PRIVADO - datos de clientes)»: versión 9 de la aplicación web
+ * (21 dic. 2026, 18:24). Este encabezado es lo único que no está allá.
  *
- * Cómo instalar (5 minutos, no cambia el enlace /exec ni la app):
- *  1. Abrir la hoja privada «Pedidos app MiMarket» → Extensiones → Apps Script.
- *  2. En el archivo donde está `function doPost(e)`, cambiarle el nombre a
- *     `function doPostOriginal(e)` (solo el nombre; no tocar nada más).
- *  3. Crear un archivo nuevo (+ → Secuencia de comandos) llamado «Guardia»
- *     y pegar TODO este texto.
- *  4. Implementar → Administrar implementaciones → lápiz → Versión: «Nueva versión»
- *     → Implementar. (Así el enlace /exec sigue siendo el mismo.)
+ * NO funciona solo. Usa funciones de los otros archivos del proyecto, que no están en
+ * este repositorio (el repositorio es público y Código.gs tiene las claves de entregas):
+ *  - Código.gs: doPostOriginal, texto, numero, MAX_TEXTO (registro anterior, visitas, estados…).
+ *  - AccesoEntregas.gs: peticionEquipo_ (Entregas).
+ *  - P0_RegistroSeguro_D.gs: p0Registrar_ (pedidos de la cola P0, con la pestaña P0_Idempotencia).
  *
- * Cómo volver atrás: borrar el archivo «Guardia», devolverle el nombre `doPost`
- * a `doPostOriginal` y publicar una versión nueva.
+ * Qué hace doPost:
+ *  - Entregas (tipo «equipo-mm-v2») y lo que no es JSON pasan directo a doPostOriginal.
+ *  - Pedido de la cola P0 (trae «intento»): valida el número y lo guarda p0Registrar_, que
+ *    limpia las celdas y responde el acuse v2 (GUARDADO / CONFLICTO / INVALIDO…).
+ *  - Pedido de la app anterior: número MM-XXXXXX o «rechazado».
+ *  - Todo lo demás se limpia (texto que empieza con = + - @ queda como texto; tamaños
+ *    limitados) y pasa a doPostOriginal.
+ * Prueba sin tocar la hoja: probarLimpieza(). No ejecutar probarGuardia en producción sin revisar.
  *
- * Qué hace:
- *  - Un solo pedido a la vez (LockService): dos envíos simultáneos no se cruzan.
- *  - Si el número de pedido (MM-…) ya está en la pestaña Pedidos, no lo vuelve
- *    a escribir: ni la fila del pedido, ni sus productos, ni el seguimiento.
- *  - Si un envío anterior quedó a medias (pedido sin productos), completa las
- *    líneas que faltan con los datos del reenvío.
- *  - (21 dic. 2026) Limpia todo lo que llega de la app antes de guardarlo: un texto
- *    que empieza con = + - @ se guarda como texto (con ' adelante), no como fórmula.
- *    También corta textos muy largos y rechaza pedidos con un número que no sea MM-XXXXXX.
- *    Entregas (tipo «equipo-mm-v2») pasa sin cambios: su clave y su sesión no se tocan.
- *  - Pedidos de la cola P0 (traen «intento», app desde el 19 dic. 2026): la limpieza y el
- *    control del número se aplican, pero el duplicado lo resuelve doPostOriginal, que es quien
- *    responde el acuse JSON v2 (GUARDADO / CONFLICTO). Así un reintento de un pedido ya
- *    guardado recibe su acuse y el teléfono no queda en «registro pendiente».
- *    El control de duplicados de abajo queda solo para teléfonos con la app anterior.
- *  - Todo lo demás (visitas, búsquedas, estados, avance) sigue igual, ya limpio.
+ * Si se cambia en Google, volver a copiarlo aquí para que no queden distintos.
  */
-var GUARDIA_SIN_LIMPIAR_ = { 'equipo-mm-v2': true };
-
+// Valida el número de pedido antes de guardar y protege los textos del flujo anterior.
 function doPost(e) {
-  var d;
-  try { d = JSON.parse((e && e.postData && e.postData.contents) || '{}'); } catch (x) { return doPostOriginal(e); }
-  if (!d || typeof d !== 'object' || Array.isArray(d) || GUARDIA_SIN_LIMPIAR_[d.tipo]) return doPostOriginal(e);
-
-  var idRecibido = d.id, intento = d.intento;
-  d = limpiar_(d, 0);
-  e = eventoLimpio_(e, d);
-  if (d.tipo !== 'pedido' || !d.id) return doPostOriginal(e);
-
-  var id = String(d.id).trim();
-  if (!/^MM-[A-Z0-9]{6}$/.test(id)) {
-    console.warn('Guardia: número de pedido no válido');
-    // Cola P0: respuesta v2 «INVALIDO» para que el teléfono deje de reintentar.
-    if (intento) return json_({ v: 2, id: idRecibido, intento: intento, ok: false, code: 'INVALIDO' });
-    return respuestaGuardia_('rechazado', '');
-  }
-  if (intento) return doPostOriginal(e);
-  var cache = CacheService.getScriptCache();
-  var lock = LockService.getScriptLock();
-  if (!lock.tryLock(25000)) {
-    // Mejor no registrar que registrar dos veces: el pedido igual llega por WhatsApp.
-    console.warn('Guardia: sin turno para ' + id);
-    return respuestaGuardia_('ocupado', id);
-  }
+  let datos;
   try {
-    if (cache.get('ped:' + id)) return respuestaGuardia_('duplicado', id);
-    var libro = libroPedidos_();
-    if (existeEnColumnaA_(libro.getSheetByName('Pedidos'), id)) {
-      completarLineas_(libro, id, d);
-      cache.put('ped:' + id, '1', 21600);
-      console.log('Guardia: reenvío ignorado ' + id);
-      return respuestaGuardia_('duplicado', id);
+    datos = JSON.parse((e && e.postData && e.postData.contents) || '{}');
+  } catch (_) {
+    return doPostOriginal(e);
+  }
+  if (!datos || typeof datos !== 'object' || Array.isArray(datos) ||
+      datos.tipo === 'equipo-mm-v2') {
+    return doPostOriginal(e);
+  }
+
+  if (datos.tipo === 'pedido') {
+    const esP0 = Object.prototype.hasOwnProperty.call(datos, 'intento');
+    if (esP0) {
+      const equipo = peticionEquipo_(e);
+      if (equipo) return equipo;
     }
-    var r = doPostOriginal(e);
-    SpreadsheetApp.flush();
-    cache.put('ped:' + id, '1', 21600);
-    return r;
-  } finally {
-    lock.releaseLock();
+    const rechazo = validarNumeroGuardia_(datos, esP0);
+    if (rechazo) return salidaJSONGuardia_(rechazo);
+
+    if (esP0) {
+      // P0 ya limpia los valores de las celdas y usa los datos originales para los reintentos.
+      const respuesta = p0Registrar_(SpreadsheetApp.getActiveSpreadsheet(), datos, true);
+      return salidaJSONGuardia_(respuesta);
+    }
+    datos.id = datos.id.trim();
   }
+
+  if (!e || !e.postData) return doPostOriginal(e);
+  const contents = JSON.stringify(limpiarEntradaGuardia_(datos, 0));
+  const postData = Object.assign({}, e.postData, { contents, length: contents.length });
+  return doPostOriginal(Object.assign({}, e, { postData }));
 }
 
-/** La hoja de pedidos: la del propio script o, si el script no está dentro de la hoja,
- *  la indicada en Propiedades del proyecto → HOJA_PEDIDOS (el id de la hoja, no se publica aquí). */
-function libroPedidos_() {
-  return SpreadsheetApp.getActive() ||
-    SpreadsheetApp.openById(PropertiesService.getScriptProperties().getProperty('HOJA_PEDIDOS'));
+function validarNumeroGuardia_(datos, esP0) {
+  // El formato de P0 coincide con el que acepta su registrador, incluidos los pedidos de prueba.
+  const formato = esP0 ? /^MM(?:TEST)?-[A-Za-z0-9-]{5,80}$/ : /^MM-[A-Z0-9]{6}$/;
+  const id = datos.id;
+  if (typeof id === 'string' && formato.test(esP0 ? id : id.trim())) return null;
+  if (esP0) return { v: 2, id, intento: datos.intento, ok: false, code: 'INVALIDO' };
+  return { ok: true, guardia: 'rechazado', id: '' };
 }
 
-function existeEnColumnaA_(hoja, id) {
-  if (!hoja || hoja.getLastRow() < 2) return false;
-  return !!hoja.getRange(2, 1, hoja.getLastRow() - 1, 1)
-    .createTextFinder(id).matchEntireCell(true).findNext();
-}
-
-/** Si el pedido existe pero no tiene líneas en «Productos», las agrega una sola vez. */
-function completarLineas_(libro, id, d) {
-  var prod = libro.getSheetByName('Productos');
-  if (!prod || existeEnColumnaA_(prod, id) || !d.items || !d.items.length) return;
-  var f = Utilities.formatDate(new Date(), 'America/Managua', 'yyyy-MM-dd HH:mm:ss');
-  var filas = d.items.map(function (i) {
-    return [id, f, i.id === 'consulta' ? '0' : String(i.id), i.n, i.s || '', i.c, i.p, i.lt];
-  });
-  prod.getRange(prod.getLastRow() + 1, 1, filas.length, 8).setValues(filas);
-  console.log('Guardia: líneas recuperadas para ' + id);
-}
-
-/** Deja cada valor listo para una celda: textos que Sheets leería como fórmula quedan como texto,
- *  textos y listas con un tope de tamaño, números que no son números pasan a 0. */
-function limpiar_(v, nivel) {
+function limpiarEntradaGuardia_(valor, nivel) {
   if (nivel > 4) return null;
-  if (typeof v === 'string') {
-    var s = v.slice(0, 600);
-    return /^[=+\-@\t\r]/.test(s) ? "'" + s : s;
+  if (typeof valor === 'string') {
+    const texto = valor.slice(0, 600);
+    return /^[=+\-@\t\r]/.test(texto) ? "'" + texto : texto;
   }
-  if (typeof v === 'number') return isFinite(v) ? v : 0;
-  if (typeof v === 'boolean' || v === null || v === undefined) return v;
-  if (Array.isArray(v)) return v.slice(0, 200).map(function (x) { return limpiar_(x, nivel + 1); });
-  if (typeof v === 'object') {
-    var o = {};
-    Object.keys(v).slice(0, 60).forEach(function (k) { o[k] = limpiar_(v[k], nivel + 1); });
-    return o;
+  if (typeof valor === 'number') return Number.isFinite(valor) ? valor : 0;
+  if (Array.isArray(valor)) {
+    return valor.slice(0, 200).map(elemento => limpiarEntradaGuardia_(elemento, nivel + 1));
   }
-  return null;
+  if (valor && typeof valor === 'object') {
+    const limpio = Object.create(null);
+    Object.keys(valor).slice(0, 60).forEach(clave => {
+      limpio[clave] = limpiarEntradaGuardia_(valor[clave], nivel + 1);
+    });
+    return limpio;
+  }
+  return valor;
 }
 
-/** El mismo evento de Apps Script, pero con el contenido ya limpio para doPostOriginal. */
-function eventoLimpio_(e, d) {
-  var copia = {};
-  for (var k in e) copia[k] = e[k];
-  var post = {};
-  for (var j in e.postData) post[j] = e.postData[j];
-  post.contents = JSON.stringify(d);
-  post.length = post.contents.length;
-  copia.postData = post;
-  return copia;
-}
-
-function json_(o) {
-  return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
-}
-
-function respuestaGuardia_(estado, id) {
-  return ContentService.createTextOutput(JSON.stringify({ ok: true, guardia: estado, id: id }))
+function salidaJSONGuardia_(respuesta) {
+  return ContentService.createTextOutput(JSON.stringify(respuesta))
     .setMimeType(ContentService.MimeType.JSON);
 }
 
-/** Prueba sin tocar la hoja real de clientes: ejecutar a mano desde el editor. */
-function probarGuardia() {
-  var libro = libroPedidos_();
-  var ultimo = libro.getSheetByName('Pedidos').getRange(libro.getSheetByName('Pedidos').getLastRow(), 1).getValue();
-  var r = doPost({ postData: { contents: JSON.stringify({ tipo: 'pedido', id: ultimo, items: [] }) } });
-  Logger.log('Reenvío del pedido ' + ultimo + ' → ' + r.getContent() + ' (debe decir «duplicado» y no agregar filas)');
+// Usa datos ficticios y las mismas validaciones que doPost, sin llamar al registro de pedidos.
+function probarLimpieza() {
+  const datos = limpiarEntradaGuardia_({
+    tipo: 'pedido', id: 'MM-ABC123', nom: '=1+1', tel: '+50588888888',
+    nota: '- sin bolsa', tot: 120.5, items: [{ id: 15524, n: '@SUMA(A1)' }]
+  }, 0);
+  const limpio = datos.nom === "'=1+1" && datos.tel === "'+50588888888" &&
+    datos.nota === "'- sin bolsa" && datos.tot === 120.5 &&
+    datos.items[0].n === "'@SUMA(A1)" && datos.items[0].id === 15524;
+  const rechazo = validarNumeroGuardia_({ id: '=1+1' }, false);
+  const rechazoP0 = validarNumeroGuardia_({ id: '=1+1', intento: 'abc' }, true);
+  const valido = validarNumeroGuardia_(datos, false) === null &&
+    validarNumeroGuardia_({ id: 'MM-ABC123' }, true) === null;
+  const ok = limpio && valido && rechazo.guardia === 'rechazado' && rechazoP0.code === 'INVALIDO';
+  Logger.log((ok ? 'OK' : 'FALLA') + ' limpieza · ' + JSON.stringify(rechazo) +
+    ' · cola P0 → ' + JSON.stringify(rechazoP0));
+  if (!ok) throw new Error('Falló la prueba de limpieza o validación.');
 }
 
-/** Prueba de la limpieza: no toca ninguna hoja. Ejecutar a mano desde el editor. */
-function probarLimpieza() {
-  var d = limpiar_({ tipo: 'pedido', id: 'MM-ABC123', nom: '=IMPORTXML("https://x.y/?"&B2)', tel: '+50588888888',
-    nota: '- sin bolsa', tot: 120.5, items: [{ id: 15524, n: '@SUMA(A1)', c: 2, p: 3.5, lt: 7 }] }, 0);
-  var ok = d.nom.charAt(0) === "'" && d.tel === "'+50588888888" && d.nota === "'- sin bolsa" &&
-    d.items[0].n === "'@SUMA(A1)" && d.tot === 120.5 && d.items[0].id === 15524 && d.id === 'MM-ABC123';
-  var rechazo = doPost({ postData: { contents: JSON.stringify({ tipo: 'pedido', id: '=1+1' }) } }).getContent();
-  var rechazoP0 = doPost({ postData: { contents: JSON.stringify({ tipo: 'pedido', id: '=1+1', intento: 'abc' }) } }).getContent();
-  Logger.log((ok ? 'OK' : 'FALLA') + ' limpieza · rechazo de número falso → ' + rechazo + ' (debe decir «rechazado»)' +
-    ' · cola P0 → ' + rechazoP0 + ' (debe decir «INVALIDO»)');
+function buscarIdGuardia_(hoja, id) {
+  const ultima = hoja.getLastRow();
+  if (!id || ultima < 2) return null;
+  return hoja.getRange(2, 1, ultima - 1, 1)
+    .createTextFinder(id).matchEntireCell(true).matchCase(true).findNext();
+}
+
+// Se ejecuta con el bloqueo adquirido por doPostOriginal.
+function verificarDuplicadoGuardia_(libro, d) {
+  const id = String(d.id == null ? '' : d.id).slice(0, MAX_TEXTO);
+  const pedido = buscarIdGuardia_(libro.getSheetByName('Pedidos'), id);
+  if (!pedido) return null;
+
+  const items = (Array.isArray(d.items) ? d.items : []).slice(0, 80);
+  if (items.length) completarLineasGuardia_(libro, pedido, id, d, items);
+  return ContentService.createTextOutput(JSON.stringify({ ok: true, guardia: 'duplicado', id: id }))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+function completarLineasGuardia_(libro, pedido, id, d, items) {
+  const productos = libro.getSheetByName('Productos');
+  if (!productos || buscarIdGuardia_(productos, id)) return;
+
+  const hoja = pedido.getSheet();
+  const fila = pedido.getRow();
+  const guardado = hoja.getRange(fila, 9, 1, 8).getValues()[0];
+  const detalle = items.map(i => numero(i.c) + ' x ' + texto(i.n)).join('\n');
+  const dispositivo = texto(d.dev);
+  if (!dispositivo || String(guardado[7]) !== dispositivo || guardado[0] !== detalle) return;
+
+  const fecha = hoja.getRange(fila, 2).getValue();
+  const filas = items.map(i => [texto(d.id), fecha, numero(i.id), texto(i.n), texto(i.s),
+    numero(i.c), numero(i.p), numero(i.lt)]);
+  productos.getRange(productos.getLastRow() + 1, 1, filas.length, 8).setValues(filas);
+  SpreadsheetApp.flush();
+}
+
+function probarGuardia() {
+  doPostOriginal(null, true);
+}
+
+function probarReenvioGuardia_(libro) {
+  const pedidos = libro.getSheetByName('Pedidos');
+  const productos = libro.getSheetByName('Productos');
+  const filasPedidos = pedidos.getLastRow();
+  const filasProductos = productos.getLastRow();
+  if (filasPedidos < 2) throw new Error('Pedidos no contiene registros para la prueba.');
+  const id = pedidos.getRange(filasPedidos, 1).getValue();
+  if (!id) throw new Error('La última fila de Pedidos no tiene identificador.');
+
+  const respuesta = verificarDuplicadoGuardia_(libro, { tipo: 'pedido', id: id, items: [] });
+  const resultado = respuesta ? JSON.parse(respuesta.getContent()).guardia : 'sin coincidencia';
+  const nuevasPedidos = pedidos.getLastRow() - filasPedidos;
+  const nuevasProductos = productos.getLastRow() - filasProductos;
+  const resumen = resultado + ' | Pedidos: ' + nuevasPedidos + ' filas nuevas | Productos: '
+    + nuevasProductos + ' filas nuevas';
+  if (resultado !== 'duplicado' || nuevasPedidos !== 0 || nuevasProductos !== 0) throw new Error(resumen);
+  Logger.log(resumen);
 }
