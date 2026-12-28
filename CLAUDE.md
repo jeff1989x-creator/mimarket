@@ -74,3 +74,8 @@ Al terminar, comprobar que los dos catálogos tienen los mismos ids. Si falta un
 - `actualizar.py` no corre sin `--forzar` (está desactualizado); el README ya no lo recomienda.
 - «Ya envié el pedido» (`#waDone`) termina con `terminar()`, igual que «Ya envié el mensaje».
 - `mimarket-privado` es una copia vieja (17 dic.): trabajar siempre en este repositorio. Respaldo previo: rama `respaldo-antes-auditoria-2026-12-21`.
+
+## Ofertas con fecha propia (28 dic. 2026)
+- En `OFE`, cada oferta puede llevar `h` (último día, AAAA-MM-DD). Sin `h` termina en `OFE_HASTA`. Igual en la Tienda de Claude.
+- 12 ofertas nuevas aprobadas por el dueño, hasta el 31 de enero de 2027. Las anteriores y el Precio loco terminan el 31 de diciembre de 2026.
+- Respaldo previo: rama `respaldo-antes-ofertas-2026-12-28`.
